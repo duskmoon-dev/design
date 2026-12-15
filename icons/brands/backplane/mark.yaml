@@ -1,0 +1,241 @@
+schemaVersion: 1
+id: brand:backplane
+category: brand
+phase: brand
+labels:
+  en: Backplane
+  zh-CN: 背板
+rtl: none
+status: draft
+defaultVariant: mark
+viewBox:
+- 0
+- 0
+- 1024
+- 1024
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three horizontal signal channels dock into alternating nodes along one open
+    vertical spine.
+variants:
+  mark:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: rect
+      attrs:
+        x: 232
+        y: 184
+        width: 78
+        height: 656
+        rx: 39
+        fill: '#25283D'
+    - tag: rect
+      attrs:
+        x: 276
+        y: 254
+        width: 412
+        height: 72
+        rx: 36
+        fill: '#25283D'
+    - tag: rect
+      attrs:
+        x: 276
+        y: 476
+        width: 330
+        height: 72
+        rx: 36
+        fill: '#25283D'
+    - tag: rect
+      attrs:
+        x: 276
+        y: 698
+        width: 456
+        height: 72
+        rx: 36
+        fill: '#25283D'
+    - tag: circle
+      attrs:
+        cx: 710
+        cy: 290
+        r: 82
+        fill: '#238F99'
+    - tag: circle
+      attrs:
+        cx: 628
+        cy: 512
+        r: 82
+        fill: '#D6A13E'
+    - tag: circle
+      attrs:
+        cx: 754
+        cy: 734
+        r: 82
+        fill: '#238F99'
+  mono:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: rect
+      attrs:
+        x: 232
+        y: 184
+        width: 78
+        height: 656
+        rx: 39
+        fill: currentColor
+    - tag: rect
+      attrs:
+        x: 276
+        y: 254
+        width: 412
+        height: 72
+        rx: 36
+        fill: currentColor
+    - tag: rect
+      attrs:
+        x: 276
+        y: 476
+        width: 330
+        height: 72
+        rx: 36
+        fill: currentColor
+    - tag: rect
+      attrs:
+        x: 276
+        y: 698
+        width: 456
+        height: 72
+        rx: 36
+        fill: currentColor
+    - tag: circle
+      attrs:
+        cx: 710
+        cy: 290
+        r: 82
+        fill: currentColor
+    - tag: circle
+      attrs:
+        cx: 628
+        cy: 512
+        r: 82
+        fill: currentColor
+    - tag: circle
+      attrs:
+        cx: 754
+        cy: 734
+        r: 82
+        fill: currentColor
+  reversed:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: rect
+      attrs:
+        x: 232
+        y: 184
+        width: 78
+        height: 656
+        rx: 39
+        fill: '#FFFFFF'
+    - tag: rect
+      attrs:
+        x: 276
+        y: 254
+        width: 412
+        height: 72
+        rx: 36
+        fill: '#FFFFFF'
+    - tag: rect
+      attrs:
+        x: 276
+        y: 476
+        width: 330
+        height: 72
+        rx: 36
+        fill: '#FFFFFF'
+    - tag: rect
+      attrs:
+        x: 276
+        y: 698
+        width: 456
+        height: 72
+        rx: 36
+        fill: '#FFFFFF'
+    - tag: circle
+      attrs:
+        cx: 710
+        cy: 290
+        r: 82
+        fill: '#FFFFFF'
+    - tag: circle
+      attrs:
+        cx: 628
+        cy: 512
+        r: 82
+        fill: '#FFFFFF'
+    - tag: circle
+      attrs:
+        cx: 754
+        cy: 734
+        r: 82
+        fill: '#FFFFFF'
+  small:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: rect
+      attrs:
+        x: 232
+        y: 184
+        width: 78
+        height: 656
+        rx: 39
+        fill: '#25283D'
+    - tag: rect
+      attrs:
+        x: 276
+        y: 254
+        width: 412
+        height: 72
+        rx: 36
+        fill: '#25283D'
+    - tag: rect
+      attrs:
+        x: 276
+        y: 476
+        width: 330
+        height: 72
+        rx: 36
+        fill: '#25283D'
+    - tag: rect
+      attrs:
+        x: 276
+        y: 698
+        width: 456
+        height: 72
+        rx: 36
+        fill: '#25283D'
+    - tag: circle
+      attrs:
+        cx: 710
+        cy: 290
+        r: 82
+        fill: '#238F99'
+    - tag: circle
+      attrs:
+        cx: 628
+        cy: 512
+        r: 82
+        fill: '#D6A13E'
+    - tag: circle
+      attrs:
+        cx: 754
+        cy: 734
+        r: 82
+        fill: '#238F99'

@@ -1,0 +1,33 @@
+schemaVersion: 1
+id: ui:sign-out
+category: security_people
+labels:
+  en: sign out
+  zh-CN: 退出登录
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An outgoing arrow leaves a door frame located on the left.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 12 3 H 4 V 21 H 12
+    - tag: line
+      attrs:
+        x1: 10
+        y1: 12
+        x2: 21
+        y2: 12
+    - tag: polyline
+      attrs:
+        points: 17,8 21,12 17,16

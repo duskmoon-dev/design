@@ -1,0 +1,37 @@
+schemaVersion: 1
+id: ui:file-image
+category: files
+labels:
+  en: file image
+  zh-CN: 图片文件
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A small horizon, mountain pair and sun dot identify image content inside a sheet.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 5 3 H 14 L 20 9 V 21 H 5 Z
+    - tag: path
+      attrs:
+        d: M 14 3 V 9 H 20
+    - tag: circle
+      attrs:
+        cx: 9
+        cy: 10.5
+        r: 0.9
+        fill: currentColor
+        stroke: none
+    - tag: polyline
+      attrs:
+        points: 7.5,18 11,13 14,16.5 16,14.5 18,18

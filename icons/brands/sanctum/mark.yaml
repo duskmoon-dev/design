@@ -1,0 +1,157 @@
+schemaVersion: 1
+id: brand:sanctum
+category: brand
+phase: brand
+labels:
+  en: Sanctum
+  zh-CN: 个人资料空间
+rtl: none
+status: draft
+defaultVariant: mark
+viewBox:
+- 0
+- 0
+- 1024
+- 1024
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A stable enclosure opens around a smaller sheltered chamber and one central
+    point, emphasizing ownership without institutional symbols.
+variants:
+  mark:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 176 298 L 512 136 L 848 298 L 848 820 C 848 858 826 880 788 880 L 236
+          880 C 198 880 176 858 176 820 Z M 288 370 L 288 768 L 736 768 L 736 370
+          L 512 262 Z
+        fill: '#25283D'
+        fill-rule: evenodd
+    - tag: rect
+      attrs:
+        x: 400
+        y: 426
+        width: 224
+        height: 250
+        rx: 68
+        fill: '#7465C7'
+    - tag: circle
+      attrs:
+        cx: 512
+        cy: 506
+        r: 40
+        fill: '#D6A13E'
+    - tag: rect
+      attrs:
+        x: 490
+        y: 524
+        width: 44
+        height: 82
+        rx: 16
+        fill: '#D6A13E'
+  mono:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 176 298 L 512 136 L 848 298 L 848 820 C 848 858 826 880 788 880 L 236
+          880 C 198 880 176 858 176 820 Z M 288 370 L 288 768 L 736 768 L 736 370
+          L 512 262 Z
+        fill: currentColor
+        fill-rule: evenodd
+    - tag: rect
+      attrs:
+        x: 400
+        y: 426
+        width: 224
+        height: 250
+        rx: 68
+        fill: currentColor
+    - tag: circle
+      attrs:
+        cx: 512
+        cy: 506
+        r: 40
+        fill: currentColor
+    - tag: rect
+      attrs:
+        x: 490
+        y: 524
+        width: 44
+        height: 82
+        rx: 16
+        fill: currentColor
+  reversed:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 176 298 L 512 136 L 848 298 L 848 820 C 848 858 826 880 788 880 L 236
+          880 C 198 880 176 858 176 820 Z M 288 370 L 288 768 L 736 768 L 736 370
+          L 512 262 Z
+        fill: '#FFFFFF'
+        fill-rule: evenodd
+    - tag: rect
+      attrs:
+        x: 400
+        y: 426
+        width: 224
+        height: 250
+        rx: 68
+        fill: '#FFFFFF'
+    - tag: circle
+      attrs:
+        cx: 512
+        cy: 506
+        r: 40
+        fill: '#FFFFFF'
+    - tag: rect
+      attrs:
+        x: 490
+        y: 524
+        width: 44
+        height: 82
+        rx: 16
+        fill: '#FFFFFF'
+  small:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 176 298 L 512 136 L 848 298 L 848 820 C 848 858 826 880 788 880 L 236
+          880 C 198 880 176 858 176 820 Z M 288 370 L 288 768 L 736 768 L 736 370
+          L 512 262 Z
+        fill: '#25283D'
+        fill-rule: evenodd
+    - tag: rect
+      attrs:
+        x: 400
+        y: 426
+        width: 224
+        height: 250
+        rx: 68
+        fill: '#7465C7'
+    - tag: circle
+      attrs:
+        cx: 512
+        cy: 506
+        r: 40
+        fill: '#D6A13E'
+    - tag: rect
+      attrs:
+        x: 490
+        y: 524
+        width: 44
+        height: 82
+        rx: 16
+        fill: '#D6A13E'

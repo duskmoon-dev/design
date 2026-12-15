@@ -1,0 +1,26 @@
+schemaVersion: 1
+id: ui:radio-unchecked
+category: selection
+labels:
+  en: radio unchecked
+  zh-CN: 单选未选
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A single open circle remains distinct from a square checkbox.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 12
+        r: 9

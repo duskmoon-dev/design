@@ -1,0 +1,33 @@
+schemaVersion: 1
+id: ui:image-off
+category: chat_media
+labels:
+  en: image off
+  zh-CN: 隐藏图片
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A diagonal slash interrupts the image frame and mountain motif without an error badge.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 8 3 H 19 Q 21 3 21 5 V 16 M 17 21 H 5 Q 3 21 3 19 V 8
+    - tag: polyline
+      attrs:
+        points: 4,18 9,13 13,17
+    - tag: line
+      attrs:
+        x1: 3.5
+        y1: 3.5
+        x2: 20.5
+        y2: 20.5

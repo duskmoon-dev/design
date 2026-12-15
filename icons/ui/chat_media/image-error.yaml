@@ -1,0 +1,70 @@
+schemaVersion: 1
+id: ui:image-error
+category: chat_media
+labels:
+  en: image error
+  zh-CN: 图片加载失败
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An image frame stops before a distinct circular error badge, preserving the difference from image-off.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 11 21 H 5 Q 3 21 3 19 V 5 Q 3 3 5 3 H 19 Q 21 3 21 5 V 11
+    - tag: circle
+      attrs:
+        cx: 8
+        cy: 8
+        r: 1.1
+        fill: currentColor
+        stroke: none
+    - tag: polyline
+      attrs:
+        points: 3.5,18 9,12 12,15
+    - tag: circle
+      attrs:
+        cx: 18
+        cy: 18
+        r: 3.7
+    - tag: line
+      attrs:
+        x1: 18
+        y1: 15.8
+        x2: 18
+        y2: 18
+    - tag: circle
+      attrs:
+        cx: 18
+        cy: 20
+        r: 0.55
+        fill: currentColor
+        stroke: none
+  solid:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 5 2 H 19 Q 22 2 22 5 V 11 H 19 V 5 H 5 V 17 L 9 12 L 13 16 L 11 22 H 5 Q 2 22 2 19 V 5 Q
+          2 2 5 2 Z
+    - tag: circle
+      attrs:
+        cx: 8
+        cy: 8
+        r: 1.4
+        fill: currentColor
+        stroke: none
+    - tag: path
+      attrs:
+        d: M 14 18 A 4 4 0 1 0 22 18 A 4 4 0 1 0 14 18 Z M 17.4 15.2 H 18.6 V 18.5 H 17.4 Z M 17.35 20.1
+          A 0.65 0.65 0 1 0 18.65 20.1 A 0.65 0.65 0 1 0 17.35 20.1 Z
+        fill-rule: evenodd

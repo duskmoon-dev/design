@@ -134,7 +134,10 @@ describe('Sunshine approved palette and shipped targets', () => {
       run('generate', '--target', 'all');
       run('docs');
       const first = files(join(directory, 'generated'));
-      expect(first).toEqual(files(join(ROOT, 'generated')));
+      // The token emitter must reproduce every token artifact. Icon artifacts
+      // are validated independently by scripts/icons/icons.test.ts and check.
+      const shippedTokens = Object.fromEntries(Object.entries(files(join(ROOT, 'generated'))).filter(([path]) => !path.startsWith('icons/')));
+      expect(first).toEqual(shippedTokens);
       for (const target of ['typescript', 'dart', 'json', 'css', 'all']) run('generate', '--target', target);
       run('docs');
       expect(files(join(directory, 'generated'))).toEqual(first);

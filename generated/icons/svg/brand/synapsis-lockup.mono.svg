@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1136 192" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
+  <path d="M 79.5 36 C 45 36 26.25 60 26.25 96 C 26.25 132 45 156 79.5 156 L 79.5 135 C 60 135 47.25 119.625 47.25 96 C 47.25 72.375 60 57 79.5 57 Z" fill="currentColor" stroke="none"/>
+  <path d="M 112.5 36 C 147 36 165.75 60 165.75 96 C 165.75 132 147 156 112.5 156 L 112.5 135 C 132 135 144.75 119.625 144.75 96 C 144.75 72.375 132 57 112.5 57 Z" fill="currentColor" stroke="none"/>
+  <rect fill="currentColor" height="17.25" rx="8.625" stroke="none" width="69.75" x="61.125" y="87.375"/>
+  <circle cx="61.125" cy="96" fill="currentColor" r="11.625" stroke="none"/>
+  <circle cx="130.875" cy="96" fill="currentColor" r="11.625" stroke="none"/>
+  <polyline points="304 56 288 40 240 40 224 56 224 80 240 96 288 96 304 112 304 136 288 152 240 152 224 136"/>
+  <polyline points="336 40 376 96 416 40"/>
+  <polyline points="376 96 376 152"/>
+  <polyline points="448 152 448 40 528 152 528 40"/>
+  <polyline points="560 152 600 40 640 152"/>
+  <polyline points="576 112 624 112"/>
+  <polyline points="672 152 672 40 736 40 752 56 752 80 736 96 672 96"/>
+  <polyline points="864 56 848 40 800 40 784 56 784 80 800 96 848 96 864 112 864 136 848 152 800 152 784 136"/>
+  <polyline points="896 40 976 40"/>
+  <polyline points="936 40 936 152"/>
+  <polyline points="896 152 976 152"/>
+  <polyline points="1088 56 1072 40 1024 40 1008 56 1008 80 1024 96 1072 96 1088 112 1088 136 1072 152 1024 152 1008 136"/>
+</svg>

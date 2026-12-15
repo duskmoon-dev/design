@@ -1,0 +1,82 @@
+// Explicit browser gate; not automatically imported by the Bun unit runner.
+const {chromium}=require('playwright');
+const {existsSync,mkdirSync,writeFileSync}=require('node:fs');
+const {resolve}=require('node:path');
+const {pathToFileURL}=require('node:url');
+const assert=require('node:assert/strict');
+
+async function main(){
+  const root=resolve(__dirname,'..');
+  const entry=resolve(root,'_site/icons/index.html');
+  if(!existsSync(entry))throw new Error('Build the atlas with bun run build:pages first');
+  const evidence=resolve(root,'_site/icons/evidence');mkdirSync(evidence,{recursive:true});
+  const executablePath=process.env.CHROMIUM_PATH||(existsSync('/usr/lib/chromium/chromium')?'/usr/lib/chromium/chromium':undefined);
+  const browser=await chromium.launch({headless:true,executablePath,args:['--no-sandbox']});
+  const page=await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:1});
+  const errors=[],network=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  page.on('request',request=>{if(/^https?:/.test(request.url()))network.push(request.url())});
+  const checks=[];
+  try{
+    await page.goto(pathToFileURL(entry).href);
+    await page.waitForFunction(()=>document.querySelectorAll('.card').length===241);
+    assert.equal(await page.locator('.card').count(),241);checks.push('241 UI definitions render');
+    assert.equal(await page.locator('#variant-count').textContent(),'274');
+    for(const [query,id]of [['mdi:magnify','ui:search'],['attachment.remove','ui:close'],['queue.confirm-edit','ui:check']]){
+      await page.locator('#search').fill(query);
+      assert.equal(await page.locator('.card').count(),1);
+      assert.equal(await page.locator('.card').getAttribute('aria-label'),'Inspect '+id);
+    }
+    checks.push('canonical, role and legacy-name search');
+    await page.locator('#search').fill('no-such-icon-837283');
+    assert.equal(await page.locator('.card').count(),0);assert.equal(await page.locator('#empty').isVisible(),true);
+    await page.locator('#search').fill('');
+    await page.locator('[aria-label="Inspect ui:star"]').click();
+    assert.equal(await page.locator('#inspector').isVisible(),true);
+    await page.locator('#preview-variants button').filter({hasText:/^solid$/}).click();
+    assert.equal(await page.locator('#specimens svg').first().getAttribute('fill'),'currentColor');
+    const downloadPromise=page.waitForEvent('download');await page.locator('#download-svg').click();
+    const download=await downloadPromise;assert.equal(download.suggestedFilename(),'ui-star.solid.svg');
+    await page.keyboard.press('Escape');assert.equal(await page.locator('#inspector').isVisible(),false);
+    assert.equal(await page.evaluate(()=>document.activeElement.getAttribute('aria-label')),'Inspect ui:star');
+    checks.push('solid/outline inspection, SVG download and modal focus restoration');
+    await page.locator('#rtl').click();
+    assert.match(await page.locator('[data-role="navigation.back"] svg').evaluate(x=>getComputedStyle(x).transform),/matrix\(-1/);
+    assert.equal(await page.locator('[aria-label="Inspect ui:arrow-left"] svg').evaluate(x=>getComputedStyle(x).transform),'none');
+    checks.push('logical navigation mirrors in RTL while physical arrows do not');
+    await page.locator('#rtl').click();
+    for(const theme of ['sunshine','moonlight','forest','ocean']){
+      await page.locator('#theme').selectOption(theme);
+      assert.ok((await page.locator('body').evaluate(x=>getComputedStyle(x).color)).startsWith('rgb'));
+      assert.equal(await page.locator('.card svg').count(),241);
+    }
+    checks.push('all four token themes render');
+    await page.locator('#theme').selectOption('sunshine');
+    await page.screenshot({path:resolve(evidence,'atlas-desktop.png'),fullPage:true});
+    for(const width of [390,320]){
+      await page.setViewportSize({width,height:844});
+      const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
+      assert.ok(overflow<=1,'Unexpected horizontal overflow at '+width+': '+overflow);
+    }
+    await page.screenshot({path:resolve(evidence,'atlas-mobile.png'),fullPage:true});
+    checks.push('390px and 320px layouts have no horizontal overflow');
+    await page.setViewportSize({width:1440,height:1000});
+    await page.locator('#collection').selectOption('brand');
+    assert.equal(await page.locator('.card').count(),8);
+    await page.screenshot({path:resolve(evidence,'brand-marks.png'),fullPage:true});
+    await page.locator('#collection').selectOption('brand-assets');assert.equal(await page.locator('.card').count(),24);
+    checks.push('8 brand marks and 24 independently addressable brand assets');
+    const retina=await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:2});
+    await retina.goto(pathToFileURL(entry).href);
+    assert.equal(await retina.evaluate(()=>devicePixelRatio),2);
+    assert.equal(await retina.locator('.card svg').count(),241);
+    assert.equal(await retina.locator('[aria-label="Inspect ui:search"] svg').evaluate(x=>x.getBoundingClientRect().width),24);
+    await retina.screenshot({path:resolve(evidence,'atlas-retina.png')});await retina.close();
+    checks.push('2x pixel density preserves the 24px layout contract');
+    assert.deepEqual(errors,[]);assert.deepEqual(network,[]);
+    checks.push('no page errors or network dependencies');
+    writeFileSync(resolve(evidence,'browser-report.json'),JSON.stringify({browser:await browser.version(),checks,errors,network,screenshots:['atlas-desktop.png','atlas-mobile.png','brand-marks.png','atlas-retina.png']},null,2)+'\n');
+    console.log(JSON.stringify({passed:checks.length,checks},null,2));
+  }finally{await browser.close()}
+}
+main().catch(error=>{console.error(error);process.exitCode=1});

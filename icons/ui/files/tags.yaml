@@ -1,0 +1,32 @@
+schemaVersion: 1
+id: ui:tags
+category: files
+labels:
+  en: tags
+  zh-CN: 标签集合
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two staggered tags preserve separate edges and one readable front attachment hole.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 9 3 H 13.5 L 21.5 11 L 19 13.5
+    - tag: polygon
+      attrs:
+        points: 3.5,7 10,7 18,15 11.5,21.5 3.5,13.5
+    - tag: circle
+      attrs:
+        cx: 6.7
+        cy: 10.2
+        r: 1

@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: ui:arrow-down
+category: navigation
+labels:
+  en: arrow down
+  zh-CN: 下箭头
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A downward shaft with an open triangular head, distinct from download by omitting a tray.
+variants:
+  outline:
+    nodes:
+    - tag: line
+      attrs:
+        x1: 12
+        y1: 4
+        x2: 12
+        y2: 20
+    - tag: polyline
+      attrs:
+        points: 6,14 12,20 18,14

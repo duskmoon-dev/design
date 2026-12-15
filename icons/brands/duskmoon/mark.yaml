@@ -1,0 +1,109 @@
+schemaVersion: 1
+id: brand:duskmoon
+category: brand
+phase: brand
+labels:
+  en: Duskmoon
+  zh-CN: Duskmoon
+rtl: none
+status: draft
+defaultVariant: mark
+viewBox:
+- 0
+- 0
+- 1024
+- 1024
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An offset lunar arc opens toward a low sun; a short horizon binds the two
+    bodies into one compact silhouette.
+variants:
+  mark:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 704 184 C 531 111 324 168 234 333 C 141 504 194 718 355 815 C 487 895
+          648 865 752 776 C 582 795 435 700 394 554 C 346 384 473 214 704 184 Z
+        fill: '#25283D'
+    - tag: circle
+      attrs:
+        cx: 690
+        cy: 440
+        r: 118
+        fill: '#D6A13E'
+    - tag: rect
+      attrs:
+        x: 478
+        y: 646
+        width: 354
+        height: 64
+        rx: 32
+        fill: '#D6A13E'
+  mono:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 704 184 C 531 111 324 168 234 333 C 141 504 194 718 355 815 C 487 895
+          648 865 752 776 C 582 795 435 700 394 554 C 346 384 473 214 704 184 Z
+        fill: currentColor
+    - tag: circle
+      attrs:
+        cx: 690
+        cy: 440
+        r: 118
+        fill: currentColor
+    - tag: rect
+      attrs:
+        x: 478
+        y: 646
+        width: 354
+        height: 64
+        rx: 32
+        fill: currentColor
+  reversed:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 704 184 C 531 111 324 168 234 333 C 141 504 194 718 355 815 C 487 895
+          648 865 752 776 C 582 795 435 700 394 554 C 346 384 473 214 704 184 Z
+        fill: '#FFFFFF'
+    - tag: circle
+      attrs:
+        cx: 690
+        cy: 440
+        r: 118
+        fill: '#FFFFFF'
+    - tag: rect
+      attrs:
+        x: 478
+        y: 646
+        width: 354
+        height: 64
+        rx: 32
+        fill: '#FFFFFF'
+  small:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 716 176 C 518 116 318 189 233 367 C 139 563 238 791 439 846 C 553 876
+          663 844 745 773 C 545 784 399 641 408 474 C 416 316 548 198 716 176 Z
+        fill: '#25283D'
+    - tag: circle
+      attrs:
+        cx: 700
+        cy: 440
+        r: 132
+        fill: '#D6A13E'

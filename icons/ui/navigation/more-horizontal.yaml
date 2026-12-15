@@ -1,0 +1,42 @@
+schemaVersion: 1
+id: ui:more-horizontal
+category: navigation
+labels:
+  en: more horizontal
+  zh-CN: 横向更多
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three evenly spaced horizontal dots, rendered as circles rather than font punctuation.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 5
+        cy: 12
+        r: 1.4
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 12
+        r: 1.4
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 19
+        cy: 12
+        r: 1.4
+        fill: currentColor
+        stroke: none

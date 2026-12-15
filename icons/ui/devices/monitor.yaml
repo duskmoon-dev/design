@@ -1,0 +1,40 @@
+schemaVersion: 1
+id: ui:monitor
+category: devices
+labels:
+  en: monitor
+  zh-CN: 显示器
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A wide display panel is supported by one central stem and a flat foot.
+variants:
+  outline:
+    nodes:
+    - tag: rect
+      attrs:
+        x: 3
+        y: 4
+        width: 18
+        height: 13
+        rx: 1.6
+    - tag: line
+      attrs:
+        x1: 12
+        y1: 17
+        x2: 12
+        y2: 21
+    - tag: line
+      attrs:
+        x1: 8
+        y1: 21
+        x2: 16
+        y2: 21

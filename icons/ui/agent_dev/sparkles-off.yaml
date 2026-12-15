@@ -1,0 +1,33 @@
+schemaVersion: 1
+id: ui:sparkles-off
+category: agent_dev
+labels:
+  en: sparkles off
+  zh-CN: 关闭智能辅助
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The large glint is broken by a visible slash while the small glint preserves family recognition.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 10 5 L 12.4 10.6 L 18 13 L 15 14.3 M 11.3 18 L 10 21 L 7.6 15.4 L 2 13 L 5.8 11.4
+    - tag: polygon
+      attrs:
+        points: 19,2.5 20,5 22,6 20,7 19,9.5 18,7 16,6 18,5
+    - tag: line
+      attrs:
+        x1: 3.5
+        y1: 3.5
+        x2: 20.5
+        y2: 20.5

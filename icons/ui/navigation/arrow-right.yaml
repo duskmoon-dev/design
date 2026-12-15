@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: ui:arrow-right
+category: navigation
+labels:
+  en: arrow right
+  zh-CN: 右箭头
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A six-unit angled arrowhead and a long horizontal shaft pointing physically right.
+variants:
+  outline:
+    nodes:
+    - tag: line
+      attrs:
+        x1: 4
+        y1: 12
+        x2: 20
+        y2: 12
+    - tag: polyline
+      attrs:
+        points: 14,6 20,12 14,18

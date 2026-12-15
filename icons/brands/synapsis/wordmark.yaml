@@ -1,0 +1,162 @@
+schemaVersion: 1
+id: brand:synapsis-wordmark
+category: brand
+phase: brand
+labels:
+  en: Synapsis
+  zh-CN: 连接
+rtl: none
+status: draft
+defaultVariant: mark
+viewBox:
+- 0
+- 0
+- 944
+- 176
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Independently constructed monoline uppercase wordmark; lettering is an editable
+    draft and uses no imported font outlines.
+variants:
+  mark:
+    style:
+      fill: none
+      stroke: '#25283D'
+      stroke-width: 12
+      stroke-linecap: round
+      stroke-linejoin: round
+    nodes:
+    - tag: polyline
+      attrs:
+        points: 112,48 96,32 48,32 32,48 32,72 48,88 96,88 112,104 112,128 96,144
+          48,144 32,128
+    - tag: polyline
+      attrs:
+        points: 144,32 184,88 224,32
+    - tag: polyline
+      attrs:
+        points: 184,88 184,144
+    - tag: polyline
+      attrs:
+        points: 256,144 256,32 336,144 336,32
+    - tag: polyline
+      attrs:
+        points: 368,144 408,32 448,144
+    - tag: polyline
+      attrs:
+        points: 384,104 432,104
+    - tag: polyline
+      attrs:
+        points: 480,144 480,32 544,32 560,48 560,72 544,88 480,88
+    - tag: polyline
+      attrs:
+        points: 672,48 656,32 608,32 592,48 592,72 608,88 656,88 672,104 672,128 656,144
+          608,144 592,128
+    - tag: polyline
+      attrs:
+        points: 704,32 784,32
+    - tag: polyline
+      attrs:
+        points: 744,32 744,144
+    - tag: polyline
+      attrs:
+        points: 704,144 784,144
+    - tag: polyline
+      attrs:
+        points: 896,48 880,32 832,32 816,48 816,72 832,88 880,88 896,104 896,128 880,144
+          832,144 816,128
+  mono:
+    style:
+      fill: none
+      stroke: currentColor
+      stroke-width: 12
+      stroke-linecap: round
+      stroke-linejoin: round
+    nodes:
+    - tag: polyline
+      attrs:
+        points: 112,48 96,32 48,32 32,48 32,72 48,88 96,88 112,104 112,128 96,144
+          48,144 32,128
+    - tag: polyline
+      attrs:
+        points: 144,32 184,88 224,32
+    - tag: polyline
+      attrs:
+        points: 184,88 184,144
+    - tag: polyline
+      attrs:
+        points: 256,144 256,32 336,144 336,32
+    - tag: polyline
+      attrs:
+        points: 368,144 408,32 448,144
+    - tag: polyline
+      attrs:
+        points: 384,104 432,104
+    - tag: polyline
+      attrs:
+        points: 480,144 480,32 544,32 560,48 560,72 544,88 480,88
+    - tag: polyline
+      attrs:
+        points: 672,48 656,32 608,32 592,48 592,72 608,88 656,88 672,104 672,128 656,144
+          608,144 592,128
+    - tag: polyline
+      attrs:
+        points: 704,32 784,32
+    - tag: polyline
+      attrs:
+        points: 744,32 744,144
+    - tag: polyline
+      attrs:
+        points: 704,144 784,144
+    - tag: polyline
+      attrs:
+        points: 896,48 880,32 832,32 816,48 816,72 832,88 880,88 896,104 896,128 880,144
+          832,144 816,128
+  reversed:
+    style:
+      fill: none
+      stroke: '#FFFFFF'
+      stroke-width: 12
+      stroke-linecap: round
+      stroke-linejoin: round
+    nodes:
+    - tag: polyline
+      attrs:
+        points: 112,48 96,32 48,32 32,48 32,72 48,88 96,88 112,104 112,128 96,144
+          48,144 32,128
+    - tag: polyline
+      attrs:
+        points: 144,32 184,88 224,32
+    - tag: polyline
+      attrs:
+        points: 184,88 184,144
+    - tag: polyline
+      attrs:
+        points: 256,144 256,32 336,144 336,32
+    - tag: polyline
+      attrs:
+        points: 368,144 408,32 448,144
+    - tag: polyline
+      attrs:
+        points: 384,104 432,104
+    - tag: polyline
+      attrs:
+        points: 480,144 480,32 544,32 560,48 560,72 544,88 480,88
+    - tag: polyline
+      attrs:
+        points: 672,48 656,32 608,32 592,48 592,72 608,88 656,88 672,104 672,128 656,144
+          608,144 592,128
+    - tag: polyline
+      attrs:
+        points: 704,32 784,32
+    - tag: polyline
+      attrs:
+        points: 744,32 744,144
+    - tag: polyline
+      attrs:
+        points: 704,144 784,144
+    - tag: polyline
+      attrs:
+        points: 896,48 880,32 832,32 816,48 816,72 832,88 880,88 896,104 896,128 880,144
+          832,144 816,128

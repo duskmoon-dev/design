@@ -1,0 +1,4144 @@
+documentType: icon-catalog
+schemaVersion: 1
+catalogVersion: 0.1.0-draft
+asOf: '2026-12-15'
+status: draft
+canonicalCount: 241
+phaseCounts:
+  P0: 155
+  P1: 86
+note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
+  implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
+  Migration aliases remain separately reviewed.
+uiDefaults:
+  viewBox:
+  - 0
+  - 0
+  - 24
+  - 24
+  strokeWidth: 2
+  strokeLinecap: round
+  strokeLinejoin: round
+  paint: currentColor
+  defaultVariant: outline
+icons:
+- id: ui:home
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 主页
+    en: home
+  brief: 独立绘制表达“主页”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/navigation/home.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:dashboard
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 仪表盘
+    en: dashboard
+  brief: 独立绘制表达“仪表盘”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:view-dashboard
+  - mdi:view-dashboard-outline
+  source: icons/ui/navigation/dashboard.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:menu
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 菜单
+    en: menu
+  brief: 三条等重横线，行距在16px仍清晰。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:menu
+  - mdi:menu
+  source: icons/ui/navigation/menu.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:arrow-left
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 左箭头
+    en: arrow left
+  brief: 带杆左箭头；物理方向与navigation.back的镜像策略分离。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - fluent:back
+  - material:arrow_back
+  - mdi:arrow-left
+  source: icons/ui/navigation/arrow-left.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:arrow-right
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 右箭头
+    en: arrow right
+  brief: 独立绘制表达“右箭头”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:arrow-right
+  - scoped-default:default row action
+  - scoped-default:grid action names
+  - scoped-default:row action enum
+  source: icons/ui/navigation/arrow-right.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:arrow-up
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 上箭头
+    en: arrow up
+  brief: 独立绘制表达“上箭头”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:arrow_upward
+  - scoped-default:column drag/move glyphs
+  - scoped-default:grid search/settings/column actions
+  source: icons/ui/navigation/arrow-up.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:arrow-down
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 下箭头
+    en: arrow down
+  brief: 独立绘制表达“下箭头”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:arrow_downward
+  - scoped-default:column drag/move glyphs
+  - scoped-default:grid search/settings/column actions
+  source: icons/ui/navigation/arrow-down.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chevron-left
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 左折角
+    en: chevron left
+  brief: 无杆的左向折角，和arrow-left保持明显差异。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - cupertino:chevron_back
+  - inline-helper:ICONS.chevronLeft
+  - inline-helper:ICONS.prev
+  - material:chevron_left
+  - mdi:chevron-left
+  - mdi:page-previous
+  - scoped-default:calendar previous/next period
+  - scoped-default:grid actions/settings/pagination
+  - scoped-default:pagination navigation and fields
+  - scoped-default:pagination/navigation/refresh
+  - scoped-default:table sorting/navigation
+  source: icons/ui/navigation/chevron-left.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chevron-right
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 右折角
+    en: chevron right
+  brief: 独立绘制表达“右折角”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - cupertino:chevron_forward
+  - inline-helper:ICONS.chevronRight
+  - inline-helper:ICONS.next
+  - inline-helper:cascader icon constants.chevronRightIcon
+  - inline-helper:select icon constants.chevronRightIcon
+  - material:chevron_right
+  - material:keyboard_arrow_right
+  - mdi:chevron-right
+  - mdi:page-next
+  - scoped-default:calendar previous/next period
+  - scoped-default:cascader defaults
+  - scoped-default:grid actions/settings/pagination
+  - scoped-default:pagination navigation and fields
+  - scoped-default:pagination/navigation/refresh
+  - scoped-default:select defaults
+  - scoped-default:table sorting/navigation
+  source: icons/ui/navigation/chevron-right.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chevron-up
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 上折角
+    en: chevron up
+  brief: 独立绘制表达“上折角”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:keyboard_arrow_up
+  source: icons/ui/navigation/chevron-up.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chevron-down
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 下折角
+    en: chevron down
+  brief: 独立绘制表达“下折角”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - cupertino:chevron_down
+  - inline-helper:cascader icon constants.chevronDownIcon
+  - inline-helper:select icon constants.chevronDownIcon
+  - material:expand_more
+  - material:keyboard_arrow_down
+  - mdi:chevron-down
+  - scoped-default:cascader defaults
+  - scoped-default:expand/collapse
+  - scoped-default:legacy select indicator
+  - scoped-default:page size and page jump
+  - scoped-default:pagination navigation and fields
+  - scoped-default:pagination/navigation/refresh
+  - scoped-default:select defaults
+  - scoped-default:select disclosure and clear
+  - scoped-default:select indicator
+  source: icons/ui/navigation/chevron-down.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chevrons-left
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 左双折角
+    en: chevrons left
+  brief: 独立绘制表达“左双折角”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:chevron-double-left
+  - scoped-default:menu expand/collapse
+  - scoped-default:pagination navigation and fields
+  - scoped-default:table sorting/navigation
+  source: icons/ui/navigation/chevrons-left.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chevrons-right
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 右双折角
+    en: chevrons right
+  brief: 独立绘制表达“右双折角”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:chevron-double-right
+  - scoped-default:menu expand/collapse
+  - scoped-default:pagination navigation and fields
+  - scoped-default:table sorting/navigation
+  source: icons/ui/navigation/chevrons-right.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:page-first
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 首页
+    en: page first
+  brief: 独立绘制表达“首页”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:ICONS.chevronFirst
+  - inline-helper:ICONS.first
+  source: icons/ui/navigation/page-first.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:page-last
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 末页
+    en: page last
+  brief: 独立绘制表达“末页”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:ICONS.chevronLast
+  - inline-helper:ICONS.last
+  source: icons/ui/navigation/page-last.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:more-horizontal
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 横向更多
+    en: more horizontal
+  brief: 独立绘制表达“横向更多”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - scoped-default:chat action text glyphs
+  - scoped-default:grid actions/settings/pagination
+  - scoped-default:overflow actions
+  - scoped-default:split dropdown trigger
+  source: icons/ui/navigation/more-horizontal.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:more-vertical
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 纵向更多
+    en: more vertical
+  brief: 独立绘制表达“纵向更多”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/navigation/more-vertical.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:external-link
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 外部链接
+    en: external link
+  brief: 独立绘制表达“外部链接”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - scoped-default:chat action text glyphs
+  source: icons/ui/navigation/external-link.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:sidebar-left
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 左侧栏
+    en: sidebar left
+  brief: 独立绘制表达“左侧栏”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:view_sidebar_outlined
+  source: icons/ui/navigation/sidebar-left.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:sidebar-right
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 右侧栏
+    en: sidebar right
+  brief: 独立绘制表达“右侧栏”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/navigation/sidebar-right.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:split-view
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 分屏
+    en: split view
+  brief: 独立绘制表达“分屏”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/navigation/split-view.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:maximize
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 最大化窗口
+    en: maximize
+  brief: 独立绘制表达“最大化窗口”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/navigation/maximize.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:minimize
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 最小化窗口
+    en: minimize
+  brief: 独立绘制表达“最小化窗口”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/navigation/minimize.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:expand
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 展开区域
+    en: expand
+  brief: 独立绘制表达“展开区域”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/navigation/expand.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:collapse
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 收起区域
+    en: collapse
+  brief: 独立绘制表达“收起区域”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/navigation/collapse.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:caret-down
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 下三角
+    en: caret down
+  brief: 实心下三角，和线性chevron-down作为明确不同几何保留。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:arrow_drop_down
+  source: icons/ui/navigation/caret-down.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:page-jump
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 跳页
+    en: page jump
+  brief: 进入指定页的动作，区别于下一页和末页。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - scoped-default:grid actions/settings/pagination
+  - scoped-default:page size and page jump
+  - scoped-default:pagination navigation and fields
+  - scoped-default:pagination/navigation/refresh
+  source: icons/ui/navigation/page-jump.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:fullscreen
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 进入全屏
+    en: fullscreen
+  brief: 向外的角标构图，表示进入全屏。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:editor toolbar constants.ICON_FULLSCREEN
+  - material:fullscreen
+  - scoped-default:editor toolbar
+  source: icons/ui/navigation/fullscreen.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:fullscreen-exit
+  category: navigation
+  categoryLabel: 导航与方向
+  phase: P0
+  labels:
+    zh-CN: 退出全屏
+    en: fullscreen exit
+  brief: 向内的角标构图，表示退出全屏；不表达窗口最小化。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:editor toolbar constants.ICON_EXIT_FULLSCREEN
+  - material:fullscreen_exit
+  - scoped-default:editor toolbar
+  source: icons/ui/navigation/fullscreen-exit.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:add
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 新增
+    en: add
+  brief: 水平与竖直等重的中心十字，端点与close/check的笔触统一。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:actionIcon.add
+  - material:add
+  - mdi:plus
+  - scoped-default:grid action names
+  source: icons/ui/actions/add.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:minus
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 减少
+    en: minus
+  brief: 独立绘制表达“减少”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/actions/minus.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:close
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 关闭
+    en: close
+  brief: 两条对角线形成均衡叉号；不表达删除或错误状态。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - fluent:chrome_close
+  - inline-helper:ComposerIcon.remove
+  - inline-helper:QueueActionIcon.cancel
+  - inline-helper:cancel
+  - inline-helper:cascader icon constants.closeIcon
+  - inline-helper:getActionIcon.remove
+  - inline-helper:select icon constants.closeIcon
+  - material:clear
+  - material:close
+  - mdi:close
+  - scoped-default:authoritative queue action helper
+  - scoped-default:cascader defaults
+  - scoped-default:chat action text glyphs
+  - scoped-default:chip dismissal
+  - scoped-default:composer action helper
+  - scoped-default:drawer close
+  - scoped-default:grid search/settings/column actions
+  - scoped-default:queued message and controls
+  - scoped-default:result status
+  - scoped-default:select defaults
+  - scoped-default:select disclosure and clear
+  - scoped-default:uploaded file removal/file type/drop zone
+  source: icons/ui/actions/close.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:check
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 确认
+    en: check
+  brief: 长短边不对称的确认勾，光学中心向左下校正。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - cupertino:checkmark
+  - inline-helper:QueueActionIcon.save
+  - inline-helper:cascader icon constants.checkIcon
+  - inline-helper:copy button constants.CHECK_ICON
+  - inline-helper:editor toolbar constants.ICON_CHECK
+  - inline-helper:save
+  - inline-helper:select icon constants.checkIcon
+  - material:check
+  - mdi:check
+  - scoped-default:authoritative queue action helper
+  - scoped-default:cascader defaults
+  - scoped-default:copy code and copied state
+  - scoped-default:editor toolbar
+  - scoped-default:result status
+  - scoped-default:select defaults
+  - scoped-default:step completion
+  source: icons/ui/actions/check.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:edit
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 编辑
+    en: edit
+  brief: 独立铅笔比例与笔尖，保留足够内间隙。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:Edit
+  - inline-helper:GridRowActionIcon.Edit
+  - inline-helper:QueueActionIcon.edit
+  - inline-helper:actionIcon.edit
+  - inline-helper:edit
+  - inline-helper:getActionIcon.edit
+  - material:edit
+  - material:edit_note
+  - mdi:pencil
+  - mdi:pencil-outline
+  - scoped-default:authoritative queue action helper
+  - scoped-default:chat action text glyphs
+  - scoped-default:grid action names
+  - scoped-default:row action enum
+  source: icons/ui/actions/edit.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:save
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 保存
+    en: save
+  brief: 持久化保存图形，与确认check及保存成功save-check区分。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:content-save-outline
+  - scoped-default:draft save and reload
+  source: icons/ui/actions/save.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:copy
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 复制
+    en: copy
+  brief: 错位双页，前后轮廓在小尺寸不粘连。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:copy button constants.COPY_ICON
+  - inline-helper:editor toolbar constants.ICON_COPY
+  - inline-helper:getActionIcon.copy
+  - material:copy
+  - mdi:content-copy
+  - scoped-default:chat action text glyphs
+  - scoped-default:copy code and copied state
+  - scoped-default:editor toolbar
+  source: icons/ui/actions/copy.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:cut
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 剪切
+    en: cut
+  brief: 独立绘制表达“剪切”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:cut
+  source: icons/ui/actions/cut.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:paste
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 粘贴
+    en: paste
+  brief: 独立绘制表达“粘贴”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:content_paste
+  - material:paste
+  source: icons/ui/actions/paste.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:undo
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 撤销
+    en: undo
+  brief: 独立绘制表达“撤销”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:editor toolbar constants.ICON_UNDO
+  - material:undo
+  - scoped-default:editor toolbar
+  source: icons/ui/actions/undo.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:redo
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 重做
+    en: redo
+  brief: 独立绘制表达“重做”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:editor toolbar constants.ICON_REDO
+  - material:redo
+  - scoped-default:editor toolbar
+  source: icons/ui/actions/redo.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:search
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 搜索
+    en: search
+  brief: 开放圆弧镜面与清晰斜柄，16px下镜面负空间仍能辨认。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:cascader icon constants.searchIcon
+  - inline-helper:select icon constants.searchIcon
+  - material:search
+  - mdi:magnify
+  - scoped-default:cascader defaults
+  - scoped-default:grid search/settings/column actions
+  - scoped-default:search
+  - scoped-default:select defaults
+  source: icons/ui/actions/search.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:replace
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 替换
+    en: replace
+  brief: 独立绘制表达“替换”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:find_replace
+  source: icons/ui/actions/replace.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:refresh
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 刷新
+    en: refresh
+  brief: 独立绘制表达“刷新”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:ComposerIcon.retry
+  - inline-helper:getActionIcon.regenerate
+  - inline-helper:getActionIcon.retry
+  - inline-helper:retry
+  - material:refresh
+  - mdi:refresh
+  - scoped-default:chat action text glyphs
+  - scoped-default:composer action helper
+  - scoped-default:draft save and reload
+  - scoped-default:grid actions/settings/pagination
+  - scoped-default:pagination/navigation/refresh
+  - scoped-default:refresh grid
+  source: icons/ui/actions/refresh.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:sync
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 同步
+    en: sync
+  brief: 独立绘制表达“同步”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - bsi:arrow-repeat
+  - material:autorenew
+  - material:sync
+  - mdi:sync
+  source: icons/ui/actions/sync.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:upload
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 上传
+    en: upload
+  brief: 独立绘制表达“上传”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:upload
+  - scoped-default:uploaded file removal/file type/drop zone
+  source: icons/ui/actions/upload.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:download
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 下载
+    en: download
+  brief: 独立绘制表达“下载”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:getActionIcon.download
+  - material:download
+  - scoped-default:chat action text glyphs
+  source: icons/ui/actions/download.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:share
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 分享
+    en: share
+  brief: 独立绘制表达“分享”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:getActionIcon.share
+  source: icons/ui/actions/share.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:link
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 链接
+    en: link
+  brief: 独立绘制表达“链接”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:link
+  - mdi:link
+  source: icons/ui/actions/link.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:link-off
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 断开链接
+    en: link off
+  brief: 独立绘制表达“断开链接”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:link_off
+  source: icons/ui/actions/link-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:trash
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 删除
+    en: trash
+  brief: 容器、盖与提手形成明确删除动作；不替代close。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:Delete
+  - inline-helper:GridRowActionIcon.Delete
+  - inline-helper:QueueActionIcon.remove
+  - inline-helper:actionIcon.delete
+  - inline-helper:getActionIcon.delete
+  - material:delete
+  - material:delete_outline
+  - mdi:delete
+  - mdi:delete-outline
+  - mdi:trash-can-outline
+  - scoped-default:authoritative queue action helper
+  - scoped-default:grid action names
+  - scoped-default:remove array item
+  - scoped-default:row action enum
+  source: icons/ui/actions/trash.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:archive
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 归档
+    en: archive
+  brief: 独立绘制表达“归档”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/actions/archive.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:drag-handle
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 拖动柄
+    en: drag handle
+  brief: 独立绘制表达“拖动柄”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - scoped-default:column drag/move glyphs
+  - scoped-default:grid search/settings/column actions
+  source: icons/ui/actions/drag-handle.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:settings
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 设置
+    en: settings
+  brief: 独立齿轮轮廓与中心负空间，避免过密齿数。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:settings
+  - mdi:cog
+  - mdi:cog-outline
+  - scoped-default:grid actions/settings/pagination
+  - scoped-default:grid display settings
+  - scoped-default:grid search/settings/column actions
+  source: icons/ui/actions/settings.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:sliders
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 调节
+    en: sliders
+  brief: 水平调节轨道与错位控制柄，与settings语义区分。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:tune
+  - scoped-default:advanced query and details
+  - scoped-default:advanced query and query details
+  - scoped-default:advanced search
+  source: icons/ui/actions/sliders.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:info-circle
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 信息
+    en: info circle
+  brief: 独立绘制表达“信息”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - bsi:info-circle
+  - inline-helper:PresentedIconGlyph.info
+  - inline-helper:defaultIcons.info
+  - material:info_outline
+  - mdi:information-outline
+  - scoped-default:advanced query and details
+  - scoped-default:advanced query and query details
+  - scoped-default:informational prompt
+  - scoped-default:notification status text glyphs
+  - scoped-default:query details
+  - scoped-default:result status
+  source: icons/ui/status/info-circle.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:warning-triangle
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 警告
+    en: warning triangle
+  brief: 三角警告轮廓与惊叹号；不和error-circle互换。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:PresentedIconGlyph.warning
+  - inline-helper:defaultIcons.warning
+  - mdi:alert-outline
+  - scoped-default:notification status text glyphs
+  - scoped-default:result status
+  source: icons/ui/status/warning-triangle.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:error-circle
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 错误
+    en: error circle
+  brief: 圆形错误标记，与warning的外形及success的内部记号区分。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - bsi:exclamation-circle
+  - inline-helper:PresentedIconGlyph.error
+  - inline-helper:defaultIcons.error
+  - material:error
+  - material:error_outline
+  - mdi:alert-circle-outline
+  - scoped-default:notification status text glyphs
+  source: icons/ui/status/error-circle.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:check-circle
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 成功
+    en: check circle
+  brief: 独立绘制表达“成功”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:PresentedIconGlyph.success
+  - inline-helper:defaultIcons.success
+  - material:check_circle
+  - material:check_circle_outline
+  - mdi:check-circle-outline
+  - scoped-default:notification status text glyphs
+  source: icons/ui/status/check-circle.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:close-circle
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 圆形关闭
+    en: close circle
+  brief: 独立绘制表达“圆形关闭”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - cupertino:xmark_circle_fill
+  - mdi:close-circle-outline
+  source: icons/ui/status/close-circle.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:help-circle
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 帮助
+    en: help circle
+  brief: 独立绘制表达“帮助”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/status/help-circle.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:minus-circle
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 圆形减号
+    en: minus circle
+  brief: 独立绘制表达“圆形减号”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/status/minus-circle.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:plus-circle
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 圆形加号
+    en: plus circle
+  brief: 独立绘制表达“圆形加号”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/status/plus-circle.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:loading
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 加载
+    en: loading
+  brief: 独立绘制表达“加载”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:cascader icon constants.loadingIcon
+  - scoped-default:cascader defaults
+  source: icons/ui/status/loading.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:clock
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 时间
+    en: clock
+  brief: 独立绘制表达“时间”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:schedule
+  - mdi:clock
+  source: icons/ui/status/clock.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:history
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 历史
+    en: history
+  brief: 独立绘制表达“历史”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:history
+  source: icons/ui/status/history.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:block
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 禁止
+    en: block
+  brief: 独立绘制表达“禁止”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - heroicons:no-symbol
+  source: icons/ui/status/block.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:eye
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 显示
+    en: eye
+  brief: 独立绘制表达“显示”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - heroicons:eye
+  - inline-helper:GridRowActionIcon.Open
+  - inline-helper:Open
+  - inline-helper:actionIcon.open
+  - material:visibility
+  - material:visibility_outlined
+  - mdi:eye
+  - mdi:eye-outline
+  source: icons/ui/status/eye.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:eye-off
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 隐藏
+    en: eye off
+  brief: 独立绘制表达“隐藏”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:visibility_off
+  source: icons/ui/status/eye-off.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:inbox
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 收件托盘
+    en: inbox
+  brief: 独立绘制表达“收件托盘”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/status/inbox.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:bell
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 通知
+    en: bell
+  brief: 独立绘制表达“通知”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/status/bell.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:bell-off
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P0
+  labels:
+    zh-CN: 关闭通知
+    en: bell off
+  brief: 独立绘制表达“关闭通知”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/status/bell-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:checkbox-unchecked
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 复选未选
+    en: checkbox unchecked
+  brief: 独立绘制表达“复选未选”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:check_box_outline_blank
+  source: icons/ui/selection/checkbox-unchecked.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:checkbox-checked
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 复选已选
+    en: checkbox checked
+  brief: 独立绘制表达“复选已选”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:check_box
+  source: icons/ui/selection/checkbox-checked.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:checkbox-indeterminate
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 复选混合
+    en: checkbox indeterminate
+  brief: 独立绘制表达“复选混合”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/selection/checkbox-indeterminate.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:radio-unchecked
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 单选未选
+    en: radio unchecked
+  brief: 独立绘制表达“单选未选”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/selection/radio-unchecked.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:radio-checked
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 单选已选
+    en: radio checked
+  brief: 独立绘制表达“单选已选”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/selection/radio-checked.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:list
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 列表
+    en: list
+  brief: 独立绘制表达“列表”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:format-list-bulleted
+  source: icons/ui/selection/list.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:list-ordered
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 有序列表
+    en: list ordered
+  brief: 独立绘制表达“有序列表”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:format-list-numbered
+  source: icons/ui/selection/list-ordered.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:grid
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 网格
+    en: grid
+  brief: 独立绘制表达“网格”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/selection/grid.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:table
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 表格
+    en: table
+  brief: 独立绘制表达“表格”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - scoped-default:grid actions/settings/pagination
+  - scoped-default:page size and page jump
+  - scoped-default:pagination navigation and fields
+  - scoped-default:pagination/navigation/refresh
+  source: icons/ui/selection/table.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:columns
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 列选择
+    en: columns
+  brief: 独立绘制表达“列选择”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - scoped-default:column chooser
+  source: icons/ui/selection/columns.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:filter
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 筛选
+    en: filter
+  brief: 独立绘制表达“筛选”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/selection/filter.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:filter-off
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 取消筛选
+    en: filter off
+  brief: 独立绘制表达“取消筛选”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/selection/filter-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:sort
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 排序
+    en: sort
+  brief: 独立绘制表达“排序”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:ICONS.sort
+  - scoped-default:table sorting/navigation
+  source: icons/ui/selection/sort.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:sort-ascending
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 升序
+    en: sort ascending
+  brief: 独立绘制表达“升序”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:ICONS.sortAsc
+  - scoped-default:table sorting/navigation
+  source: icons/ui/selection/sort-ascending.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:sort-descending
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 降序
+    en: sort descending
+  brief: 独立绘制表达“降序”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:ICONS.sortDesc
+  - scoped-default:table sorting/navigation
+  source: icons/ui/selection/sort-descending.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:pin
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 固定
+    en: pin
+  brief: 独立绘制表达“固定”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/selection/pin.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:pin-off
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P0
+  labels:
+    zh-CN: 取消固定
+    en: pin off
+  brief: 独立绘制表达“取消固定”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/selection/pin-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:text
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 文本
+    en: text
+  brief: 独立绘制表达“文本”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/editor/text.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:bold
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 粗体
+    en: bold
+  brief: 独立绘制表达“粗体”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:format-bold
+  source: icons/ui/editor/bold.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:italic
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 斜体
+    en: italic
+  brief: 独立绘制表达“斜体”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:format-italic
+  source: icons/ui/editor/italic.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:underline
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 下划线
+    en: underline
+  brief: 独立绘制表达“下划线”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:format-underline
+  source: icons/ui/editor/underline.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:strikethrough
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 删除线
+    en: strikethrough
+  brief: 独立绘制表达“删除线”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/editor/strikethrough.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:heading
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 标题
+    en: heading
+  brief: 独立绘制表达“标题”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/editor/heading.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:quote
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 引用
+    en: quote
+  brief: 独立绘制表达“引用”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/editor/quote.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:code
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 代码
+    en: code
+  brief: 独立绘制表达“代码”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:code
+  source: icons/ui/editor/code.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:code-block
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 代码块
+    en: code block
+  brief: 独立绘制表达“代码块”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/editor/code-block.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:list-check
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 任务列表
+    en: list check
+  brief: 独立绘制表达“任务列表”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/editor/list-check.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:align-left
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 左对齐
+    en: align left
+  brief: 独立绘制表达“左对齐”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/editor/align-left.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:align-center
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 居中
+    en: align center
+  brief: 独立绘制表达“居中”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/editor/align-center.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:align-right
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 右对齐
+    en: align right
+  brief: 独立绘制表达“右对齐”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/editor/align-right.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:case-sensitive
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 区分大小写
+    en: case sensitive
+  brief: 独立绘制表达“区分大小写”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:text_fields
+  source: icons/ui/editor/case-sensitive.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:regex
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 正则表达式
+    en: regex
+  brief: 独立绘制表达“正则表达式”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/editor/regex.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:text-wrap
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P0
+  labels:
+    zh-CN: 自动换行
+    en: text wrap
+  brief: 跨行折返的文本流，区别于普通text或replace。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:editor toolbar constants.ICON_WRAP
+  - scoped-default:editor toolbar
+  source: icons/ui/editor/text-wrap.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 文件
+    en: file
+  brief: 独立绘制表达“文件”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:insert_drive_file
+  - mdi:file
+  - mdi:file-outline
+  - scoped-default:uploaded file removal/file type/drop zone
+  source: icons/ui/files/file.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:file-text
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 文本文档
+    en: file text
+  brief: 独立纸张轮廓与少量文字线，不使用密集小刻线。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:description_outlined
+  - mdi:file-document-outline
+  - mdi:text-box-outline
+  source: icons/ui/files/file-text.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-code
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 代码文件
+    en: file code
+  brief: 独立绘制表达“代码文件”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/file-code.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-image
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 图片文件
+    en: file image
+  brief: 独立绘制表达“图片文件”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/file-image.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-audio
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 音频文件
+    en: file audio
+  brief: 独立绘制表达“音频文件”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/file-audio.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-video
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 视频文件
+    en: file video
+  brief: 独立绘制表达“视频文件”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/file-video.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-pdf
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: PDF文件
+    en: file pdf
+  brief: 独立绘制表达“PDF文件”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/file-pdf.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-diff
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 文件差异
+    en: file diff
+  brief: 独立绘制表达“文件差异”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/file-diff.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:folder
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 文件夹
+    en: folder
+  brief: 简化标签页文件夹，封闭与folder-open保持一致体系。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:folder
+  - mdi:folder-outline
+  source: icons/ui/files/folder.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:folder-open
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 打开文件夹
+    en: folder open
+  brief: 独立绘制表达“打开文件夹”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:folder_open
+  - mdi:folder-open-outline
+  source: icons/ui/files/folder-open.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:folder-add
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 新建文件夹
+    en: folder add
+  brief: 独立绘制表达“新建文件夹”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/folder-add.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:attachment
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 附件
+    en: attachment
+  brief: 独立绘制表达“附件”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:ComposerIcon.attach
+  - inline-helper:attach
+  - material:attach_file
+  - scoped-default:composer action helper
+  source: icons/ui/files/attachment.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:clipboard
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 剪贴板
+    en: clipboard
+  brief: 独立绘制表达“剪贴板”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/clipboard.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:book-open
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 打开的书
+    en: book open
+  brief: 独立绘制表达“打开的书”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/book-open.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:bookmark
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 书签
+    en: bookmark
+  brief: 独立绘制表达“书签”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:bookmark_border
+  source: icons/ui/files/bookmark.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:bookmarks
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 书签集合
+    en: bookmarks
+  brief: 独立绘制表达“书签集合”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:bookmarks_outlined
+  source: icons/ui/files/bookmarks.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:tag
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 标签
+    en: tag
+  brief: 独立绘制表达“标签”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/tag.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:tags
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 标签集合
+    en: tags
+  brief: 独立绘制表达“标签集合”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/tags.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-tree
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 文件树
+    en: file tree
+  brief: 独立绘制表达“文件树”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/files/file-tree.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:cloud-upload
+  category: files
+  categoryLabel: 文件与知识
+  phase: P0
+  labels:
+    zh-CN: 云端上传
+    en: cloud upload
+  brief: 独立绘制表达“云端上传”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:cloud-upload
+  source: icons/ui/files/cloud-upload.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chat
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 对话
+    en: chat
+  brief: 简洁气泡与尾部，区别于文件或提示面板。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/chat.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chat-text
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 文本消息
+    en: chat text
+  brief: 独立绘制表达“文本消息”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:message-text-outline
+  - scoped-default:queued message and controls
+  source: icons/ui/chat_media/chat-text.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:send
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 发送
+    en: send
+  brief: 明确向前的发送形态；不与物理上箭头或下载混淆。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:ComposerIcon.send
+  - inline-helper:send
+  - scoped-default:composer action helper
+  - scoped-default:composer send/steer
+  source: icons/ui/chat_media/send.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:steer
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 引导消息
+    en: steer
+  brief: 独立绘制表达“引导消息”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:QueueActionIcon.steer
+  - inline-helper:steer
+  - scoped-default:authoritative queue action helper
+  - scoped-default:composer send/steer
+  - scoped-default:queued message and controls
+  source: icons/ui/chat_media/steer.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:play
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 播放
+    en: play
+  brief: 独立绘制表达“播放”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - heroicons:play
+  - material:play_arrow
+  - mdi:play
+  source: icons/ui/chat_media/play.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:pause
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 暂停
+    en: pause
+  brief: 独立绘制表达“暂停”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - heroicons:pause
+  - material:pause
+  - mdi:pause
+  source: icons/ui/chat_media/pause.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:stop
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 停止
+    en: stop
+  brief: 独立绘制表达“停止”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - inline-helper:ComposerIcon.stop
+  - inline-helper:getActionIcon.stop
+  - inline-helper:stop
+  - material:stop
+  - mdi:stop
+  - scoped-default:chat action text glyphs
+  - scoped-default:composer action helper
+  source: icons/ui/chat_media/stop.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:microphone
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 麦克风
+    en: microphone
+  brief: 独立绘制表达“麦克风”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:mic
+  source: icons/ui/chat_media/microphone.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:microphone-off
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 关闭麦克风
+    en: microphone off
+  brief: 独立绘制表达“关闭麦克风”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/microphone-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:volume
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 音量
+    en: volume
+  brief: 独立绘制表达“音量”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/volume.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:volume-off
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 静音
+    en: volume off
+  brief: 独立绘制表达“静音”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/volume-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:headphones
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 耳机
+    en: headphones
+  brief: 独立绘制表达“耳机”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/headphones.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:camera
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 相机
+    en: camera
+  brief: 独立绘制表达“相机”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/camera.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:image
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 图片
+    en: image
+  brief: 独立绘制表达“图片”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/image.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:image-off
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 隐藏图片
+    en: image off
+  brief: 图片可见性关闭，和损坏图片状态区分。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/image-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:video
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 视频
+    en: video
+  brief: 独立绘制表达“视频”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/video.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:star
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 星标
+    en: star
+  brief: 独立绘制表达“星标”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:star
+  - mdi:star
+  source: icons/ui/chat_media/star.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:heart
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 心形
+    en: heart
+  brief: 独立绘制表达“心形”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/heart.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:thumb-up
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 赞
+    en: thumb up
+  brief: 独立绘制表达“赞”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/thumb-up.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:thumb-down
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 不赞
+    en: thumb down
+  brief: 独立绘制表达“不赞”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/chat_media/thumb-down.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:image-error
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 图片加载失败
+    en: image error
+  brief: 保留图片框身份并明确加载失败；不表达隐藏或禁用。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:broken_image
+  - material:broken_image_outlined
+  source: icons/ui/chat_media/image-error.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:stop-circle
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 圆形停止
+    en: stop circle
+  brief: 独立绘制表达“圆形停止”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:stop_circle
+  source: icons/ui/chat_media/stop-circle.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:user
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P0
+  labels:
+    zh-CN: 用户
+    en: user
+  brief: 独立绘制表达“用户”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:person
+  - scoped-default:avatar fallback
+  source: icons/ui/chat_media/user.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:sun
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P0
+  labels:
+    zh-CN: 浅色主题
+    en: sun
+  brief: 太阳圆心与有限辐射线，和moon/theme-auto在单色下可辨。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - bootstrap:sun
+  - material:light_mode
+  - material:light_mode_outlined
+  source: icons/ui/theme/sun.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:moon
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P0
+  labels:
+    zh-CN: 深色主题
+    en: moon
+  brief: 开放月弧与稳定负空间，不复用Duskmoon品牌几何。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - bootstrap:moon
+  - material:dark_mode
+  - material:dark_mode_outlined
+  source: icons/ui/theme/moon.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:theme-auto
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P0
+  labels:
+    zh-CN: 跟随系统
+    en: theme auto
+  brief: 独立绘制表达“跟随系统”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - bootstrap:display
+  - material:brightness_auto
+  - material:brightness_auto_outlined
+  source: icons/ui/theme/theme-auto.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:palette
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P0
+  labels:
+    zh-CN: 调色板
+    en: palette
+  brief: 独立绘制表达“调色板”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/theme/palette.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:calendar
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P0
+  labels:
+    zh-CN: 日历
+    en: calendar
+  brief: 独立绘制表达“日历”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:calendar
+  - scoped-default:date picker trigger
+  - scoped-default:date/time picker trigger
+  source: icons/ui/theme/calendar.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:calendar-range
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P0
+  labels:
+    zh-CN: 日期范围
+    en: calendar range
+  brief: 独立绘制表达“日期范围”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/theme/calendar-range.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:timer
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P0
+  labels:
+    zh-CN: 计时器
+    en: timer
+  brief: 独立绘制表达“计时器”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/theme/timer.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:language
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P0
+  labels:
+    zh-CN: 语言
+    en: language
+  brief: 独立绘制表达“语言”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/theme/language.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:agent
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 智能体
+    en: agent
+  brief: 具有独立比例的通用agent标记，不使用任何产品品牌轮廓。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:smart_toy_outlined
+  - mdi:robot-outline
+  source: icons/ui/agent_dev/agent.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:brain
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 思考
+    en: brain
+  brief: 独立绘制表达“思考”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:brain
+  source: icons/ui/agent_dev/brain.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:sparkles
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 智能辅助
+    en: sparkles
+  brief: 独立绘制表达“智能辅助”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:auto_awesome
+  - mdi:auto-fix
+  source: icons/ui/agent_dev/sparkles.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:sparkles-off
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 关闭智能辅助
+    en: sparkles off
+  brief: 独立绘制表达“关闭智能辅助”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:auto-fix-off
+  source: icons/ui/agent_dev/sparkles-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:terminal
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 终端
+    en: terminal
+  brief: 命令行窗口与提示符；区别于Web Terminal品牌master。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:terminal
+  - mdi:console
+  - mdi:console-line
+  source: icons/ui/agent_dev/terminal.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:tool
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 工具
+    en: tool
+  brief: 独立绘制表达“工具”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:tools
+  source: icons/ui/agent_dev/tool.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:wrench
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 扳手
+    en: wrench
+  brief: 独立绘制表达“扳手”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:build_outlined
+  source: icons/ui/agent_dev/wrench.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:puzzle
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 插件
+    en: puzzle
+  brief: 独立绘制表达“插件”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:puzzle-outline
+  source: icons/ui/agent_dev/puzzle.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:hub
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 中心节点
+    en: hub
+  brief: 独立绘制表达“中心节点”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/hub.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:package
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 软件包
+    en: package
+  brief: 独立绘制表达“软件包”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/package.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:workflow
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 工作流
+    en: workflow
+  brief: 独立绘制表达“工作流”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/workflow.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:git-branch
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 分支
+    en: git branch
+  brief: 独立绘制表达“分支”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:source-branch
+  source: icons/ui/agent_dev/git-branch.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:git-commit
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 提交
+    en: git commit
+  brief: 独立绘制表达“提交”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/git-commit.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:git-merge
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 合并
+    en: git merge
+  brief: 独立绘制表达“合并”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/git-merge.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:hook
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 钩子
+    en: hook
+  brief: 独立绘制表达“钩子”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/hook.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:code-check
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 代码验证
+    en: code check
+  brief: 独立绘制表达“代码验证”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/code-check.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:function
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 函数
+    en: function
+  brief: 独立绘制表达“函数”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/function.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:variable
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 变量
+    en: variable
+  brief: 独立绘制表达“变量”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/variable.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:bolt
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 闪电
+    en: bolt
+  brief: 独立绘制表达“闪电”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:lightning-bolt
+  source: icons/ui/agent_dev/bolt.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:server
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 服务器
+    en: server
+  brief: 独立绘制表达“服务器”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:dns
+  - material:dns_outlined
+  - mdi:server
+  source: icons/ui/infra/server.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:server-network
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 服务器网络
+    en: server network
+  brief: 独立绘制表达“服务器网络”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:server-network
+  source: icons/ui/infra/server-network.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:cloud
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 云
+    en: cloud
+  brief: 独立绘制表达“云”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:cloud
+  - material:cloud_outlined
+  - material:cloud_queue
+  source: icons/ui/infra/cloud.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:cloud-off
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 云端不可用
+    en: cloud off
+  brief: 独立绘制表达“云端不可用”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:cloud_off
+  source: icons/ui/infra/cloud-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:cloud-download
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 云端下载
+    en: cloud download
+  brief: 独立绘制表达“云端下载”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/cloud-download.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:database
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 数据库
+    en: database
+  brief: 独立绘制表达“数据库”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/database.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:network
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 网络
+    en: network
+  brief: 独立绘制表达“网络”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/network.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:globe
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 全球网络
+    en: globe
+  brief: 独立绘制表达“全球网络”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/globe.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:wifi
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 无线网络
+    en: wifi
+  brief: 独立绘制表达“无线网络”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/wifi.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:wifi-off
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 断开无线
+    en: wifi off
+  brief: 独立绘制表达“断开无线”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/wifi-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:bluetooth
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 蓝牙
+    en: bluetooth
+  brief: 独立绘制表达“蓝牙”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/bluetooth.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:bluetooth-search
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 搜索蓝牙
+    en: bluetooth search
+  brief: 独立绘制表达“搜索蓝牙”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:bluetooth_searching
+  source: icons/ui/infra/bluetooth-search.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:connection
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 连接
+    en: connection
+  brief: 独立绘制表达“连接”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/connection.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:connection-off
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 断开连接
+    en: connection off
+  brief: 独立绘制表达“断开连接”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/connection-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:plug
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 插头
+    en: plug
+  brief: 独立绘制表达“插头”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/plug.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:plug-off
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 拔出插头
+    en: plug off
+  brief: 独立绘制表达“拔出插头”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/plug-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:api
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: API接口
+    en: api
+  brief: 独立绘制表达“API接口”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:http
+  source: icons/ui/infra/api.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:container
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 容器
+    en: container
+  brief: 独立绘制表达“容器”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/container.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:route
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 路由
+    en: route
+  brief: 独立绘制表达“路由”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/infra/route.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:monitor
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 显示器
+    en: monitor
+  brief: 独立绘制表达“显示器”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:computer
+  source: icons/ui/devices/monitor.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:laptop
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 笔记本
+    en: laptop
+  brief: 独立绘制表达“笔记本”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/devices/laptop.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:smartphone
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 手机
+    en: smartphone
+  brief: 独立绘制表达“手机”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:phone_android
+  source: icons/ui/devices/smartphone.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:tablet
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 平板
+    en: tablet
+  brief: 独立绘制表达“平板”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/devices/tablet.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:devices
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 多设备
+    en: devices
+  brief: 独立绘制表达“多设备”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/devices/devices.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:keyboard
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 键盘
+    en: keyboard
+  brief: 独立绘制表达“键盘”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:keyboard_outlined
+  source: icons/ui/devices/keyboard.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:keyboard-hide
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 隐藏键盘
+    en: keyboard hide
+  brief: 独立绘制表达“隐藏键盘”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/devices/keyboard-hide.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:command
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 命令键
+    en: command
+  brief: 独立绘制表达“命令键”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/devices/command.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:cpu
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 处理器
+    en: cpu
+  brief: 独立绘制表达“处理器”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:memory
+  source: icons/ui/devices/cpu.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:memory
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 内存
+    en: memory
+  brief: 独立绘制表达“内存”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/devices/memory.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:hard-drive
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 磁盘
+    en: hard drive
+  brief: 独立绘制表达“磁盘”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/devices/hard-drive.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:power
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 电源
+    en: power
+  brief: 独立绘制表达“电源”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/devices/power.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:users
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 用户组
+    en: users
+  brief: 独立绘制表达“用户组”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/users.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:user-add
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 添加用户
+    en: user add
+  brief: 独立绘制表达“添加用户”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/user-add.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:user-settings
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 用户设置
+    en: user settings
+  brief: 独立绘制表达“用户设置”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:manage_accounts
+  source: icons/ui/security_people/user-settings.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:user-voice
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 语音用户
+    en: user voice
+  brief: 独立绘制表达“语音用户”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/user-voice.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:key
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 密钥
+    en: key
+  brief: 独立钥匙头和齿部，16px下保留识别特征。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:vpn_key
+  - mdi:key-outline
+  source: icons/ui/security_people/key.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:keyring
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 密钥环
+    en: keyring
+  brief: 独立绘制表达“密钥环”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/keyring.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:lock
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 锁定
+    en: lock
+  brief: 独立绘制表达“锁定”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - material:lock_outline
+  source: icons/ui/security_people/lock.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:unlock
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 解锁
+    en: unlock
+  brief: 独立绘制表达“解锁”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/unlock.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:shield
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 盾牌
+    en: shield
+  brief: 独立绘制表达“盾牌”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/shield.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:shield-check
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 验证通过
+    en: shield check
+  brief: 独立绘制表达“验证通过”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/shield-check.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:shield-key
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 凭据保护
+    en: shield key
+  brief: 独立绘制表达“凭据保护”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:shield-key-outline
+  source: icons/ui/security_people/shield-key.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:shield-lock
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 加密保护
+    en: shield lock
+  brief: 独立绘制表达“加密保护”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/shield-lock.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:certificate
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 证书
+    en: certificate
+  brief: 独立绘制表达“证书”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/certificate.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-signature
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 文件签名
+    en: file signature
+  brief: 独立绘制表达“文件签名”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/file-signature.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:fingerprint
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 指纹
+    en: fingerprint
+  brief: 独立绘制表达“指纹”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/fingerprint.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:sign-in
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 登录
+    en: sign in
+  brief: 独立绘制表达“登录”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/sign-in.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:sign-out
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 退出登录
+    en: sign out
+  brief: 独立绘制表达“退出登录”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/security_people/sign-out.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chart-line
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 折线图
+    en: chart line
+  brief: 独立绘制表达“折线图”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:chart-line
+  source: icons/ui/ops_analytics/chart-line.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chart-bar
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 柱状图
+    en: chart bar
+  brief: 独立绘制表达“柱状图”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:chart-bar
+  source: icons/ui/ops_analytics/chart-bar.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chart-donut
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 环形图
+    en: chart donut
+  brief: 独立绘制表达“环形图”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/chart-donut.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chart-pie
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 饼图
+    en: chart pie
+  brief: 独立绘制表达“饼图”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/chart-pie.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chart-scatter
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 散点图
+    en: chart scatter
+  brief: 独立绘制表达“散点图”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/chart-scatter.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:activity
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 活动脉冲
+    en: activity
+  brief: 独立绘制表达“活动脉冲”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:heart-pulse
+  source: icons/ui/ops_analytics/activity.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:gauge
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 仪表盘读数
+    en: gauge
+  brief: 独立绘制表达“仪表盘读数”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/gauge.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:bug
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 缺陷
+    en: bug
+  brief: 独立绘制表达“缺陷”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/bug.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:logs
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 日志
+    en: logs
+  brief: 独立绘制表达“日志”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/logs.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:timeline
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 时间线
+    en: timeline
+  brief: 独立绘制表达“时间线”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/timeline.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:map-pin
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 位置
+    en: map pin
+  brief: 独立绘制表达“位置”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/map-pin.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:layers
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 图层
+    en: layers
+  brief: 独立绘制表达“图层”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/layers.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:save-check
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 保存成功
+    en: save check
+  brief: 独立绘制表达“保存成功”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: curated-source-candidate
+  relatedSourceNames:
+  - mdi:content-save-check
+  source: icons/ui/ops_analytics/save-check.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:archive-restore
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 恢复归档
+    en: archive restore
+  brief: 独立绘制表达“恢复归档”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/archive-restore.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-upload
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 上传文件
+    en: file upload
+  brief: 独立绘制表达“上传文件”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/file-upload.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-download
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 下载文件
+    en: file download
+  brief: 独立绘制表达“下载文件”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/file-download.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:zoom-in
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 放大
+    en: zoom in
+  brief: 独立绘制表达“放大”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/zoom-in.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:zoom-out
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 缩小
+    en: zoom out
+  brief: 独立绘制表达“缩小”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/zoom-out.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:folder-lock
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 受保护文件夹
+    en: folder lock
+  brief: 独立绘制表达“受保护文件夹”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  status: draft
+  demandBasis: family-completion-or-domain-design-proposal
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/folder-lock.yaml
+  variants:
+  - outline
+  rtl: none
+brands:
+- id: brand:duskmoon
+  status: brief-only-not-approved-artwork
+  plannedSource: icons/brands/duskmoon/manifest.yaml
+  requiredUses:
+  - mark
+  - mono
+  - reversed
+  - small-mark
+  - wordmark-or-lockup
+  - app-icon-profile
+- id: brand:backplane
+  status: brief-only-not-approved-artwork
+  plannedSource: icons/brands/backplane/manifest.yaml
+  requiredUses:
+  - mark
+  - mono
+  - reversed
+  - small-mark
+  - wordmark-or-lockup
+  - app-icon-profile
+- id: brand:synapsis
+  status: brief-only-not-approved-artwork
+  plannedSource: icons/brands/synapsis/manifest.yaml
+  requiredUses:
+  - mark
+  - mono
+  - reversed
+  - small-mark
+  - wordmark-or-lockup
+  - app-icon-profile
+- id: brand:sigma
+  status: brief-only-not-approved-artwork
+  plannedSource: icons/brands/sigma/manifest.yaml
+  requiredUses:
+  - mark
+  - mono
+  - reversed
+  - small-mark
+  - wordmark-or-lockup
+  - app-icon-profile
+- id: brand:secrethub
+  status: brief-only-not-approved-artwork
+  plannedSource: icons/brands/secrethub/manifest.yaml
+  requiredUses:
+  - mark
+  - mono
+  - reversed
+  - small-mark
+  - wordmark-or-lockup
+  - app-icon-profile
+- id: brand:web-terminal
+  status: brief-only-not-approved-artwork
+  plannedSource: icons/brands/web-terminal/manifest.yaml
+  requiredUses:
+  - mark
+  - mono
+  - reversed
+  - small-mark
+  - wordmark-or-lockup
+  - app-icon-profile
+- id: brand:gsmlg
+  status: brief-only-not-approved-artwork
+  plannedSource: icons/brands/gsmlg/manifest.yaml
+  requiredUses:
+  - mark
+  - mono
+  - reversed
+  - small-mark
+  - wordmark-or-lockup
+  - app-icon-profile
+- id: brand:sanctum
+  status: brief-only-not-approved-artwork
+  plannedSource: icons/brands/sanctum/manifest.yaml
+  requiredUses:
+  - mark
+  - mono
+  - reversed
+  - small-mark
+  - wordmark-or-lockup
+  - app-icon-profile

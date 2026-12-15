@@ -1,0 +1,47 @@
+schemaVersion: 1
+id: ui:connection-off
+category: infra
+labels:
+  en: connection off
+  zh-CN: 断开连接
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Separated socket housings and an intervening cross identify a broken connection.
+variants:
+  outline:
+    nodes:
+    - tag: rect
+      attrs:
+        x: 2.5
+        y: 8
+        width: 5
+        height: 8
+        rx: 1.3
+    - tag: rect
+      attrs:
+        x: 16.5
+        y: 8
+        width: 5
+        height: 8
+        rx: 1.3
+    - tag: line
+      attrs:
+        x1: 9.5
+        y1: 9.5
+        x2: 14.5
+        y2: 14.5
+    - tag: line
+      attrs:
+        x1: 14.5
+        y1: 9.5
+        x2: 9.5
+        y2: 14.5

@@ -1,0 +1,46 @@
+schemaVersion: 1
+id: ui:regex
+category: editor
+labels:
+  en: regex
+  zh-CN: 正则表达式
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A geometric six-arm asterisk and a separate dot represent regular expression syntax.
+variants:
+  outline:
+    nodes:
+    - tag: line
+      attrs:
+        x1: 8
+        y1: 3
+        x2: 8
+        y2: 13
+    - tag: line
+      attrs:
+        x1: 3.7
+        y1: 5.5
+        x2: 12.3
+        y2: 10.5
+    - tag: line
+      attrs:
+        x1: 3.7
+        y1: 10.5
+        x2: 12.3
+        y2: 5.5
+    - tag: circle
+      attrs:
+        cx: 18
+        cy: 18
+        r: 2.2
+        fill: currentColor
+        stroke: none

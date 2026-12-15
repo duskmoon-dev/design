@@ -1,0 +1,36 @@
+schemaVersion: 1
+id: ui:file-download
+category: ops_analytics
+labels:
+  en: file download
+  zh-CN: 下载文件
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A downward transfer arrow sits inside the folded document silhouette.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 5 3 H 14 L 20 9 V 21 H 5 Z
+    - tag: path
+      attrs:
+        d: M 14 3 V 9 H 20
+    - tag: line
+      attrs:
+        x1: 12.5
+        y1: 11
+        x2: 12.5
+        y2: 18
+    - tag: polyline
+      attrs:
+        points: 9.5,15 12.5,18 15.5,15

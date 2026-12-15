@@ -1,0 +1,24 @@
+schemaVersion: 1
+id: ui:check
+category: actions
+labels:
+  en: check
+  zh-CN: 确认
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An asymmetric affirmative check with an extended ascending arm.
+variants:
+  outline:
+    nodes:
+    - tag: polyline
+      attrs:
+        points: 4,12 9.5,17.5 20,6.5

@@ -1,0 +1,33 @@
+schemaVersion: 1
+id: ui:save-check
+category: ops_analytics
+labels:
+  en: save check
+  zh-CN: 保存成功
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The storage disk opens at its lower-right corner for an independent saved-state check.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 20.5 12 V 7 L 17 3.5 H 3.5 V 20.5 H 12
+    - tag: path
+      attrs:
+        d: M 8 3.5 V 9 H 16 V 3.5
+    - tag: path
+      attrs:
+        d: M 7.5 20.5 V 14 H 12
+    - tag: polyline
+      attrs:
+        points: 13,18 16,21 21.5,14.5

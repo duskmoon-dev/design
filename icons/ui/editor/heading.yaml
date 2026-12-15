@@ -1,0 +1,42 @@
+schemaVersion: 1
+id: ui:heading
+category: editor
+labels:
+  en: heading
+  zh-CN: 标题
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A large hand-built H and small one-like index mark identify heading level controls.
+variants:
+  outline:
+    nodes:
+    - tag: line
+      attrs:
+        x1: 4
+        y1: 4
+        x2: 4
+        y2: 20
+    - tag: line
+      attrs:
+        x1: 15
+        y1: 4
+        x2: 15
+        y2: 20
+    - tag: line
+      attrs:
+        x1: 4
+        y1: 12
+        x2: 15
+        y2: 12
+    - tag: path
+      attrs:
+        d: M 19 15 L 21 13 V 20

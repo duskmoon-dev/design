@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: ui:arrow-up
+category: navigation
+labels:
+  en: arrow up
+  zh-CN: 上箭头
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An upright shaft with an open triangular arrowhead, distinct from upload by omitting a tray.
+variants:
+  outline:
+    nodes:
+    - tag: line
+      attrs:
+        x1: 12
+        y1: 4
+        x2: 12
+        y2: 20
+    - tag: polyline
+      attrs:
+        points: 6,10 12,4 18,10

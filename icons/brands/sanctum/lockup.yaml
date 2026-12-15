@@ -1,0 +1,228 @@
+schemaVersion: 1
+id: brand:sanctum-lockup
+category: brand
+phase: brand
+labels:
+  en: Sanctum
+  zh-CN: 个人资料空间
+rtl: none
+status: draft
+defaultVariant: mark
+viewBox:
+- 0
+- 0
+- 1024
+- 192
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Horizontal mark and original monoline wordmark lockup with a fixed 32-unit
+    separation.
+variants:
+  mark:
+    style:
+      fill: none
+      stroke: '#25283D'
+      stroke-width: 12
+      stroke-linecap: round
+      stroke-linejoin: round
+    nodes:
+    - tag: path
+      attrs:
+        d: M 33 55.875 L 96 25.5 L 159 55.875 L 159 153.75 C 159 160.875 154.875 165
+          147.75 165 L 44.25 165 C 37.125 165 33 160.875 33 153.75 Z M 54 69.375 L
+          54 144 L 138 144 L 138 69.375 L 96 49.125 Z
+        fill: '#25283D'
+        fill-rule: evenodd
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 75.0
+        y: 79.875
+        width: 42.0
+        height: 46.875
+        rx: 12.75
+        fill: '#7465C7'
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 96.0
+        cy: 94.875
+        r: 7.5
+        fill: '#D6A13E'
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 91.875
+        y: 98.25
+        width: 8.25
+        height: 15.375
+        rx: 3.0
+        fill: '#D6A13E'
+        stroke: none
+    - tag: polyline
+      attrs:
+        points: 304,56 288,40 240,40 224,56 224,80 240,96 288,96 304,112 304,136 288,152
+          240,152 224,136
+    - tag: polyline
+      attrs:
+        points: 336,152 376,40 416,152
+    - tag: polyline
+      attrs:
+        points: 352,112 400,112
+    - tag: polyline
+      attrs:
+        points: 448,152 448,40 528,152 528,40
+    - tag: polyline
+      attrs:
+        points: 640,56 624,40 576,40 560,56 560,136 576,152 624,152 640,136
+    - tag: polyline
+      attrs:
+        points: 672,40 752,40
+    - tag: polyline
+      attrs:
+        points: 712,40 712,152
+    - tag: polyline
+      attrs:
+        points: 784,40 784,136 800,152 848,152 864,136 864,40
+    - tag: polyline
+      attrs:
+        points: 896,152 896,40 936,96 976,40 976,152
+  mono:
+    style:
+      fill: none
+      stroke: currentColor
+      stroke-width: 12
+      stroke-linecap: round
+      stroke-linejoin: round
+    nodes:
+    - tag: path
+      attrs:
+        d: M 33 55.875 L 96 25.5 L 159 55.875 L 159 153.75 C 159 160.875 154.875 165
+          147.75 165 L 44.25 165 C 37.125 165 33 160.875 33 153.75 Z M 54 69.375 L
+          54 144 L 138 144 L 138 69.375 L 96 49.125 Z
+        fill: currentColor
+        fill-rule: evenodd
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 75.0
+        y: 79.875
+        width: 42.0
+        height: 46.875
+        rx: 12.75
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 96.0
+        cy: 94.875
+        r: 7.5
+        fill: currentColor
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 91.875
+        y: 98.25
+        width: 8.25
+        height: 15.375
+        rx: 3.0
+        fill: currentColor
+        stroke: none
+    - tag: polyline
+      attrs:
+        points: 304,56 288,40 240,40 224,56 224,80 240,96 288,96 304,112 304,136 288,152
+          240,152 224,136
+    - tag: polyline
+      attrs:
+        points: 336,152 376,40 416,152
+    - tag: polyline
+      attrs:
+        points: 352,112 400,112
+    - tag: polyline
+      attrs:
+        points: 448,152 448,40 528,152 528,40
+    - tag: polyline
+      attrs:
+        points: 640,56 624,40 576,40 560,56 560,136 576,152 624,152 640,136
+    - tag: polyline
+      attrs:
+        points: 672,40 752,40
+    - tag: polyline
+      attrs:
+        points: 712,40 712,152
+    - tag: polyline
+      attrs:
+        points: 784,40 784,136 800,152 848,152 864,136 864,40
+    - tag: polyline
+      attrs:
+        points: 896,152 896,40 936,96 976,40 976,152
+  reversed:
+    style:
+      fill: none
+      stroke: '#FFFFFF'
+      stroke-width: 12
+      stroke-linecap: round
+      stroke-linejoin: round
+    nodes:
+    - tag: path
+      attrs:
+        d: M 33 55.875 L 96 25.5 L 159 55.875 L 159 153.75 C 159 160.875 154.875 165
+          147.75 165 L 44.25 165 C 37.125 165 33 160.875 33 153.75 Z M 54 69.375 L
+          54 144 L 138 144 L 138 69.375 L 96 49.125 Z
+        fill: '#FFFFFF'
+        fill-rule: evenodd
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 75.0
+        y: 79.875
+        width: 42.0
+        height: 46.875
+        rx: 12.75
+        fill: '#FFFFFF'
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 96.0
+        cy: 94.875
+        r: 7.5
+        fill: '#FFFFFF'
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 91.875
+        y: 98.25
+        width: 8.25
+        height: 15.375
+        rx: 3.0
+        fill: '#FFFFFF'
+        stroke: none
+    - tag: polyline
+      attrs:
+        points: 304,56 288,40 240,40 224,56 224,80 240,96 288,96 304,112 304,136 288,152
+          240,152 224,136
+    - tag: polyline
+      attrs:
+        points: 336,152 376,40 416,152
+    - tag: polyline
+      attrs:
+        points: 352,112 400,112
+    - tag: polyline
+      attrs:
+        points: 448,152 448,40 528,152 528,40
+    - tag: polyline
+      attrs:
+        points: 640,56 624,40 576,40 560,56 560,136 576,152 624,152 640,136
+    - tag: polyline
+      attrs:
+        points: 672,40 752,40
+    - tag: polyline
+      attrs:
+        points: 712,40 712,152
+    - tag: polyline
+      attrs:
+        points: 784,40 784,136 800,152 848,152 864,136 864,40
+    - tag: polyline
+      attrs:
+        points: 896,152 896,40 936,96 976,40 976,152

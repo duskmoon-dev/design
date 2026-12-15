@@ -1,0 +1,38 @@
+schemaVersion: 1
+id: ui:git-commit
+category: agent_dev
+labels:
+  en: git commit
+  zh-CN: 提交
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A single revision circle interrupts a straight history line.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 12
+        r: 3.8
+    - tag: line
+      attrs:
+        x1: 2.5
+        y1: 12
+        x2: 8.2
+        y2: 12
+    - tag: line
+      attrs:
+        x1: 15.8
+        y1: 12
+        x2: 21.5
+        y2: 12

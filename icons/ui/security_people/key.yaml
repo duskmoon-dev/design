@@ -1,0 +1,55 @@
+schemaVersion: 1
+id: ui:key
+category: security_people
+labels:
+  en: key
+  zh-CN: 密钥
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A round key bow joins a diagonal shaft with two deliberately spaced teeth.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 7.5
+        cy: 7.5
+        r: 4.5
+    - tag: line
+      attrs:
+        x1: 10.7
+        y1: 10.7
+        x2: 21
+        y2: 21
+    - tag: line
+      attrs:
+        x1: 16
+        y1: 16
+        x2: 18
+        y2: 14
+    - tag: line
+      attrs:
+        x1: 19
+        y1: 19
+        x2: 21
+        y2: 17
+  solid:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 2.5 7.5 A 5 5 0 1 0 12.5 7.5 A 5 5 0 1 0 2.5 7.5 Z M 5.4 7.5 A 2.1 2.1 0 1 0 9.6 7.5 A 2.1
+          2.1 0 1 0 5.4 7.5 Z
+        fill-rule: evenodd
+    - tag: polygon
+      attrs:
+        points: 10,8.5 14.5,13 16.5,11 18,12.5 16,14.5 18,16.5 20,14.5 21.5,16 19.5,18 22,20.5 20.5,22
+          8.5,10

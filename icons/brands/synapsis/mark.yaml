@@ -1,0 +1,161 @@
+schemaVersion: 1
+id: brand:synapsis
+category: brand
+phase: brand
+labels:
+  en: Synapsis
+  zh-CN: 连接
+rtl: none
+status: draft
+defaultVariant: mark
+viewBox:
+- 0
+- 0
+- 1024
+- 1024
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two inward-facing terminals meet through a narrow bridge; open curved shells
+    retain two distinct voices.
+variants:
+  mark:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 424 192 C 240 192 140 320 140 512 C 140 704 240 832 424 832 L 424 720
+          C 320 720 252 638 252 512 C 252 386 320 304 424 304 Z
+        fill: '#238F99'
+    - tag: path
+      attrs:
+        d: M 600 192 C 784 192 884 320 884 512 C 884 704 784 832 600 832 L 600 720
+          C 704 720 772 638 772 512 C 772 386 704 304 600 304 Z
+        fill: '#7465C7'
+    - tag: rect
+      attrs:
+        x: 326
+        y: 466
+        width: 372
+        height: 92
+        rx: 46
+        fill: '#25283D'
+    - tag: circle
+      attrs:
+        cx: 326
+        cy: 512
+        r: 62
+        fill: '#238F99'
+    - tag: circle
+      attrs:
+        cx: 698
+        cy: 512
+        r: 62
+        fill: '#7465C7'
+  mono:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 424 192 C 240 192 140 320 140 512 C 140 704 240 832 424 832 L 424 720
+          C 320 720 252 638 252 512 C 252 386 320 304 424 304 Z
+        fill: currentColor
+    - tag: path
+      attrs:
+        d: M 600 192 C 784 192 884 320 884 512 C 884 704 784 832 600 832 L 600 720
+          C 704 720 772 638 772 512 C 772 386 704 304 600 304 Z
+        fill: currentColor
+    - tag: rect
+      attrs:
+        x: 326
+        y: 466
+        width: 372
+        height: 92
+        rx: 46
+        fill: currentColor
+    - tag: circle
+      attrs:
+        cx: 326
+        cy: 512
+        r: 62
+        fill: currentColor
+    - tag: circle
+      attrs:
+        cx: 698
+        cy: 512
+        r: 62
+        fill: currentColor
+  reversed:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 424 192 C 240 192 140 320 140 512 C 140 704 240 832 424 832 L 424 720
+          C 320 720 252 638 252 512 C 252 386 320 304 424 304 Z
+        fill: '#FFFFFF'
+    - tag: path
+      attrs:
+        d: M 600 192 C 784 192 884 320 884 512 C 884 704 784 832 600 832 L 600 720
+          C 704 720 772 638 772 512 C 772 386 704 304 600 304 Z
+        fill: '#FFFFFF'
+    - tag: rect
+      attrs:
+        x: 326
+        y: 466
+        width: 372
+        height: 92
+        rx: 46
+        fill: '#FFFFFF'
+    - tag: circle
+      attrs:
+        cx: 326
+        cy: 512
+        r: 62
+        fill: '#FFFFFF'
+    - tag: circle
+      attrs:
+        cx: 698
+        cy: 512
+        r: 62
+        fill: '#FFFFFF'
+  small:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 424 192 C 240 192 140 320 140 512 C 140 704 240 832 424 832 L 424 720
+          C 320 720 252 638 252 512 C 252 386 320 304 424 304 Z
+        fill: '#238F99'
+    - tag: path
+      attrs:
+        d: M 600 192 C 784 192 884 320 884 512 C 884 704 784 832 600 832 L 600 720
+          C 704 720 772 638 772 512 C 772 386 704 304 600 304 Z
+        fill: '#7465C7'
+    - tag: rect
+      attrs:
+        x: 326
+        y: 466
+        width: 372
+        height: 92
+        rx: 46
+        fill: '#25283D'
+    - tag: circle
+      attrs:
+        cx: 326
+        cy: 512
+        r: 62
+        fill: '#238F99'
+    - tag: circle
+      attrs:
+        cx: 698
+        cy: 512
+        r: 62
+        fill: '#7465C7'

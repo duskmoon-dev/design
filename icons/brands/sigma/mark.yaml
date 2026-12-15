@@ -1,0 +1,77 @@
+schemaVersion: 1
+id: brand:sigma
+category: brand
+phase: brand
+labels:
+  en: Sigma
+  zh-CN: 聚合
+rtl: none
+status: draft
+defaultVariant: mark
+viewBox:
+- 0
+- 0
+- 1024
+- 1024
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A broad folded ribbon converges through a diagonal throat and returns to
+    a stepped baseline; all points independently constructed.
+variants:
+  mark:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 208 184 L 816 184 L 816 300 L 390 300 L 625 512 L 390 724 L 816 724 L
+          816 840 L 208 840 L 208 737 L 462 512 L 208 287 Z
+        fill: '#25283D'
+    - tag: path
+      attrs:
+        d: M 668 442 L 794 442 L 794 582 L 668 582 L 594 512 Z
+        fill: '#D6A13E'
+  mono:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 208 184 L 816 184 L 816 300 L 390 300 L 625 512 L 390 724 L 816 724 L
+          816 840 L 208 840 L 208 737 L 462 512 L 208 287 Z
+        fill: currentColor
+    - tag: path
+      attrs:
+        d: M 668 442 L 794 442 L 794 582 L 668 582 L 594 512 Z
+        fill: currentColor
+  reversed:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 208 184 L 816 184 L 816 300 L 390 300 L 625 512 L 390 724 L 816 724 L
+          816 840 L 208 840 L 208 737 L 462 512 L 208 287 Z
+        fill: '#FFFFFF'
+    - tag: path
+      attrs:
+        d: M 668 442 L 794 442 L 794 582 L 668 582 L 594 512 Z
+        fill: '#FFFFFF'
+  small:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 208 184 L 816 184 L 816 300 L 390 300 L 625 512 L 390 724 L 816 724 L
+          816 840 L 208 840 L 208 737 L 462 512 L 208 287 Z
+        fill: '#25283D'
+    - tag: path
+      attrs:
+        d: M 668 442 L 794 442 L 794 582 L 668 582 L 594 512 Z
+        fill: '#D6A13E'

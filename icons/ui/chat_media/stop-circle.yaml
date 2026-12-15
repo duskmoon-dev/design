@@ -1,0 +1,39 @@
+schemaVersion: 1
+id: ui:stop-circle
+category: chat_media
+labels:
+  en: stop circle
+  zh-CN: 圆形停止
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A centered stop square is nested inside a round media boundary.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 12
+        r: 9
+    - tag: rect
+      attrs:
+        x: 8
+        y: 8
+        width: 8
+        height: 8
+        rx: 0.6
+  solid:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 2 12 A 10 10 0 1 0 22 12 A 10 10 0 1 0 2 12 Z M 8 8 H 16 V 16 H 8 Z
+        fill-rule: evenodd

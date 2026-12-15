@@ -1,0 +1,32 @@
+schemaVersion: 1
+id: ui:search
+category: actions
+labels:
+  en: search
+  zh-CN: 搜索
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A circular magnifying lens and diagonal handle share a continuous visual axis.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 10.5
+        cy: 10.5
+        r: 6.5
+    - tag: line
+      attrs:
+        x1: 15.3
+        y1: 15.3
+        x2: 21
+        y2: 21

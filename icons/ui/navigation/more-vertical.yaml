@@ -1,0 +1,42 @@
+schemaVersion: 1
+id: ui:more-vertical
+category: navigation
+labels:
+  en: more vertical
+  zh-CN: 纵向更多
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three evenly spaced vertical dots with the same optical mass as horizontal overflow.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 5
+        r: 1.4
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 12
+        r: 1.4
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 19
+        r: 1.4
+        fill: currentColor
+        stroke: none

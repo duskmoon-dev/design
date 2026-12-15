@@ -1,0 +1,20 @@
+schemaVersion: 1
+family: cupertino
+note: Bounded visual-name compatibility. Application action roles are resolved separately;
+  no suffix inference.
+aliases:
+- name: checkmark
+  target: ui:check
+  variant: outline
+- name: chevron_back
+  target: ui:chevron-left
+  variant: outline
+- name: chevron_down
+  target: ui:chevron-down
+  variant: outline
+- name: chevron_forward
+  target: ui:chevron-right
+  variant: outline
+- name: xmark_circle_fill
+  target: ui:close-circle
+  variant: solid

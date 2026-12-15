@@ -1,0 +1,34 @@
+schemaVersion: 1
+id: ui:code-block
+category: editor
+labels:
+  en: code block
+  zh-CN: 代码块
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Code brackets are contained in a separate rectangular block.
+variants:
+  outline:
+    nodes:
+    - tag: rect
+      attrs:
+        x: 3
+        y: 4
+        width: 18
+        height: 16
+        rx: 2
+    - tag: polyline
+      attrs:
+        points: 9,9 6,12 9,15
+    - tag: polyline
+      attrs:
+        points: 15,9 18,12 15,15

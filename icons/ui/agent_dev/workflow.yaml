@@ -1,0 +1,53 @@
+schemaVersion: 1
+id: ui:workflow
+category: agent_dev
+labels:
+  en: workflow
+  zh-CN: 工作流
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A task rectangle, decision diamond and lower result form a small branching workflow.
+variants:
+  outline:
+    nodes:
+    - tag: rect
+      attrs:
+        x: 3
+        y: 3.5
+        width: 6
+        height: 5
+        rx: 1
+    - tag: polygon
+      attrs:
+        points: 17,3.5 21,7.5 17,11.5 13,7.5
+    - tag: rect
+      attrs:
+        x: 14
+        y: 16
+        width: 7
+        height: 5
+        rx: 1
+    - tag: line
+      attrs:
+        x1: 9
+        y1: 6
+        x2: 13
+        y2: 6
+    - tag: path
+      attrs:
+        d: M 6 8.5 V 18.5 H 14
+    - tag: line
+      attrs:
+        x1: 17
+        y1: 11.5
+        x2: 17
+        y2: 16

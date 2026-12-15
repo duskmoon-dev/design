@@ -1,0 +1,32 @@
+schemaVersion: 1
+id: ui:star
+category: chat_media
+labels:
+  en: star
+  zh-CN: 星标
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Five freshly calculated points with a deep inner radius remain recognizable in selected and unselected
+    states.
+variants:
+  outline:
+    nodes:
+    - tag: polygon
+      attrs:
+        points: 12,3 14.469,8.602 20.56,9.219 15.994,13.298 17.29,19.281 12,16.2 6.71,19.281 8.006,13.298
+          3.44,9.219 9.531,8.602
+  solid:
+    nodes:
+    - tag: polygon
+      attrs:
+        points: 12,2.2 14.704,8.279 21.32,8.972 16.375,13.421 17.76,19.928 12,16.6 6.24,19.928 7.625,13.421
+          2.68,8.972 9.296,8.279

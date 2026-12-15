@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: ui:power
+category: devices
+labels:
+  en: power
+  zh-CN: 电源
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A vertical switch stroke enters an open circular power boundary.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 6.2 6.2 A 8.2 8.2 0 1 0 17.8 6.2
+    - tag: line
+      attrs:
+        x1: 12
+        y1: 2.5
+        x2: 12
+        y2: 12

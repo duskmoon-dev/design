@@ -1,0 +1,105 @@
+schemaVersion: 1
+id: ui:sun
+category: theme
+labels:
+  en: sun
+  zh-CN: 浅色主题
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A round sun has eight evenly spaced short rays with an open gap around the core.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 12
+        r: 4
+    - tag: line
+      attrs:
+        x1: 19
+        y1: 12
+        x2: 21.5
+        y2: 12
+    - tag: line
+      attrs:
+        x1: 16.95
+        y1: 16.95
+        x2: 18.718
+        y2: 18.718
+    - tag: line
+      attrs:
+        x1: 12
+        y1: 19
+        x2: 12
+        y2: 21.5
+    - tag: line
+      attrs:
+        x1: 7.05
+        y1: 16.95
+        x2: 5.282
+        y2: 18.718
+    - tag: line
+      attrs:
+        x1: 5
+        y1: 12
+        x2: 2.5
+        y2: 12
+    - tag: line
+      attrs:
+        x1: 7.05
+        y1: 7.05
+        x2: 5.282
+        y2: 5.282
+    - tag: line
+      attrs:
+        x1: 12
+        y1: 5
+        x2: 12
+        y2: 2.5
+    - tag: line
+      attrs:
+        x1: 16.95
+        y1: 7.05
+        x2: 18.718
+        y2: 5.282
+  solid:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 12
+        r: 4.8
+    - tag: polygon
+      attrs:
+        points: 18.667,11.331 21.769,11.217 21.769,12.783 18.667,12.669
+    - tag: polygon
+      attrs:
+        points: 17.187,16.241 19.461,18.354 18.354,19.461 16.241,17.187
+    - tag: polygon
+      attrs:
+        points: 12.669,18.667 12.783,21.769 11.217,21.769 11.331,18.667
+    - tag: polygon
+      attrs:
+        points: 7.759,17.187 5.646,19.461 4.539,18.354 6.813,16.241
+    - tag: polygon
+      attrs:
+        points: 5.333,12.669 2.231,12.783 2.231,11.217 5.333,11.331
+    - tag: polygon
+      attrs:
+        points: 6.813,7.759 4.539,5.646 5.646,4.539 7.759,6.813
+    - tag: polygon
+      attrs:
+        points: 11.331,5.333 11.217,2.231 12.783,2.231 12.669,5.333
+    - tag: polygon
+      attrs:
+        points: 16.241,6.813 18.354,4.539 19.461,5.646 17.187,7.759

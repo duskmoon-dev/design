@@ -1,0 +1,27 @@
+schemaVersion: 1
+id: ui:chart-pie
+category: ops_analytics
+labels:
+  en: chart pie
+  zh-CN: 饼图
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A separated upper-right wedge distinguishes a pie chart from an annular donut.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 10 3 A 9 9 0 1 0 21 14 H 10 Z
+    - tag: path
+      attrs:
+        d: M 13 3 A 8 8 0 0 1 21 11 H 13 Z

@@ -1,0 +1,17 @@
+schemaVersion: 1
+family: heroicons
+note: Bounded visual-name compatibility. Application action roles are resolved separately;
+  no suffix inference.
+aliases:
+- name: eye
+  target: ui:eye
+  variant: outline
+- name: no-symbol
+  target: ui:block
+  variant: outline
+- name: pause
+  target: ui:pause
+  variant: solid
+- name: play
+  target: ui:play
+  variant: solid

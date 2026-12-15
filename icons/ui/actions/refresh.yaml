@@ -1,0 +1,27 @@
+schemaVersion: 1
+id: ui:refresh
+category: actions
+labels:
+  en: refresh
+  zh-CN: 刷新
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A nearly complete round refresh sweep terminates in a deliberately open upper-right arrowhead.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 19.5 8 A 8.5 8.5 0 1 0 20.3 15
+    - tag: polyline
+      attrs:
+        points: 20,3 20,8.5 14.5,8.5

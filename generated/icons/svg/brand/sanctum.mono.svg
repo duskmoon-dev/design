@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none" stroke="none">
+  <path d="M 176 298 L 512 136 L 848 298 L 848 820 C 848 858 826 880 788 880 L 236 880 C 198 880 176 858 176 820 Z M 288 370 L 288 768 L 736 768 L 736 370 L 512 262 Z" fill="currentColor" fill-rule="evenodd"/>
+  <rect fill="currentColor" height="250" rx="68" width="224" x="400" y="426"/>
+  <circle cx="512" cy="506" fill="currentColor" r="40"/>
+  <rect fill="currentColor" height="82" rx="16" width="44" x="490" y="524"/>
+</svg>

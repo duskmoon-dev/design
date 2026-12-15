@@ -1,0 +1,24 @@
+schemaVersion: 1
+id: ui:chevron-left
+category: navigation
+labels:
+  en: chevron left
+  zh-CN: 左折角
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A single broad open chevron without a shaft; its physical direction is part of the ID.
+variants:
+  outline:
+    nodes:
+    - tag: polyline
+      attrs:
+        points: 15.5,5 8.5,12 15.5,19

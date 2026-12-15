@@ -1,0 +1,149 @@
+schemaVersion: 1
+id: brand:web-terminal
+category: brand
+phase: brand
+labels:
+  en: Web Terminal
+  zh-CN: 网络终端
+rtl: none
+status: draft
+defaultVariant: mark
+viewBox:
+- 0
+- 0
+- 1024
+- 1024
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An open console frame with a link notch, a distinct prompt chevron, and a
+    separated cursor block.
+variants:
+  mark:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 240 208 L 784 208 C 835 208 864 238 864 288 L 864 516 L 752 516 L 752
+          320 L 272 320 L 272 704 L 752 704 L 752 644 L 864 644 L 864 736 C 864 786
+          835 816 784 816 L 240 816 C 189 816 160 786 160 736 L 160 288 C 160 238
+          189 208 240 208 Z
+        fill: '#25283D'
+    - tag: path
+      attrs:
+        d: M 348 386 L 502 512 L 348 638 L 294 568 L 362 512 L 294 456 Z
+        fill: '#238F99'
+    - tag: rect
+      attrs:
+        x: 520
+        y: 576
+        width: 132
+        height: 70
+        rx: 18
+        fill: '#238F99'
+    - tag: rect
+      attrs:
+        x: 782
+        y: 548
+        width: 146
+        height: 62
+        rx: 20
+        fill: '#D6A13E'
+  mono:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 240 208 L 784 208 C 835 208 864 238 864 288 L 864 516 L 752 516 L 752
+          320 L 272 320 L 272 704 L 752 704 L 752 644 L 864 644 L 864 736 C 864 786
+          835 816 784 816 L 240 816 C 189 816 160 786 160 736 L 160 288 C 160 238
+          189 208 240 208 Z
+        fill: currentColor
+    - tag: path
+      attrs:
+        d: M 348 386 L 502 512 L 348 638 L 294 568 L 362 512 L 294 456 Z
+        fill: currentColor
+    - tag: rect
+      attrs:
+        x: 520
+        y: 576
+        width: 132
+        height: 70
+        rx: 18
+        fill: currentColor
+    - tag: rect
+      attrs:
+        x: 782
+        y: 548
+        width: 146
+        height: 62
+        rx: 20
+        fill: currentColor
+  reversed:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 240 208 L 784 208 C 835 208 864 238 864 288 L 864 516 L 752 516 L 752
+          320 L 272 320 L 272 704 L 752 704 L 752 644 L 864 644 L 864 736 C 864 786
+          835 816 784 816 L 240 816 C 189 816 160 786 160 736 L 160 288 C 160 238
+          189 208 240 208 Z
+        fill: '#FFFFFF'
+    - tag: path
+      attrs:
+        d: M 348 386 L 502 512 L 348 638 L 294 568 L 362 512 L 294 456 Z
+        fill: '#FFFFFF'
+    - tag: rect
+      attrs:
+        x: 520
+        y: 576
+        width: 132
+        height: 70
+        rx: 18
+        fill: '#FFFFFF'
+    - tag: rect
+      attrs:
+        x: 782
+        y: 548
+        width: 146
+        height: 62
+        rx: 20
+        fill: '#FFFFFF'
+  small:
+    style:
+      fill: none
+      stroke: none
+    nodes:
+    - tag: path
+      attrs:
+        d: M 240 208 L 784 208 C 835 208 864 238 864 288 L 864 516 L 752 516 L 752
+          320 L 272 320 L 272 704 L 752 704 L 752 644 L 864 644 L 864 736 C 864 786
+          835 816 784 816 L 240 816 C 189 816 160 786 160 736 L 160 288 C 160 238
+          189 208 240 208 Z
+        fill: '#25283D'
+    - tag: path
+      attrs:
+        d: M 348 386 L 502 512 L 348 638 L 294 568 L 362 512 L 294 456 Z
+        fill: '#238F99'
+    - tag: rect
+      attrs:
+        x: 520
+        y: 576
+        width: 132
+        height: 70
+        rx: 18
+        fill: '#238F99'
+    - tag: rect
+      attrs:
+        x: 782
+        y: 548
+        width: 146
+        height: 62
+        rx: 20
+        fill: '#D6A13E'

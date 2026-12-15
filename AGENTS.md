@@ -52,6 +52,32 @@ The codegen reads `codegen.yaml` for config (input/output dirs, file patterns, s
 - `scripts/codegen.ts` — the entire generation pipeline
 - `scripts/codegen.test.ts` — test suite (148 tests)
 
+## Original icon domain
+
+`icons/` is independent of the theme loader. UI geometry lives in
+`icons/ui/<category>/<name>.yaml`; brand profiles and editable mark/wordmark/lockup
+geometry live in `icons/brands/`. `icons/roles.yaml` contains interaction intent,
+while `icons/migrations/` contains bounded, explicit legacy family/name mappings.
+The broader `docs/icons/audit/` proposals are not executable runtime aliases.
+
+Use `bun run icons:generate`, `bun run icons:validate` and `bun run icons:check`.
+`scripts/icons/` validates the complete source before any write, normalizes one
+immutable IR, and emits SVG/JSON/TS/JS/Elixir/Dart/Rust/CSS. Manifest ownership and
+file hashes govern stale deletion; do not hand-edit generated data. The icon
+check also verifies that newly generated files belong to the Git index.
+
+`bun run build:pages` includes the offline icon atlas; `bun run icons:brands`
+exports local Web/Android/Apple draft assets. `bun run test:icons:browser` runs the
+explicit browser gate after building. Set `CHROMIUM_PATH` when a local executable
+is supplied; otherwise install the Playwright browser. There is no publication in
+these commands.
+
+Every new glyph requires a semantic brief and independent geometry. Never import
+or transform vendor SVG/font paths into this domain. Preserve draft provenance;
+static names do not automatically provide accessible labels. Physical arrow IDs
+and logical navigation roles have different RTL behavior. A source content hash
+is a reproducibility check, not proof of originality or a license grant.
+
 ## Themes
 
 4 themes in 2 paired families, each with a light + dark variant:

@@ -1,0 +1,351 @@
+schemaVersion: 1
+id: brand:backplane-lockup
+category: brand
+phase: brand
+labels:
+  en: Backplane
+  zh-CN: 背板
+rtl: none
+status: draft
+defaultVariant: mark
+viewBox:
+- 0
+- 0
+- 1248
+- 192
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Horizontal mark and original monoline wordmark lockup with a fixed 32-unit
+    separation.
+variants:
+  mark:
+    style:
+      fill: none
+      stroke: '#25283D'
+      stroke-width: 12
+      stroke-linecap: round
+      stroke-linejoin: round
+    nodes:
+    - tag: rect
+      attrs:
+        x: 43.5
+        y: 34.5
+        width: 14.625
+        height: 123.0
+        rx: 7.3125
+        fill: '#25283D'
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 51.75
+        y: 47.625
+        width: 77.25
+        height: 13.5
+        rx: 6.75
+        fill: '#25283D'
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 51.75
+        y: 89.25
+        width: 61.875
+        height: 13.5
+        rx: 6.75
+        fill: '#25283D'
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 51.75
+        y: 130.875
+        width: 85.5
+        height: 13.5
+        rx: 6.75
+        fill: '#25283D'
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 133.125
+        cy: 54.375
+        r: 15.375
+        fill: '#238F99'
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 117.75
+        cy: 96.0
+        r: 15.375
+        fill: '#D6A13E'
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 141.375
+        cy: 137.625
+        r: 15.375
+        fill: '#238F99'
+        stroke: none
+    - tag: polyline
+      attrs:
+        points: 224,152 224,40 280,40 304,64 304,72 280,96 224,96
+    - tag: polyline
+      attrs:
+        points: 280,96 304,120 304,128 280,152 224,152
+    - tag: polyline
+      attrs:
+        points: 336,152 376,40 416,152
+    - tag: polyline
+      attrs:
+        points: 352,112 400,112
+    - tag: polyline
+      attrs:
+        points: 528,56 512,40 464,40 448,56 448,136 464,152 512,152 528,136
+    - tag: polyline
+      attrs:
+        points: 560,40 560,152
+    - tag: polyline
+      attrs:
+        points: 640,40 560,104
+    - tag: polyline
+      attrs:
+        points: 592,78.4 640,152
+    - tag: polyline
+      attrs:
+        points: 672,152 672,40 736,40 752,56 752,80 736,96 672,96
+    - tag: polyline
+      attrs:
+        points: 784,40 784,152 864,152
+    - tag: polyline
+      attrs:
+        points: 896,152 936,40 976,152
+    - tag: polyline
+      attrs:
+        points: 912,112 960,112
+    - tag: polyline
+      attrs:
+        points: 1008,152 1008,40 1088,152 1088,40
+    - tag: polyline
+      attrs:
+        points: 1200,40 1120,40 1120,152 1200,152
+    - tag: polyline
+      attrs:
+        points: 1120,96 1184,96
+  mono:
+    style:
+      fill: none
+      stroke: currentColor
+      stroke-width: 12
+      stroke-linecap: round
+      stroke-linejoin: round
+    nodes:
+    - tag: rect
+      attrs:
+        x: 43.5
+        y: 34.5
+        width: 14.625
+        height: 123.0
+        rx: 7.3125
+        fill: currentColor
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 51.75
+        y: 47.625
+        width: 77.25
+        height: 13.5
+        rx: 6.75
+        fill: currentColor
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 51.75
+        y: 89.25
+        width: 61.875
+        height: 13.5
+        rx: 6.75
+        fill: currentColor
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 51.75
+        y: 130.875
+        width: 85.5
+        height: 13.5
+        rx: 6.75
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 133.125
+        cy: 54.375
+        r: 15.375
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 117.75
+        cy: 96.0
+        r: 15.375
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 141.375
+        cy: 137.625
+        r: 15.375
+        fill: currentColor
+        stroke: none
+    - tag: polyline
+      attrs:
+        points: 224,152 224,40 280,40 304,64 304,72 280,96 224,96
+    - tag: polyline
+      attrs:
+        points: 280,96 304,120 304,128 280,152 224,152
+    - tag: polyline
+      attrs:
+        points: 336,152 376,40 416,152
+    - tag: polyline
+      attrs:
+        points: 352,112 400,112
+    - tag: polyline
+      attrs:
+        points: 528,56 512,40 464,40 448,56 448,136 464,152 512,152 528,136
+    - tag: polyline
+      attrs:
+        points: 560,40 560,152
+    - tag: polyline
+      attrs:
+        points: 640,40 560,104
+    - tag: polyline
+      attrs:
+        points: 592,78.4 640,152
+    - tag: polyline
+      attrs:
+        points: 672,152 672,40 736,40 752,56 752,80 736,96 672,96
+    - tag: polyline
+      attrs:
+        points: 784,40 784,152 864,152
+    - tag: polyline
+      attrs:
+        points: 896,152 936,40 976,152
+    - tag: polyline
+      attrs:
+        points: 912,112 960,112
+    - tag: polyline
+      attrs:
+        points: 1008,152 1008,40 1088,152 1088,40
+    - tag: polyline
+      attrs:
+        points: 1200,40 1120,40 1120,152 1200,152
+    - tag: polyline
+      attrs:
+        points: 1120,96 1184,96
+  reversed:
+    style:
+      fill: none
+      stroke: '#FFFFFF'
+      stroke-width: 12
+      stroke-linecap: round
+      stroke-linejoin: round
+    nodes:
+    - tag: rect
+      attrs:
+        x: 43.5
+        y: 34.5
+        width: 14.625
+        height: 123.0
+        rx: 7.3125
+        fill: '#FFFFFF'
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 51.75
+        y: 47.625
+        width: 77.25
+        height: 13.5
+        rx: 6.75
+        fill: '#FFFFFF'
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 51.75
+        y: 89.25
+        width: 61.875
+        height: 13.5
+        rx: 6.75
+        fill: '#FFFFFF'
+        stroke: none
+    - tag: rect
+      attrs:
+        x: 51.75
+        y: 130.875
+        width: 85.5
+        height: 13.5
+        rx: 6.75
+        fill: '#FFFFFF'
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 133.125
+        cy: 54.375
+        r: 15.375
+        fill: '#FFFFFF'
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 117.75
+        cy: 96.0
+        r: 15.375
+        fill: '#FFFFFF'
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 141.375
+        cy: 137.625
+        r: 15.375
+        fill: '#FFFFFF'
+        stroke: none
+    - tag: polyline
+      attrs:
+        points: 224,152 224,40 280,40 304,64 304,72 280,96 224,96
+    - tag: polyline
+      attrs:
+        points: 280,96 304,120 304,128 280,152 224,152
+    - tag: polyline
+      attrs:
+        points: 336,152 376,40 416,152
+    - tag: polyline
+      attrs:
+        points: 352,112 400,112
+    - tag: polyline
+      attrs:
+        points: 528,56 512,40 464,40 448,56 448,136 464,152 512,152 528,136
+    - tag: polyline
+      attrs:
+        points: 560,40 560,152
+    - tag: polyline
+      attrs:
+        points: 640,40 560,104
+    - tag: polyline
+      attrs:
+        points: 592,78.4 640,152
+    - tag: polyline
+      attrs:
+        points: 672,152 672,40 736,40 752,56 752,80 736,96 672,96
+    - tag: polyline
+      attrs:
+        points: 784,40 784,152 864,152
+    - tag: polyline
+      attrs:
+        points: 896,152 936,40 976,152
+    - tag: polyline
+      attrs:
+        points: 912,112 960,112
+    - tag: polyline
+      attrs:
+        points: 1008,152 1008,40 1088,152 1088,40
+    - tag: polyline
+      attrs:
+        points: 1200,40 1120,40 1120,152 1200,152
+    - tag: polyline
+      attrs:
+        points: 1120,96 1184,96

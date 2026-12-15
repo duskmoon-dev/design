@@ -1,0 +1,34 @@
+schemaVersion: 1
+id: ui:users
+category: security_people
+labels:
+  en: users
+  zh-CN: 用户组
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A larger foreground user overlaps a smaller rear user while keeping both heads distinct.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 8.5
+        cy: 6.5
+        r: 3
+    - tag: circle
+      attrs:
+        cx: 17.5
+        cy: 8
+        r: 2.5
+    - tag: path
+      attrs:
+        d: M 2.5 21 V 18 C 2.5 11.5 14.5 11.5 14.5 18 V 21 M 17 14 C 20.8 14 22 16 22 19 V 21

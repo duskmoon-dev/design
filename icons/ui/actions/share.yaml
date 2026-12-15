@@ -1,0 +1,48 @@
+schemaVersion: 1
+id: ui:share
+category: actions
+labels:
+  en: share
+  zh-CN: 分享
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three separated endpoints joined by two diagonal distribution links.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 5.5
+        cy: 12
+        r: 2.5
+    - tag: circle
+      attrs:
+        cx: 18.5
+        cy: 5.5
+        r: 2.5
+    - tag: circle
+      attrs:
+        cx: 18.5
+        cy: 18.5
+        r: 2.5
+    - tag: line
+      attrs:
+        x1: 7.8
+        y1: 10.8
+        x2: 16.3
+        y2: 6.6
+    - tag: line
+      attrs:
+        x1: 7.8
+        y1: 13.2
+        x2: 16.3
+        y2: 17.4

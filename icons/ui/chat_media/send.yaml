@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: ui:send
+category: chat_media
+labels:
+  en: send
+  zh-CN: 发送
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A compact paper-plane wedge contains an inset longitudinal fold.
+variants:
+  outline:
+    nodes:
+    - tag: polygon
+      attrs:
+        points: 3,4 21,12 3,20 7,12
+    - tag: line
+      attrs:
+        x1: 7
+        y1: 12
+        x2: 16
+        y2: 12

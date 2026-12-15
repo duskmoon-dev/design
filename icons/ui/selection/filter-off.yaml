@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: ui:filter-off
+category: selection
+labels:
+  en: filter off
+  zh-CN: 取消筛选
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A broken funnel and independent diagonal slash identify cleared or disabled filtering.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 8 4 H 20.5 L 15.5 10.5 M 12.5 12.5 L 14 14 V 19 L 10 21 V 12.5 L 3.5 4
+    - tag: line
+      attrs:
+        x1: 3.5
+        y1: 3.5
+        x2: 20.5
+        y2: 20.5

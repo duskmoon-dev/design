@@ -1,0 +1,59 @@
+schemaVersion: 1
+id: ui:chart-scatter
+category: ops_analytics
+labels:
+  en: chart scatter
+  zh-CN: 散点图
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Five nonuniform sample dots sit above visible chart axes.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 4 3 V 20 H 21
+    - tag: circle
+      attrs:
+        cx: 7
+        cy: 14
+        r: 1.15
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 9
+        cy: 8
+        r: 1.15
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 13
+        cy: 11
+        r: 1.15
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 16
+        cy: 5
+        r: 1.15
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 19
+        cy: 9
+        r: 1.15
+        fill: currentColor
+        stroke: none

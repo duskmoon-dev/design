@@ -1,0 +1,27 @@
+schemaVersion: 1
+id: ui:sparkles
+category: agent_dev
+labels:
+  en: sparkles
+  zh-CN: 智能辅助
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: One large four-point glint and a smaller offset glint express assisted or enhanced action.
+variants:
+  outline:
+    nodes:
+    - tag: polygon
+      attrs:
+        points: 10,5 12.4,10.6 18,13 12.4,15.4 10,21 7.6,15.4 2,13 7.6,10.6
+    - tag: polygon
+      attrs:
+        points: 19,2.5 20,5 22,6 20,7 19,9.5 18,7 16,6 18,5

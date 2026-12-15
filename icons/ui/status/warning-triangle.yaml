@@ -1,0 +1,37 @@
+schemaVersion: 1
+id: ui:warning-triangle
+category: status
+labels:
+  en: warning triangle
+  zh-CN: 警告
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A stable triangular caution boundary with a spacious vertical exclamation.
+variants:
+  outline:
+    nodes:
+    - tag: polygon
+      attrs:
+        points: 12,3 21,20 3,20
+    - tag: line
+      attrs:
+        x1: 12
+        y1: 9
+        x2: 12
+        y2: 14
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 17
+        r: 0.9
+        fill: currentColor
+        stroke: none

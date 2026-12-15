@@ -1,0 +1,30 @@
+schemaVersion: 1
+id: ui:code-check
+category: agent_dev
+labels:
+  en: code check
+  zh-CN: 代码验证
+phase: P1
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Small code brackets are paired with a separate lower affirmative check.
+variants:
+  outline:
+    nodes:
+    - tag: polyline
+      attrs:
+        points: 7,4 3,9 7,14
+    - tag: polyline
+      attrs:
+        points: 15,4 19,9 16.5,11.5
+    - tag: polyline
+      attrs:
+        points: 9,17 12,20 21,12

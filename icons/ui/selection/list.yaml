@@ -1,0 +1,60 @@
+schemaVersion: 1
+id: ui:list
+category: selection
+labels:
+  en: list
+  zh-CN: 列表
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three bullet rows use explicit geometry and do not depend on Unicode bullets.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 4
+        cy: 6
+        r: 1
+        fill: currentColor
+        stroke: none
+    - tag: line
+      attrs:
+        x1: 8
+        y1: 6
+        x2: 20
+        y2: 6
+    - tag: circle
+      attrs:
+        cx: 4
+        cy: 12
+        r: 1
+        fill: currentColor
+        stroke: none
+    - tag: line
+      attrs:
+        x1: 8
+        y1: 12
+        x2: 20
+        y2: 12
+    - tag: circle
+      attrs:
+        cx: 4
+        cy: 18
+        r: 1
+        fill: currentColor
+        stroke: none
+    - tag: line
+      attrs:
+        x1: 8
+        y1: 18
+        x2: 20
+        y2: 18

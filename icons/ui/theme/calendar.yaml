@@ -1,0 +1,127 @@
+schemaVersion: 1
+id: ui:calendar
+category: theme
+labels:
+  en: calendar
+  zh-CN: 日历
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A bound calendar page uses a bold header and a small regular day grid.
+variants:
+  outline:
+    nodes:
+    - tag: rect
+      attrs:
+        x: 3.5
+        y: 5
+        width: 17
+        height: 16
+        rx: 2
+    - tag: line
+      attrs:
+        x1: 3.5
+        y1: 10
+        x2: 20.5
+        y2: 10
+    - tag: line
+      attrs:
+        x1: 8
+        y1: 3
+        x2: 8
+        y2: 7
+    - tag: line
+      attrs:
+        x1: 16
+        y1: 3
+        x2: 16
+        y2: 7
+    - tag: circle
+      attrs:
+        cx: 8
+        cy: 14
+        r: 0.9
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 14
+        r: 0.9
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 16
+        cy: 14
+        r: 0.9
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 8
+        cy: 18
+        r: 0.9
+        fill: currentColor
+        stroke: none
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 18
+        r: 0.9
+        fill: currentColor
+        stroke: none
+  solid:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 5 4 H 19 Q 22 4 22 7 V 19 Q 22 22 19 22 H 5 Q 2 22 2 19 V 7 Q 2 4 5 4 Z M 4 10 H 20 V 20
+          H 4 Z
+        fill-rule: evenodd
+    - tag: rect
+      attrs:
+        x: 7
+        y: 2
+        width: 2
+        height: 5
+        rx: 0.7
+    - tag: rect
+      attrs:
+        x: 15
+        y: 2
+        width: 2
+        height: 5
+        rx: 0.7
+    - tag: circle
+      attrs:
+        cx: 8
+        cy: 14
+        r: 1.1
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 14
+        r: 1.1
+    - tag: circle
+      attrs:
+        cx: 16
+        cy: 14
+        r: 1.1
+    - tag: circle
+      attrs:
+        cx: 8
+        cy: 18
+        r: 1.1
+    - tag: circle
+      attrs:
+        cx: 12
+        cy: 18
+        r: 1.1

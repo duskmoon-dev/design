@@ -1,0 +1,33 @@
+schemaVersion: 1
+id: ui:download
+category: actions
+labels:
+  en: download
+  zh-CN: 下载
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A downward arrow enters a low open transfer tray.
+variants:
+  outline:
+    nodes:
+    - tag: path
+      attrs:
+        d: M 3.5 16.5 V 21 H 20.5 V 16.5
+    - tag: line
+      attrs:
+        x1: 12
+        y1: 3
+        x2: 12
+        y2: 15
+    - tag: polyline
+      attrs:
+        points: 7,10 12,15 17,10

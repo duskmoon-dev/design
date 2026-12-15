@@ -1,0 +1,43 @@
+schemaVersion: 1
+id: ui:cut
+category: actions
+labels:
+  en: cut
+  zh-CN: 剪切
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two circular scissor handles and crossed blades meet without a filled center mass.
+variants:
+  outline:
+    nodes:
+    - tag: circle
+      attrs:
+        cx: 5.5
+        cy: 6.5
+        r: 2.8
+    - tag: circle
+      attrs:
+        cx: 5.5
+        cy: 17.5
+        r: 2.8
+    - tag: line
+      attrs:
+        x1: 7.5
+        y1: 8.5
+        x2: 20.5
+        y2: 19.5
+    - tag: line
+      attrs:
+        x1: 7.5
+        y1: 15.5
+        x2: 20.5
+        y2: 4.5

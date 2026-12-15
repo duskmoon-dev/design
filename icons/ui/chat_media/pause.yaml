@@ -1,0 +1,51 @@
+schemaVersion: 1
+id: ui:pause
+category: chat_media
+labels:
+  en: pause
+  zh-CN: 暂停
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two tall narrow pause bars retain a wider central gap.
+variants:
+  outline:
+    nodes:
+    - tag: rect
+      attrs:
+        x: 5
+        y: 4
+        width: 4
+        height: 16
+        rx: 0.7
+    - tag: rect
+      attrs:
+        x: 15
+        y: 4
+        width: 4
+        height: 16
+        rx: 0.7
+  solid:
+    nodes:
+    - tag: rect
+      attrs:
+        x: 4.5
+        y: 3.5
+        width: 5
+        height: 17
+        rx: 1
+    - tag: rect
+      attrs:
+        x: 14.5
+        y: 3.5
+        width: 5
+        height: 17
+        rx: 1

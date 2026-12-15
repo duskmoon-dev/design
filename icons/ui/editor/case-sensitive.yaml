@@ -1,0 +1,42 @@
+schemaVersion: 1
+id: ui:case-sensitive
+category: editor
+labels:
+  en: case sensitive
+  zh-CN: 区分大小写
+phase: P0
+rtl: none
+status: draft
+viewBox:
+- 0
+- 0
+- 24
+- 24
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An independently constructed capital A and round lowercase-like a distinguish case-sensitive
+    matching.
+variants:
+  outline:
+    nodes:
+    - tag: polyline
+      attrs:
+        points: 2.5,19 7,4 11.5,19
+    - tag: line
+      attrs:
+        x1: 4
+        y1: 14
+        x2: 10
+        y2: 14
+    - tag: circle
+      attrs:
+        cx: 17
+        cy: 15
+        r: 3.5
+    - tag: line
+      attrs:
+        x1: 20.5
+        y1: 11.5
+        x2: 20.5
+        y2: 19
