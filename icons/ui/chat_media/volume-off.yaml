@@ -7,30 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: The speaker cone keeps its identity while an isolated cross replaces the sound waves.
 variants:
-  outline:
-    nodes:
-    - tag: polygon
-      attrs:
-        points: 3,9 7,9 11,5 11,19 7,15 3,15
-    - tag: line
-      attrs:
-        x1: 16
-        y1: 8
-        x2: 22
-        y2: 16
-    - tag: line
-      attrs:
-        x1: 22
-        y1: 8
-        x2: 16
-        y2: 16
+  outline: volume-off.outline.svg

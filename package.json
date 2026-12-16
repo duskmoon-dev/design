@@ -1,44 +1,34 @@
 {
   "name": "@duskmoon-dev/design",
   "version": "1.0.0",
-  "description": "Duskmoon design tokens and original icons — YAML sources with deterministic multi-target generation",
+  "description": "Duskmoon design tokens, editable SVG originals and the design gallery",
   "type": "module",
   "packageManager": "bun@1.4.5",
   "scripts": {
-    "generate": "bun run scripts/codegen.ts generate --target all && bun run icons:generate",
+    "generate": "bun run scripts/codegen.ts generate --target all",
     "generate:ts": "bun run scripts/codegen.ts generate --target typescript",
     "generate:dart": "bun run scripts/codegen.ts generate --target dart",
     "generate:json": "bun run scripts/codegen.ts generate --target json",
     "generate:css": "bun run scripts/codegen.ts generate --target css",
     "validate": "bun run scripts/codegen.ts validate && bun run icons:validate",
-    "icons:generate": "bun run scripts/icons/cli.ts generate",
-    "icons:validate": "bun run scripts/icons/cli.ts validate",
-    "icons:check": "bun run scripts/icons/cli.ts check",
+    "icons:validate": "bun run scripts/icons/cli.ts",
     "icons:atlas": "bun run scripts/build-icons-pages.ts",
     "icons:brands": "bun run scripts/export-brand-assets.ts",
     "test:icons:browser": "node scripts/check-icons-browser.cjs",
     "diff": "bun run scripts/codegen.ts diff",
     "docs": "bun run scripts/codegen.ts docs",
     "test": "bun test",
-    "check": "bun run validate && bun test && bun run icons:check",
+    "check": "bun run validate && bun test",
     "build:pages": "bun run scripts/build-pages.ts"
   },
   "files": [
     "tokens/",
-    "icons/",
     "generated/"
   ],
-  "exports": {
-    "./icons": {"types": "./generated/icons/ts/index.ts", "import": "./generated/icons/js/index.js"},
-    "./icons/registry": {"types": "./generated/icons/ts/registry.ts", "import": "./generated/icons/js/registry.js"},
-    "./icons/types": {"types": "./generated/icons/ts/types.ts", "import": "./generated/icons/js/types.js"},
-    "./icons/ui/*": {"types": "./generated/icons/ts/ui/*.ts", "import": "./generated/icons/js/ui/*.js"},
-    "./icons/brand/*": {"types": "./generated/icons/ts/brand/*.ts", "import": "./generated/icons/js/brand/*.js"},
-    "./*": "./*"
-  },
   "devDependencies": {
-    "yaml": "^2.7.0",
+    "playwright": "^1.62.1",
+    "saxes": "6.0.0",
     "sharp": "^0.35.6",
-    "playwright": "^1.62.1"
+    "yaml": "^2.7.0"
   }
 }

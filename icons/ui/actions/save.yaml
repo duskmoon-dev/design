@@ -7,28 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A square storage disk with a top shutter and lower label field; all details are newly proportioned.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 4 3.5 H 17 L 20.5 7 V 20.5 H 3.5 V 4 Q 3.5 3.5 4 3.5 Z
-    - tag: path
-      attrs:
-        d: M 8 3.5 V 9 H 16 V 3.5
-    - tag: rect
-      attrs:
-        x: 7.5
-        y: 14
-        width: 9
-        height: 6.5
-        rx: 0.5
+  outline: save.outline.svg

@@ -7,27 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A descending arrow exits the cloud through a deliberate lower opening.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 8 18 H 6.5 C 1.8 18 1.8 11 6.3 10.5 C 7.5 3 17.5 3 18.2 10 C 22.7 10 22.8 18 18 18 H 16
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 11
-        x2: 12
-        y2: 21
-    - tag: polyline
-      attrs:
-        points: 8.5,17.5 12,21 15.5,17.5
+  outline: cloud-download.outline.svg

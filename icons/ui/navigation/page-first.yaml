@@ -7,24 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A vertical boundary and a left chevron distinguish first-page navigation from previous-page navigation.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 4
-        y1: 5
-        x2: 4
-        y2: 19
-    - tag: polyline
-      attrs:
-        points: 17,5 10,12 17,19
+  outline: page-first.outline.svg

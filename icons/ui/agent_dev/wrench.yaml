@@ -7,26 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: An open-jaw head joins a diagonal handle and a small hanging hole.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 14 3 V 7 L 18 9 L 21 6 C 22 12 18 15 14 13 L 7 20 C 5 22 2 19 4 17 L 11 10 C 9 7 11 3 14
-          3 Z
-    - tag: circle
-      attrs:
-        cx: 6
-        cy: 18
-        r: 0.7
-        fill: currentColor
-        stroke: none
+  outline: wrench.outline.svg

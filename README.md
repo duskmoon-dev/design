@@ -3,10 +3,10 @@
 [![CI](https://github.com/duskmoon-dev/design/actions/workflows/ci.yml/badge.svg)](https://github.com/duskmoon-dev/design/actions)
 [![Pages](https://github.com/duskmoon-dev/design/actions/workflows/pages.yml/badge.svg)](https://duskmoon-dev.github.io/design)
 
-Design tokens and original icons for Duskmoon. YAML is the source of truth;
-deterministic generators provide data and assets for web, Phoenix, Flutter and Yew.
+Duskmoon design tokens and editable SVG originals. The design galleries show
+the same sources used by the Web and Flutter workspaces.
 
-[Interactive Token Gallery](https://duskmoon-dev.github.io/design)
+[Token gallery](https://duskmoon-dev.github.io/design/) · [Icon gallery](https://duskmoon-dev.github.io/design/icons/)
 
 ## Quick Start
 
@@ -23,13 +23,13 @@ bun run check
 | `tokens/` | Source YAML for themes, typography, spacing, radius, elevation, and schema |
 | `icons/` | Original UI geometry, product brand drafts, roles and bounded migration names |
 | `scripts/codegen.ts` | Generator and validator for all output targets |
-| `scripts/icons/` | Icon validation, normalization and pure language emitters |
-| `generated/` | Committed generated package artifacts |
+| `scripts/icons/` | Platform-independent SVG and metadata reader |
+| `generated/` | Committed design token outputs |
 | `docs/index.html` | GitHub Pages gallery template |
 | `docs/icons/` | Original icon atlas template, contracts and migration evidence |
 | `_site/` | Built GitHub Pages output from `bun run build:pages` |
 
-The generated files are committed so package consumers do not need to run codegen.
+Token outputs are committed so consumers can import them directly.
 
 ## Used By
 
@@ -48,17 +48,13 @@ All geometry is independently constructed; vendor icon names are retained only
 as explicit, bounded migration keys. Draft status does not represent publication
 or approval of a product's new identity.
 
-Use `bun run icons:generate` and `bun run icons:check` for source/output validation.
-`bun run build:pages` creates the local atlas at `_site/icons/index.html` with
-search by name, role or alias, four themes, size and RTL previews, and SVG export.
-`bun run icons:brands` additionally exports review PNGs, Android adaptive drawable
-resources and Apple source layers under `_site/icons/brands/`. These operations
-only write local build artifacts.
-
-Static ESM consumers use `@duskmoon-dev/design/icons/ui/<name>`; the whole dynamic
-registry is an explicit `@duskmoon-dev/design/icons/registry` opt-in. Existing
-token deep imports remain available. See [icon contracts](docs/icons/README.md)
-and the [draft asset policy](icons/POLICY-DRAFT.md).
+Edit the SVG files in [icons/ui](icons/ui) and [icons/brands](icons/brands).
+Each YAML sidecar maps variants to original artwork and records design intent.
+Run `bun run build:pages` to inspect and download the originals from
+`_site/icons/index.html`. The Web and Flutter repositories generate
+`@duskmoon-dev/icons` and `duskmoon_icons` directly from a pinned design checkout.
+See the [authoring and generation guide](docs/icons/README.md) and
+[draft asset policy](icons/POLICY-DRAFT.md).
 
 ## Using Tokens
 

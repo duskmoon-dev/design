@@ -7,18 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Two independently curved lobes meet in a long centered lower point.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 12 21 C 9 18.5 3 14 3 9 C 3 3.5 9.3 3 12 7 C 14.7 3 21 3.5 21 9 C 21 14 15 18.5 12 21 Z
+  outline: heart.outline.svg

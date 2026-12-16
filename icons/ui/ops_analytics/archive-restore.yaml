@@ -7,34 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: An upward retrieval arrow inside an archive box expresses restoration.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 3
-        y: 3.5
-        width: 18
-        height: 5
-        rx: 1
-    - tag: path
-      attrs:
-        d: M 5 8.5 V 21 H 19 V 8.5
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 18
-        x2: 12
-        y2: 11
-    - tag: polyline
-      attrs:
-        points: 8.5,14.5 12,11 15.5,14.5
+  outline: archive-restore.outline.svg

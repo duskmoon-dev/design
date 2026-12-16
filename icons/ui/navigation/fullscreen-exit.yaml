@@ -7,19 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Four inward-facing corners remain distinct from maximize and collapse.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 3.5 8.5 H 8.5 V 3.5 M 15.5 3.5 V 8.5 H 20.5 M 20.5 15.5 H 15.5 V 20.5 M 8.5 20.5 V 15.5 H
-          3.5
+  outline: fullscreen-exit.outline.svg

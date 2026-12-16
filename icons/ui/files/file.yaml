@@ -7,27 +7,10 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A tall sheet with an explicitly folded upper-right corner.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 5 3 H 14 L 20 9 V 21 H 5 Z
-    - tag: path
-      attrs:
-        d: M 14 3 V 9 H 20
-  solid:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 4 2.5 H 14 L 21 9.5 V 21.5 H 4 Z M 14 4.5 V 9.5 H 19 Z
-        fill-rule: evenodd
+  outline: file.outline.svg
+  solid: file.solid.svg

@@ -7,38 +7,10 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A diagonally held pencil has an explicitly drawn point, barrel and separate cap seam.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 4 20 L 5.5 14 L 16 3.5 Q 17 2.5 18 3.5 L 20.5 6 Q 21.5 7 20.5 8 L 10 18.5 Z
-    - tag: line
-      attrs:
-        x1: 14.5
-        y1: 5
-        x2: 19
-        y2: 9.5
-    - tag: line
-      attrs:
-        x1: 5.5
-        y1: 14
-        x2: 10
-        y2: 18.5
-  solid:
-    nodes:
-    - tag: polygon
-      attrs:
-        points: 3,21 4.8,14.5 14.3,5 19,9.7 9.5,19.2
-    - tag: path
-      attrs:
-        d: M 15.8 3.5 L 17 2.3 Q 17.7 1.9 18.4 2.6 L 21.4 5.6 Q 22.1 6.3 21.4 7 L 20.5 8 Z
+  outline: edit.outline.svg
+  solid: edit.solid.svg

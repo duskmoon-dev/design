@@ -7,33 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Two upper revision routes curve into one lower merge node.
 variants:
-  outline:
-    nodes:
-    - tag: circle
-      attrs:
-        cx: 6
-        cy: 4
-        r: 2
-    - tag: circle
-      attrs:
-        cx: 18
-        cy: 4
-        r: 2
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 20
-        r: 2
-    - tag: path
-      attrs:
-        d: M 6 6 V 9 C 6 13 12 13 12 18 M 18 6 V 9 C 18 13 12 13 12 18
+  outline: git-merge.outline.svg

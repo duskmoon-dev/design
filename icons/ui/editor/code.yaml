@@ -7,27 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Opposed code brackets frame a short slanted separator.
 variants:
-  outline:
-    nodes:
-    - tag: polyline
-      attrs:
-        points: 8,6 3,12 8,18
-    - tag: polyline
-      attrs:
-        points: 16,6 21,12 16,18
-    - tag: line
-      attrs:
-        x1: 13.5
-        y1: 6
-        x2: 10.5
-        y2: 18
+  outline: code.outline.svg

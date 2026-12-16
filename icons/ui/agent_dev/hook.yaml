@@ -7,24 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A long suspended stem bends into an open return hook with a visible point.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 5
-        y1: 3
-        x2: 19
-        y2: 3
-    - tag: path
-      attrs:
-        d: M 15 3 V 15 C 15 23 5 23 5 15 V 12 L 8 15
+  outline: hook.outline.svg

@@ -7,42 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Decreasing horizontal bars and a downward ordering arrow express descending order.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 3
-        y1: 6
-        x2: 13
-        y2: 6
-    - tag: line
-      attrs:
-        x1: 3
-        y1: 12
-        x2: 10
-        y2: 12
-    - tag: line
-      attrs:
-        x1: 3
-        y1: 18
-        x2: 7
-        y2: 18
-    - tag: line
-      attrs:
-        x1: 18
-        y1: 4
-        x2: 18
-        y2: 19
-    - tag: polyline
-      attrs:
-        points: 14.5,15.5 18,19 21.5,15.5
+  outline: sort-descending.outline.svg

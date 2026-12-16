@@ -7,47 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: An asymmetric artist palette has four separate pigment wells and an open thumb cutaway.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 12 3 C 0 3 0 21 11 21 H 13 C 15.5 21 15 18 14 17 C 12.5 15.2 14.5 13 17 14 C 23.5 16 23 3
-          12 3 Z
-    - tag: circle
-      attrs:
-        cx: 7
-        cy: 8
-        r: 1.1
-        fill: currentColor
-        stroke: none
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 6
-        r: 1.1
-        fill: currentColor
-        stroke: none
-    - tag: circle
-      attrs:
-        cx: 17
-        cy: 8
-        r: 1.1
-        fill: currentColor
-        stroke: none
-    - tag: circle
-      attrs:
-        cx: 6
-        cy: 13
-        r: 1.1
-        fill: currentColor
-        stroke: none
+  outline: palette.outline.svg

@@ -7,18 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A broad upper shield narrows gently to a centered lower point.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 12 3.5 L 20 6.5 V 12 C 20 16.5 15.8 20 12 21.5 C 8.2 20 4 16.5 4 12 V 6.5 Z
+  outline: shield.outline.svg

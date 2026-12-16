@@ -7,21 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A tilted forward flap exposes the rear folder tab and visibly differs from a closed folder.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 3.5 17 V 6 Q 3.5 4.5 5 4.5 H 9.5 L 12 7 H 19.5 V 10
-    - tag: polygon
-      attrs:
-        points: 6.5,10 21.5,10 18.5,20 3.5,20
+  outline: folder-open.outline.svg

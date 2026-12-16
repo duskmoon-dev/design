@@ -7,27 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A cloud opens around an ascending transfer arrow to keep arrow and cloud legible.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 8 18 H 6.5 C 1.8 18 1.8 11 6.3 10.5 C 7.5 3 17.5 3 18.2 10 C 22.7 10 22.8 18 18 18 H 16
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 21
-        x2: 12
-        y2: 12
-    - tag: polyline
-      attrs:
-        points: 8.5,15.5 12,12 15.5,15.5
+  outline: cloud-upload.outline.svg

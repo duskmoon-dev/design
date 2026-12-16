@@ -7,33 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Two opposed vertical ordering arrows avoid implying a specific sorted direction.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 7
-        y1: 4
-        x2: 7
-        y2: 20
-    - tag: polyline
-      attrs:
-        points: 3,8 7,4 11,8
-    - tag: line
-      attrs:
-        x1: 17
-        y1: 4
-        x2: 17
-        y2: 20
-    - tag: polyline
-      attrs:
-        points: 13,16 17,20 21,16
+  outline: sort.outline.svg

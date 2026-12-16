@@ -7,21 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A four-sample trend line rises and falls above a separate pair of chart axes.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 4 3 V 20 H 21
-    - tag: polyline
-      attrs:
-        points: 7,15 11,10 15,13 20,6
+  outline: chart-line.outline.svg

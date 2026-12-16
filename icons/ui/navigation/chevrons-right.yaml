@@ -7,21 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Two separated right chevrons retain an eight-unit rhythm at small sizes.
 variants:
-  outline:
-    nodes:
-    - tag: polyline
-      attrs:
-        points: 5,6 11,12 5,18
-    - tag: polyline
-      attrs:
-        points: 13,6 19,12 13,18
+  outline: chevrons-right.outline.svg

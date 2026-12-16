@@ -7,25 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Two offset sheets with the rear sheet visible only along its upper and left edges.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 6 16 H 4 V 3 H 16 V 6
-    - tag: rect
-      attrs:
-        x: 8
-        y: 8
-        width: 13
-        height: 13
-        rx: 1.6
+  outline: copy.outline.svg

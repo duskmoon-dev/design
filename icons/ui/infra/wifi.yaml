@@ -7,31 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Three open radiating arcs converge on one small transmitting dot.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 3.5 8.5 C 8.5 4 15.5 4 20.5 8.5
-    - tag: path
-      attrs:
-        d: M 7 12.5 C 10 10 14 10 17 12.5
-    - tag: path
-      attrs:
-        d: M 10 16.5 C 11.3 15.5 12.7 15.5 14 16.5
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 20
-        r: 1
-        fill: currentColor
-        stroke: none
+  outline: wifi.outline.svg

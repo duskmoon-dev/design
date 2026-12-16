@@ -30,21 +30,9 @@ commonAttributes:
   - opacity
   - fill-opacity
   - stroke-opacity
-variantDefaults:
-  outline:
-    fill: none
-    stroke: currentColor
-    stroke-width: 2
-    stroke-linecap: round
-    stroke-linejoin: round
-  solid:
-    fill: currentColor
-    stroke: none
 invariants:
-  - Each source definition has schemaVersion, id, category, labels, rtl, status, viewBox, provenance and non-empty variants.
-  - UI definitions have phase P0 or P1 and include an outline variant on the 24 unit viewBox.
-  - Brand definitions may use wider viewBoxes and named paint variants; brand profiles are separate metadata documents.
-  - Every node is a permitted tag with only tag-specific geometry attributes and common presentation attributes.
-  - Geometry is authored in this repository. Raw XML, URLs, transforms, text, fonts, style strings and external references are not supported.
-  - A migration alias or role points directly to an existing canonical id and variant. There are no alias chains.
-  - Planned records belong in the catalog and cannot be emitted as runtime assets.
+  - Each YAML definition lists the sibling SVG filename for every variant. Each file has one owner.
+  - The SVG root supplies the viewBox and presentation attributes. All variants share a viewBox.
+  - UI definitions include an outline variant on the 24 unit viewBox. Brand definitions may use wider canvases.
+  - Author flat SVG primitives with explicit paint. Text, fonts, transforms, URLs and style strings are unsupported.
+  - A migration alias or role points directly to an existing canonical id and variant.

@@ -7,33 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Opposed vertical arrows point toward the central gap to collapse a region.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 3.5
-        x2: 12
-        y2: 9
-    - tag: polyline
-      attrs:
-        points: 8,5 12,9 16,5
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 15
-        x2: 12
-        y2: 20.5
-    - tag: polyline
-      attrs:
-        points: 8,19 12,15 16,19
+  outline: collapse.outline.svg

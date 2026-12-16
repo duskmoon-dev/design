@@ -7,18 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A single broad open chevron without a shaft; its physical direction is part of the ID.
 variants:
-  outline:
-    nodes:
-    - tag: polyline
-      attrs:
-        points: 5,8.5 12,15.5 19,8.5
+  outline: chevron-down.outline.svg

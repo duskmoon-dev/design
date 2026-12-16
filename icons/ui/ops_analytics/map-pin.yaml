@@ -7,23 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A rounded location head narrows into a long centered geographic point.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 12 21.5 C 9.5 18 5 13 5 9 C 5 -0.3 19 -0.3 19 9 C 19 13 14.5 18 12 21.5 Z
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 9
-        r: 2.5
+  outline: map-pin.outline.svg

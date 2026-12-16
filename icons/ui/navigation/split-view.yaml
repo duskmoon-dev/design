@@ -7,29 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Two equally important separate vertical panes with a clear central gutter.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 3
-        y: 4
-        width: 7
-        height: 16
-        rx: 1.5
-    - tag: rect
-      attrs:
-        x: 14
-        y: 4
-        width: 7
-        height: 16
-        rx: 1.5
+  outline: split-view.outline.svg

@@ -7,21 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A deep open tray with a central receiving notch represents an inbox.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 6 4 H 18 L 21 14 V 20 H 3 V 14 Z
-    - tag: path
-      attrs:
-        d: M 3 14 H 8 L 10 17 H 14 L 16 14 H 21
+  outline: inbox.outline.svg

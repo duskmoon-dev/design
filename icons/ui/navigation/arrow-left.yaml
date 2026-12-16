@@ -7,24 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A six-unit angled arrowhead and a long horizontal shaft pointing physically left.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 4
-        y1: 12
-        x2: 20
-        y2: 12
-    - tag: polyline
-      attrs:
-        points: 10,6 4,12 10,18
+  outline: arrow-left.outline.svg

@@ -7,46 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A shared outer frame, header row and column dividers form a table.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 3.5
-        y: 4.5
-        width: 17
-        height: 15
-        rx: 1.5
-    - tag: line
-      attrs:
-        x1: 3.5
-        y1: 9.5
-        x2: 20.5
-        y2: 9.5
-    - tag: line
-      attrs:
-        x1: 3.5
-        y1: 14.5
-        x2: 20.5
-        y2: 14.5
-    - tag: line
-      attrs:
-        x1: 9
-        y1: 4.5
-        x2: 9
-        y2: 19.5
-    - tag: line
-      attrs:
-        x1: 15
-        y1: 9.5
-        x2: 15
-        y2: 19.5
+  outline: table.outline.svg

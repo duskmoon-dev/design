@@ -8,8 +8,7 @@ export function normalizeRepository(validated: ValidatedRepository): NormalizedB
     const brand = icon.id.startsWith('brand:');
     const variants = Object.fromEntries(Object.keys(icon.variants).sort().map(name => {
       const variant = icon.variants[name];
-      const defaults = name === 'outline' ? schema.variantDefaults.outline : schema.variantDefaults.solid;
-      const style = normalizeAttributes({ ...defaults, ...variant.style }, schema.commonAttributes, icon.id + '.' + name + '.style', schema, brand);
+      const style = normalizeAttributes(variant.style ?? {}, schema.commonAttributes, icon.id + '.' + name + '.style', schema, brand);
       const nodes: IconNode[] = variant.nodes.map((node,index) => ({
         tag: node.tag,
         attrs: normalizeAttributes(node.attrs, [...schema.nodeAttributes[node.tag as IconTag], ...schema.commonAttributes], icon.id + '.' + name + '.' + index, schema, brand),

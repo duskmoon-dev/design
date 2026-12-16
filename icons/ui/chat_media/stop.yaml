@@ -7,31 +7,10 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A compact media stop square is intentionally smaller than a checkbox boundary.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 5
-        y: 5
-        width: 14
-        height: 14
-        rx: 1.2
-  solid:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 4
-        y: 4
-        width: 16
-        height: 16
-        rx: 1.5
+  outline: stop.outline.svg
+  solid: stop.solid.svg

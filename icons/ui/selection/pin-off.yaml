@@ -7,30 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: An interrupted pin head plus a diagonal slash keeps the unpinned state recognizable.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 10 3 H 16 V 7 L 18 13 H 14 M 10 13 H 6 L 8 7
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 15
-        x2: 12
-        y2: 21
-    - tag: line
-      attrs:
-        x1: 3.5
-        y1: 3.5
-        x2: 20.5
-        y2: 20.5
+  outline: pin-off.outline.svg

@@ -7,18 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Four outward-facing right-angle corners mark fullscreen entry.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 4 9 V 4 H 9 M 15 4 H 20 V 9 M 20 15 V 20 H 15 M 9 20 H 4 V 15
+  outline: fullscreen.outline.svg

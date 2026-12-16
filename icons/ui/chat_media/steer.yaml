@@ -7,21 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A rising bent route turns right into an arrowhead to express steering a queued action.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 5 21 V 15 C 5 10 8 8 13 8 H 20
-    - tag: polyline
-      attrs:
-        points: 15,3 20,8 15,13
+  outline: steer.outline.svg

@@ -7,66 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Three separated horizontal tracks with alternating circular control positions.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 3
-        y1: 6
-        x2: 5.5
-        y2: 6
-    - tag: line
-      attrs:
-        x1: 10.5
-        y1: 6
-        x2: 21
-        y2: 6
-    - tag: circle
-      attrs:
-        cx: 8
-        cy: 6
-        r: 2.5
-    - tag: line
-      attrs:
-        x1: 3
-        y1: 12
-        x2: 13.5
-        y2: 12
-    - tag: line
-      attrs:
-        x1: 18.5
-        y1: 12
-        x2: 21
-        y2: 12
-    - tag: circle
-      attrs:
-        cx: 16
-        cy: 12
-        r: 2.5
-    - tag: line
-      attrs:
-        x1: 3
-        y1: 18
-        x2: 7.5
-        y2: 18
-    - tag: line
-      attrs:
-        x1: 12.5
-        y1: 18
-        x2: 21
-        y2: 18
-    - tag: circle
-      attrs:
-        cx: 10
-        cy: 18
-        r: 2.5
+  outline: sliders.outline.svg

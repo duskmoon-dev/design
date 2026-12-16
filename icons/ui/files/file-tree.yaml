@@ -7,47 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A vertical tree trunk connects two document rectangles at different levels.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 4.5
-        y1: 3
-        x2: 4.5
-        y2: 20
-    - tag: line
-      attrs:
-        x1: 4.5
-        y1: 8
-        x2: 10
-        y2: 8
-    - tag: line
-      attrs:
-        x1: 4.5
-        y1: 18
-        x2: 10
-        y2: 18
-    - tag: rect
-      attrs:
-        x: 10
-        y: 4.5
-        width: 10.5
-        height: 6
-        rx: 1
-    - tag: rect
-      attrs:
-        x: 10
-        y: 14.5
-        width: 10.5
-        height: 6
-        rx: 1
+  outline: file-tree.outline.svg

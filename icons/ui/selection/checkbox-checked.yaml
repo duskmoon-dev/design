@@ -7,32 +7,10 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A check is inset well inside the same square used by unchecked and mixed states.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 4
-        y: 4
-        width: 16
-        height: 16
-        rx: 2
-    - tag: polyline
-      attrs:
-        points: 7.5,12 10.5,15 16.5,8.5
-  solid:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 5 3 H 19 Q 21 3 21 5 V 19 Q 21 21 19 21 H 5 Q 3 21 3 19 V 5 Q 3 3 5 3 Z M 6.7 11.8 L 8.2
-          10.3 L 10.5 12.6 L 15.8 7 L 17.5 8.5 L 10.5 16 Z
-        fill-rule: evenodd
+  outline: checkbox-checked.outline.svg
+  solid: checkbox-checked.solid.svg

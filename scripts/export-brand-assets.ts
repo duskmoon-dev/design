@@ -3,10 +3,9 @@ import { join, resolve, sep } from 'node:path';
 import { createHash } from 'node:crypto';
 import { parse } from 'yaml';
 import sharp from 'sharp';
+import { readCatalog } from './icons/build';
+import type { GeneratedIcon as Definition, GeneratedVariant as Variant, IconNode as Node } from './icons/types';
 
-type Node = { tag: string; attrs: Record<string, string | number> };
-type Variant = { style: Record<string, string | number>; nodes: Node[]; svg: string };
-type Definition = { id: string; viewBox: number[]; variants: Record<string, Variant> };
 const xml = (v: unknown) => String(v).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 
 function pathData(node: Node): string {
@@ -55,17 +54,19 @@ function safeOutput(root: string, path: string): string {
 
 /** Build review assets only. No signing, store submission, or remote deployment. */
 export async function exportBrandAssets(root = join(import.meta.dir, '..')): Promise<void> {
-  const registry = JSON.parse(readFileSync(join(root, 'generated/icons/json/registry.json'), 'utf8'));
+  const { icons, contentHash } = readCatalog(root);
+  const byId = Object.fromEntries(icons.map(icon => [icon.id, icon]));
   const out = join(root, '_site/icons/brands');
   mkdirSync(out, { recursive: true });
   const managed = new Map<string, Buffer>();
   const add = (path: string, data: string | Buffer) => managed.set(path, Buffer.isBuffer(data) ? data : Buffer.from(data));
-  for (const product of readdirSync(join(root, 'icons/brands')).sort()) {
+  const products = readdirSync(join(root, 'icons/brands')).sort();
+  for (const product of products) {
     const profile = parse(readFileSync(join(root, 'icons/brands', product, 'manifest.yaml'), 'utf8'));
-    const icon = registry.icons[profile.assets.mark] as Definition;
+    const icon = byId[profile.assets.mark];
     const mark = icon.variants.mark, reversed = icon.variants.reversed;
     for (const asset of Object.values(profile.assets) as string[]) {
-      const definition = registry.icons[asset] as Definition;
+      const definition = byId[asset];
       for (const [variant, value] of Object.entries(definition.variants)) {
         add(`${product}/svg/${asset.slice(6)}.${variant}.svg`, value.svg);
       }
@@ -95,7 +96,7 @@ export async function exportBrandAssets(root = join(import.meta.dir, '..')): Pro
     add(`${product}/apple/foreground.svg`, reversed.svg);
     add(`${product}/apple/preview-1024.png`, await sharp(Buffer.from(app)).resize(1024, 1024).png().toBuffer());
     add(`${product}/apple/layers.json`, JSON.stringify({profileVersion:profile.profileVersion,canvas:[1024,1024],layers:[{file:'background.svg',order:0},{file:'foreground.svg',order:1}],status:'source-layers-only-composer-xcode-not-validated',systemMask:true},null,2)+'\n');
-    add(`${product}/README.md`, `# ${profile.label} — draft export\n\nThese are review assets, not an adopted brand or a store submission.\n\nWeb maskable artwork fits inside the central safe circle (full-canvas scale 0.56).\nAndroid drawables use a 108dp canvas and center the entire source in the 66dp region.\nApple layers can be imported into Icon Composer; Composer/Xcode and device rendering have not been validated here.\n\nSource content hash: ${registry.contentHash}\n`);
+    add(`${product}/README.md`, `# ${profile.label} — draft export\n\nThese are review assets, not an adopted brand or a store submission.\n\nWeb maskable artwork fits inside the central safe circle (full-canvas scale 0.56).\nAndroid drawables use a 108dp canvas and center the entire source in the 66dp region.\nApple layers can be imported into Icon Composer; Composer/Xcode and device rendering have not been validated here.\n\nSource content hash: ${contentHash}\n`);
   }
   const manifestPath = join(out, 'export-manifest.json');
   const previous = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')).files ?? {} : {};
@@ -105,7 +106,7 @@ export async function exportBrandAssets(root = join(import.meta.dir, '..')): Pro
     const file = safeOutput(out,path);mkdirSync(join(file,'..'),{recursive:true});writeFileSync(file,bytes);
     hashes[path]=createHash('sha256').update(bytes).digest('hex');
   }
-  writeFileSync(manifestPath, JSON.stringify({profileVersion:'0.1.0-draft',sourceContentHash:registry.contentHash,brandCount:8,files:hashes},null,2)+'\n');
+  writeFileSync(manifestPath, JSON.stringify({profileVersion:'0.1.0-draft',sourceContentHash:contentHash,brandCount:products.length,files:hashes},null,2)+'\n');
   console.log(`Built ${managed.size} draft brand files for Web, Android and Apple layers`);
 }
 

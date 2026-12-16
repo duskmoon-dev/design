@@ -7,24 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Three horizontally aligned diamond layers are separated by clear vertical gaps.
 variants:
-  outline:
-    nodes:
-    - tag: polygon
-      attrs:
-        points: 12,3 21,7 12,11 3,7
-    - tag: polyline
-      attrs:
-        points: 3,12 12,16 21,12
-    - tag: polyline
-      attrs:
-        points: 3,17 12,21 21,17
+  outline: layers.outline.svg

@@ -7,35 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A foreground user and a separate right-side plus express adding a person.
 variants:
-  outline:
-    nodes:
-    - tag: circle
-      attrs:
-        cx: 8.5
-        cy: 6.5
-        r: 3.5
-    - tag: path
-      attrs:
-        d: M 2.5 21 V 18.5 C 2.5 12 12 12 13.5 16
-    - tag: line
-      attrs:
-        x1: 17.5
-        y1: 11.5
-        x2: 17.5
-        y2: 20.5
-    - tag: line
-      attrs:
-        x1: 13
-        y1: 16
-        x2: 22
-        y2: 16
+  outline: user-add.outline.svg

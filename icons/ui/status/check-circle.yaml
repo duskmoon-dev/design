@@ -7,30 +7,10 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A check retains its asymmetric rising arm within a success circle.
 variants:
-  outline:
-    nodes:
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 12
-        r: 9
-    - tag: polyline
-      attrs:
-        points: 7.5,12 10.5,15 16.5,8.5
-  solid:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 2 12 A 10 10 0 1 0 22 12 A 10 10 0 1 0 2 12 Z M 6.7 11.8 L 8.2 10.3 L 10.5 12.6 L 15.8 7
-          L 17.5 8.5 L 10.5 16 Z
-        fill-rule: evenodd
+  outline: check-circle.outline.svg
+  solid: check-circle.solid.svg

@@ -7,52 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A low shipping-container body carries three tall reinforcing ribs and short feet.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 3
-        y: 5
-        width: 18
-        height: 14
-        rx: 1
-    - tag: line
-      attrs:
-        x1: 7
-        y1: 7.5
-        x2: 7
-        y2: 16.5
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 7.5
-        x2: 12
-        y2: 16.5
-    - tag: line
-      attrs:
-        x1: 17
-        y1: 7.5
-        x2: 17
-        y2: 16.5
-    - tag: line
-      attrs:
-        x1: 5
-        y1: 19
-        x2: 5
-        y2: 21
-    - tag: line
-      attrs:
-        x1: 19
-        y1: 19
-        x2: 19
-        y2: 21
+  outline: container.outline.svg

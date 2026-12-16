@@ -7,33 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Opposed vertical arrows point outward to expand a region, without window corners.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 3.5
-        x2: 12
-        y2: 9
-    - tag: polyline
-      attrs:
-        points: 8,7.5 12,3.5 16,7.5
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 15
-        x2: 12
-        y2: 20.5
-    - tag: polyline
-      attrs:
-        points: 8,16.5 12,20.5 16,16.5
+  outline: expand.outline.svg

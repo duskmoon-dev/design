@@ -7,23 +7,10 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A large right-pointing play triangle retains a clear inner aperture.
 variants:
-  outline:
-    nodes:
-    - tag: polygon
-      attrs:
-        points: 6,3.5 21,12 6,20.5
-  solid:
-    nodes:
-    - tag: polygon
-      attrs:
-        points: 5.5,3 21.5,12 5.5,21
+  outline: play.outline.svg
+  solid: play.solid.svg

@@ -54,23 +54,17 @@ The codegen reads `codegen.yaml` for config (input/output dirs, file patterns, s
 
 ## Original icon domain
 
-`icons/` is independent of the theme loader. UI geometry lives in
-`icons/ui/<category>/<name>.yaml`; brand profiles and editable mark/wordmark/lockup
-geometry live in `icons/brands/`. `icons/roles.yaml` contains interaction intent,
-while `icons/migrations/` contains bounded, explicit legacy family/name mappings.
-The broader `docs/icons/audit/` proposals are not executable runtime aliases.
+Edit original SVGs in `icons/ui/<category>/` or `icons/brands/<product>/`.
+Sibling YAML files reference each variant and contain metadata. Keep all
+geometry in the SVGs. Interaction intent lives in `icons/roles.yaml`. Only
+`icons/migrations/` supplies runtime aliases. See `docs/icons/README.md`.
 
-Use `bun run icons:generate`, `bun run icons:validate` and `bun run icons:check`.
-`scripts/icons/` validates the complete source before any write, normalizes one
-immutable IR, and emits SVG/JSON/TS/JS/Elixir/Dart/Rust/CSS. Manifest ownership and
-file hashes govern stale deletion; do not hand-edit generated data. The icon
-check also verifies that newly generated files belong to the Git index.
-
-`bun run build:pages` includes the offline icon atlas; `bun run icons:brands`
-exports local Web/Android/Apple draft assets. `bun run test:icons:browser` runs the
-explicit browser gate after building. Set `CHROMIUM_PATH` when a local executable
-is supplied; otherwise install the Playwright browser. There is no publication in
-these commands.
+Run `bun run icons:validate`, `bun run check`, and `bun run build:pages`. Test
+the gallery with `bun run test:icons:browser` after installing Playwright
+Chromium or setting `CHROMIUM_PATH`. The offline gallery reads source files
+directly. `scripts/icons/build.ts` exposes a platform-neutral in-memory
+catalog. Keep platform emitters and icon package output in duskmoon-web
+and duskmoon-flutter. The committed generated directory is for tokens only.
 
 Every new glyph requires a semantic brief and independent geometry. Never import
 or transform vendor SVG/font paths into this domain. Preserve draft provenance;

@@ -7,21 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: An isometric parcel has a visible top seam and three distinct faces.
 variants:
-  outline:
-    nodes:
-    - tag: polygon
-      attrs:
-        points: 12,3 21,8.5 21,17 12,21 3,17 3,8.5
-    - tag: path
-      attrs:
-        d: M 3 8.5 L 12 13.5 L 21 8.5 M 12 13.5 V 21 M 7.5 5.7 L 16.5 11.2
+  outline: package.outline.svg

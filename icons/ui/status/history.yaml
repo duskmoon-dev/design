@@ -7,24 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A clock gains a backward sweep at its upper-left edge to identify history.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 4.5 8.5 A 8.5 8.5 0 1 1 4.6 16.5
-    - tag: polyline
-      attrs:
-        points: 3.5,3.5 3.5,9.5 9.5,9.5
-    - tag: polyline
-      attrs:
-        points: 12,7 12,12 16,14
+  outline: history.outline.svg

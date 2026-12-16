@@ -7,39 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Alternating long and short rules share one center axis.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 4
-        y1: 5
-        x2: 20
-        y2: 5
-    - tag: line
-      attrs:
-        x1: 7
-        y1: 9.5
-        x2: 17
-        y2: 9.5
-    - tag: line
-      attrs:
-        x1: 4
-        y1: 14
-        x2: 20
-        y2: 14
-    - tag: line
-      attrs:
-        x1: 7
-        y1: 18.5
-        x2: 17
-        y2: 18.5
+  outline: align-center.outline.svg

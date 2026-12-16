@@ -7,58 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A small upper node feeds a horizontal wired bus with two lower endpoints.
 variants:
-  outline:
-    nodes:
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 5.5
-        r: 2.5
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 8
-        x2: 12
-        y2: 14
-    - tag: line
-      attrs:
-        x1: 4.5
-        y1: 14
-        x2: 19.5
-        y2: 14
-    - tag: line
-      attrs:
-        x1: 4.5
-        y1: 14
-        x2: 4.5
-        y2: 18
-    - tag: line
-      attrs:
-        x1: 19.5
-        y1: 14
-        x2: 19.5
-        y2: 18
-    - tag: rect
-      attrs:
-        x: 2.5
-        y: 18
-        width: 4
-        height: 3.5
-        rx: 0.5
-    - tag: rect
-      attrs:
-        x: 17.5
-        y: 18
-        width: 4
-        height: 3.5
-        rx: 0.5
+  outline: network.outline.svg

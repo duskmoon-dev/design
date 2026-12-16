@@ -7,21 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A left-facing return arrow followed by a broad lower return curve.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 4 8 H 13 C 22 8 22 20 13 20 H 9
-    - tag: polyline
-      attrs:
-        points: 9,3 4,8 9,13
+  outline: undo.outline.svg

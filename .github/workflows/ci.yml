@@ -30,10 +30,22 @@ jobs:
         run: bunx playwright install --with-deps chromium
 
       - name: Build local galleries
+        env:
+          DESIGN_REVISION: ${{ github.event.pull_request.head.sha || github.sha }}
         run: bun run build:pages
 
       - name: Check icon atlas behavior
         run: bun run test:icons:browser
+
+      - name: Attach the offline gallery for review
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: duskmoon-design-gallery
+          path: |
+            _site/index.html
+            _site/icons/index.html
+          if-no-files-found: error
 
   staleness:
     name: Staleness Check
@@ -51,10 +63,7 @@ jobs:
       - name: Install dependencies
         run: bun install --frozen-lockfile
 
-      - name: Check icon outputs before regeneration
-        run: bun run icons:check
-
-      - name: Generate all targets
+      - name: Generate token targets
         run: bun run generate
 
       - name: Staleness check — generated/

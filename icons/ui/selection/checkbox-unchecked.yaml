@@ -7,22 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A rounded square with a large empty center for an unchecked state.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 4
-        y: 4
-        width: 16
-        height: 16
-        rx: 2
+  outline: checkbox-unchecked.outline.svg

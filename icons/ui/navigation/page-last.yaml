@@ -7,24 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A right chevron approaches a distinct vertical last-page boundary.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 20
-        y1: 5
-        x2: 20
-        y2: 19
-    - tag: polyline
-      attrs:
-        points: 7,5 14,12 7,19
+  outline: page-last.outline.svg

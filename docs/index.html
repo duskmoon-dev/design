@@ -22,6 +22,10 @@
     header h1 { font-size: 2rem; font-weight: 600; }
     header p { color: var(--color-on-surface-variant, #666); margin-top: 0.25rem; }
 
+    .design-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 1.25rem; font-size: 0.9rem; font-weight: 600; }
+    .design-nav [aria-current] { border-bottom: 3px solid var(--color-primary); }
+    .design-nav a { text-underline-offset: 0.25rem; }
+
     /* Theme Switcher */
     .theme-bar {
       display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;
@@ -277,7 +281,8 @@
     }
 
     const themeNames = Object.keys(themes);
-    let activeTheme = themes.sunshine ? 'sunshine' : themeNames[0];
+    const requestedTheme = new URLSearchParams(location.search).get('theme');
+    let activeTheme = themeNames.includes(requestedTheme) ? requestedTheme : (themes.sunshine ? 'sunshine' : themeNames[0]);
     let previewMode = 'oklch';
     const contrastData = JSON.parse(document.getElementById('contrast-data').textContent);
 
@@ -415,10 +420,13 @@
         : themeNames.map(t => `<button class="theme-btn ${t === activeTheme ? 'active' : ''}" data-theme-choice="${t}" aria-pressed="${t === activeTheme}" onclick="switchTheme('${t}')">${t}</button>`).join('');
 
       document.getElementById('app').innerHTML = `
+        <nav class="design-nav" aria-label="Duskmoon Design">
+          <span aria-current="page">Design tokens</span>
+          <a href="icons/index.html?theme=${encodeURIComponent(activeTheme)}">Icons</a>
+        </nav>
         <header>
           <h1>DuskMoon Design Tokens</h1>
           <p>OKLCH color system &middot; ${themeNames.length} themes in ${familyNames.length} families &middot; Material Design 3 type scale</p>
-          <p><a href="icons/index.html">Explore the original icon atlas &rarr;</a></p>
         </header>
 
         <div class="theme-bar" role="group" aria-label="Theme">

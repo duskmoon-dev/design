@@ -7,33 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Independently drawn one and two numerals prefix two clean list rules; no font outlines are used.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 3 5 L 5 3.5 V 10 M 3 10 H 7
-    - tag: path
-      attrs:
-        d: M 3 15 C 3 12.3 7 12.3 7 15 C 7 16.5 3 17.5 3 20 H 7
-    - tag: line
-      attrs:
-        x1: 11
-        y1: 6.5
-        x2: 21
-        y2: 6.5
-    - tag: line
-      attrs:
-        x1: 11
-        y1: 17
-        x2: 21
-        y2: 17
+  outline: list-ordered.outline.svg

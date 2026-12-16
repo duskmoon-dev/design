@@ -7,55 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A softly squared agent face combines two eyes, one calm mouth and a short sensing antenna.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 3.5
-        y: 6
-        width: 17
-        height: 14
-        rx: 4
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 3
-        x2: 12
-        y2: 6
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 2.7
-        r: 0.8
-        fill: currentColor
-        stroke: none
-    - tag: circle
-      attrs:
-        cx: 8.5
-        cy: 12
-        r: 1.2
-        fill: currentColor
-        stroke: none
-    - tag: circle
-      attrs:
-        cx: 15.5
-        cy: 12
-        r: 1.2
-        fill: currentColor
-        stroke: none
-    - tag: line
-      attrs:
-        x1: 8
-        y1: 16
-        x2: 16
-        y2: 16
+  outline: agent.outline.svg

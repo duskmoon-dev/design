@@ -7,25 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A rounded video camera body and trapezoidal recording lens form a compact silhouette.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 3
-        y: 6
-        width: 12
-        height: 12
-        rx: 2
-    - tag: polygon
-      attrs:
-        points: 15,10 21,7 21,17 15,14
+  outline: video.outline.svg

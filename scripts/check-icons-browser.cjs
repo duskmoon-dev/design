@@ -1,6 +1,6 @@
 // Explicit browser gate; not automatically imported by the Bun unit runner.
 const {chromium}=require('playwright');
-const {existsSync,mkdirSync,writeFileSync}=require('node:fs');
+const {existsSync,mkdirSync,readFileSync,writeFileSync}=require('node:fs');
 const {resolve}=require('node:path');
 const {pathToFileURL}=require('node:url');
 const assert=require('node:assert/strict');
@@ -18,7 +18,30 @@ async function main(){
   page.on('request',request=>{if(/^https?:/.test(request.url()))network.push(request.url())});
   const checks=[];
   try{
-    await page.goto(pathToFileURL(entry).href);
+    await page.goto(pathToFileURL(resolve(root, '_site/index.html')).href);
+    await page.locator('[data-theme-choice="moonlight"]').click();
+    await page.getByRole('navigation', {name:'Duskmoon Design'}).getByRole('link', {name:'Icons'}).click();
+    assert.equal(page.url(), pathToFileURL(entry).href + '?theme=moonlight');
+    assert.equal(await page.locator('#theme').inputValue(),'moonlight');
+    assert.equal(await page.locator('#tokens').getAttribute('href'),'../index.html?theme=moonlight');
+    checks.push('token gallery and icon navigation preserve the selected theme');
+    const {revision, registry} = JSON.parse(await page.locator('#atlas-data').textContent());
+    assert.match(revision, /^(main|[a-f0-9]{40})$/);
+    const originals = new Set();
+    for (const icon of Object.values(registry.icons)) {
+      for (const {source, svg} of Object.values(icon.variants)) {
+        assert.match(source, /^icons\/(ui|brands)\/[a-z0-9_-]+\/[a-z0-9.-]+\.svg$/);
+        assert.equal(svg, readFileSync(resolve(root, source), 'utf8'), source);
+        originals.add(source);
+      }
+    }
+    assert.equal(originals.size, 354);
+    checks.push('all 354 embedded originals match distinct source SVG files');
+    async function checkSource(path) {
+      assert.equal(await page.locator('#source-link').getAttribute('href'),
+        'https://github.com/duskmoon-dev/design/blob/' + revision + '/' + path);
+      assert.equal(await page.locator('#source-svg').textContent(), readFileSync(resolve(root, path),'utf8'));
+    }
     await page.waitForFunction(()=>document.querySelectorAll('.card').length===241);
     assert.equal(await page.locator('.card').count(),241);checks.push('241 UI definitions render');
     assert.equal(await page.locator('#variant-count').textContent(),'274');
@@ -33,10 +56,14 @@ async function main(){
     await page.locator('#search').fill('');
     await page.locator('[aria-label="Inspect ui:star"]').click();
     assert.equal(await page.locator('#inspector').isVisible(),true);
+    await checkSource('icons/ui/chat_media/star.outline.svg');
     await page.locator('#preview-variants button').filter({hasText:/^solid$/}).click();
     assert.equal(await page.locator('#specimens svg').first().getAttribute('fill'),'currentColor');
+    await checkSource('icons/ui/chat_media/star.solid.svg');
     const downloadPromise=page.waitForEvent('download');await page.locator('#download-svg').click();
     const download=await downloadPromise;assert.equal(download.suggestedFilename(),'ui-star.solid.svg');
+    assert.deepEqual(readFileSync(await download.path()),readFileSync(resolve(root,'icons/ui/chat_media/star.solid.svg')));
+    checks.push('variant-specific original SVG links, displayed source and byte-for-byte download');
     await page.keyboard.press('Escape');assert.equal(await page.locator('#inspector').isVisible(),false);
     assert.equal(await page.evaluate(()=>document.activeElement.getAttribute('aria-label')),'Inspect ui:star');
     checks.push('solid/outline inspection, SVG download and modal focus restoration');
@@ -52,6 +79,7 @@ async function main(){
     }
     checks.push('all four token themes render');
     await page.locator('#theme').selectOption('sunshine');
+    await page.evaluate(() => window.scrollTo(0, 0));
     await page.screenshot({path:resolve(evidence,'atlas-desktop.png'),fullPage:true});
     for(const width of [390,320]){
       await page.setViewportSize({width,height:844});
@@ -60,6 +88,15 @@ async function main(){
     }
     await page.screenshot({path:resolve(evidence,'atlas-mobile.png'),fullPage:true});
     checks.push('390px and 320px layouts have no horizontal overflow');
+    await page.locator('#collection').selectOption('brand-assets');
+    assert.equal(await page.locator('#variant').inputValue(), 'mark');
+    await page.locator('[aria-label="Inspect brand:duskmoon-lockup"]').click();
+    await page.locator('#preview-variants button').filter({hasText:/^reversed$/}).click();
+    await checkSource('icons/brands/duskmoon/lockup.reversed.svg');
+    assert.equal(await page.locator('#specimens').getAttribute('data-paint'),'reversed');
+    assert.ok(await page.locator('#inspector').evaluate(el => el.scrollWidth <= el.clientWidth + 1));
+    await page.locator('#close-dialog').click();
+    checks.push('brand lockup variant and source fit a 320px inspector');
     await page.setViewportSize({width:1440,height:1000});
     await page.locator('#collection').selectOption('brand');
     assert.equal(await page.locator('.card').count(),8);

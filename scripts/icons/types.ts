@@ -27,10 +27,10 @@ export type IconSchema = Readonly<{
   uiViewBox: readonly number[];
   nodeAttributes: Readonly<Record<IconTag, readonly string[]>>;
   commonAttributes: readonly string[];
-  variantDefaults: Readonly<Record<'outline' | 'solid', Attributes>>;
 }>;
 export type AliasReference = Readonly<{ target: string; variant: string; direction: 'none' | 'mirror' }>;
 export type LoadedRepository = Readonly<{
+  artwork: ReadonlyMap<string, Record<string, { source: string; svg: string }>>;
   schema: SourceDocument;
   catalog: SourceDocument;
   definitions: readonly SourceDocument[];
@@ -74,4 +74,3 @@ export type GeneratedVariant = NormalizedVariant & Readonly<{ svg: string }>;
 export type GeneratedIcon = Omit<NormalizedIcon, 'source' | 'provenance'> & Readonly<{
   variants: Readonly<Record<string, GeneratedVariant>>;
 }>;
-export type OutputFiles = Readonly<Record<string, string>>;

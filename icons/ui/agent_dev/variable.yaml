@@ -7,31 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A newly drawn x sits between two open braces, expressing a variable without embedding a font.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 6 3 C 3 3 4 8 4 10 Q 4 12 2.5 12 Q 4 12 4 14 C 4 16 3 21 6 21 M 18 3 C 21 3 20 8 20 10 Q
-          20 12 21.5 12 Q 20 12 20 14 C 20 16 21 21 18 21
-    - tag: line
-      attrs:
-        x1: 9
-        y1: 8
-        x2: 15
-        y2: 16
-    - tag: line
-      attrs:
-        x1: 15
-        y1: 8
-        x2: 9
-        y2: 16
+  outline: variable.outline.svg

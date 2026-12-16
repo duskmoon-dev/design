@@ -3,89 +3,389 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Duskmoon — Original icons</title>
+  <title>Icon library · Duskmoon Design</title>
   <style>
-    :root{font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;color-scheme:light;--bg:#faf8f5;--ink:#292a3a;--surface:#fff;--line:#dedbe3;--accent:#6557a5}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}button,input,select{font:inherit;color:inherit}button,select,input{border:1px solid var(--line);background:var(--surface);border-radius:9px}button,select{cursor:pointer}button{padding:9px 13px}button:hover{border-color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}a{color:var(--accent)}
-    .page{max-width:1480px;margin:auto;padding:28px 36px 48px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px}.word{font-weight:750;letter-spacing:.1em;font-size:12px;text-transform:uppercase}.badge{border:1px solid var(--line);padding:5px 9px;border-radius:99px;font-size:11px;letter-spacing:.04em}.hero{padding:44px 0 30px;display:flex;justify-content:space-between;gap:28px;align-items:end}.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}h1{font-size:clamp(36px,4.6vw,68px);font-weight:650;letter-spacing:-.045em;line-height:1.03;margin:12px 0 18px}p{max-width:620px;line-height:1.7;margin:8px 0}.subtle{opacity:.7}.stats{display:flex;gap:32px;padding-bottom:6px}.stats strong{display:block;font-size:31px;font-weight:600}.stats span{font-size:12px;opacity:.7}
-    .sample{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:18px 20px;margin:0 0 26px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}.sample-group{display:flex;gap:8px;align-items:center}.sample button{display:flex;gap:9px;align-items:center}.sample-label{font-size:11px;text-transform:uppercase;letter-spacing:.12em;opacity:.65;margin-right:9px}.glyph{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.glyph svg{display:block;width:var(--icon-size,24px);height:var(--icon-size,24px)}[data-rtl="true"] .glyph[data-mirror="true"] svg{transform:scaleX(-1)}
-    .sample-group{flex-wrap:wrap;max-width:100%}
-    .filters{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;flex-wrap:wrap;gap:12px;align-items:end;padding:16px 0;border-bottom:1px solid var(--line)}.filter{display:grid;gap:6px}.filter label{font-size:11px;font-weight:650;letter-spacing:.04em}.filter input,.filter select{padding:10px 12px;min-height:42px}.filter.search{flex:1;min-width:220px}.filter input{width:100%}.toggle{align-self:end;min-height:42px}.toggle[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-    .results{display:flex;justify-content:space-between;align-items:center;padding:20px 0 14px;font-size:12px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}.card{border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0;min-height:128px;padding:20px 7px 14px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:18px;transition:transform .12s ease}.card:hover{transform:translateY(-2px);border-color:var(--accent)}.card .name{font-family:ui-monospace,monospace;font-size:10px;line-height:1.4;overflow-wrap:anywhere;text-align:center}.card.brand{min-height:190px}.card.brand .glyph svg{width:88px;height:88px}.empty{padding:60px 0;text-align:center}.footer{padding:32px 0 0;font-size:12px;line-height:1.7;opacity:.7}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
-    dialog{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--surface);color:var(--ink);max-width:820px;width:calc(100% - 40px)}dialog::backdrop{background:#17172688}dialog h2{font-size:24px;margin:0;font-weight:600}.dialog-top{display:flex;align-items:start;justify-content:space-between;gap:20px}.specimens{display:flex;gap:28px;align-items:end;justify-content:center;padding:44px 0}.specimen{display:grid;justify-items:center;gap:14px;font-size:11px}.preview-variants{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 24px}.pill-list{display:flex;flex-wrap:wrap;gap:7px}.pill{font-family:ui-monospace,monospace;font-size:11px;border:1px solid var(--line);border-radius:6px;padding:5px 7px}.dialog-actions{display:flex;gap:9px;margin-top:24px}.detail-title{font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin:22px 0 8px;opacity:.7}.toast{min-height:22px;font-size:12px;margin-top:10px}
-    @media(max-width:700px){.page{padding:20px 16px}.hero{align-items:start;flex-direction:column;padding-top:32px}.stats{gap:26px}.grid{grid-template-columns:repeat(auto-fill,minmax(103px,1fr))}.filter.search{min-width:100%;}.card{min-height:118px}.filters{position:static}.sample-label{display:none}.specimens{gap:20px}.top a{font-size:12px}}
-    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+    :root {
+      font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+      color-scheme: light;
+      --bg: #fffcf5; --ink: #30291f; --muted: #685d4f; --surface: #fff;
+      --line: #dbcfb9; --accent: #574010; --highlight: #fff0c2; --primary: #f2bd4b;
+    }
+    * { box-sizing: border-box }
+    [hidden] { display: none !important }
+    body { margin: 0; background: var(--bg); color: var(--ink) }
+    button, input, select {
+      font: inherit; font-size: 14px; color: inherit; border: 1px solid var(--line);
+      background: var(--surface); border-radius: 9px; padding: 9px 12px; min-height: 40px;
+    }
+    button, select, summary { cursor: pointer }
+    button:hover, input:hover, select:hover { border-color: var(--accent) }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+    a { color: var(--accent); text-underline-offset: 4px }
+    p { line-height: 1.5; margin: 6px 0 }
+    .subtle, footer { color: var(--muted) }
+    .page { max-width: 1440px; margin: auto; padding: 18px 4% 48px }
+    .top, .top nav, .top label, .hero, .stats, .sample, .results, .dialog-top, .dialog-actions {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+    }
+    .top, .hero, .results, .dialog-top { justify-content: space-between }
+    .top { font-weight: 600; font-size: 14px; padding-bottom: 16px; border-bottom: 1px solid var(--line) }
+    .top nav { gap: 20px; line-height: 1.6 }
+    .top [aria-current] { border-bottom: 3px solid var(--primary) }
+    .top select { font-weight: 500 }
+    .hero { padding: 32px 0 24px; gap: 18px }
+    h1 { margin: 0; font-size: clamp(34px, 4vw, 52px); font-weight: 650; letter-spacing: -.045em; line-height: 1.1 }
+    .stats { column-gap: clamp(16px, 3vw, 46px); font-size: 13px; color: var(--muted) }
+    .stats strong { display: block; font-size: 26px; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums }
+    .filters {
+      position: sticky; top: 0; z-index: 2; background: var(--bg); display: flex;
+      flex-wrap: wrap; gap: 12px; align-items: end; padding: 14px 0; border-bottom: 1px solid var(--line);
+    }
+    .filter { display: grid; gap: 6px; min-width: 0 }
+    .filter label { font-size: 12px; font-weight: 600 }
+    .filter input, .filter select { width: 100%; min-width: 0; min-height: 44px }
+    .filter.search { flex: 1; min-width: min(265px, 100%); position: relative }
+    .search input { padding-left: 40px }
+    .search .glyph { position: absolute; left: 13px; bottom: 13px; pointer-events: none }
+    .toggle { min-height: 44px }
+    button[aria-pressed=true], .primary { background: var(--ink); color: var(--bg); border-color: var(--ink) }
+    .sample { gap: 8px; margin: 14px 0; font-size: 13px; color: var(--muted) }
+    .sample button { display: flex; gap: 7px; align-items: center; font-size: 13px; color: var(--ink) }
+    .sample-label { margin-right: 6px }
+    .glyph { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0 }
+    .glyph svg { display: block; width: var(--icon-size); height: var(--icon-size) }
+    [data-rtl=true] .glyph[data-mirror=true] svg { transform: scaleX(-1) }
+    .results { padding: 10px 0 14px; font-size: 13px }
+    #result-count { font-weight: 600 }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(130px,1fr)); gap: 10px }
+    .card {
+      display: grid; grid-template-rows: 1fr auto; justify-items: center; align-items: center;
+      min-height: 116px; padding: 16px 8px 14px; gap: 10px; border-radius: 12px; scroll-margin-top: 115px;
+    }
+    .card:hover, .sample button:hover { background: var(--highlight); color: var(--accent) }
+    .name, code, .pill { font: 12px/1.5 ui-monospace, monospace; overflow-wrap: anywhere }
+    .grid.brands { grid-template-columns: repeat(auto-fill,minmax(min(100%,250px),1fr)) }
+    .brand { min-height: 186px }
+    .brand .glyph { max-width: 100% }
+    .brand .glyph svg { width: 100%; max-width: var(--icon-size); height: auto }
+    /* Preserve the original paint on brand marks in both light and dark themes. */
+    .brand[data-paint=mark], .brand[data-paint=small] { background: #fff; color: #25283d }
+    .brand[data-paint=reversed] { background: #25283d; color: #fff }
+    .empty { padding: 60px 0; text-align: center }
+    footer { font-size: 13px; padding-top: 28px; line-height: 1.7 }
+    dialog {
+      border: 1px solid var(--line); border-radius: 18px; padding: clamp(16px, 3vw, 28px);
+      background: var(--surface); color: var(--ink); width: min(680px, calc(100% - 24px));
+    }
+    dialog::backdrop { background: #17172688 }
+    dialog h2 { font-size: 24px; margin: 0; font-weight: 600; overflow-wrap: anywhere }
+    .dialog-top { align-items: start }
+    .preview-variants, .pill-list { display: flex; flex-wrap: wrap; gap: 8px }
+    .preview-variants { margin: 14px 0 }
+    .specimens {
+      display: flex; align-items: end; flex-wrap: wrap; justify-content: space-evenly;
+      gap: 16px; padding: 28px 10px; background: var(--bg); border-radius: 12px; border: 1px solid var(--line);
+    }
+    .specimen { display: grid; justify-items: center; gap: 12px; font-size: 12px }
+    .pill { border: 1px solid var(--line); border-radius: 6px; padding: 5px 7px }
+    .dialog-actions { margin-top: 18px; font-size: 14px; gap: 8px }
+    .dialog-actions a { padding: 10px 4px }
+    .detail-title { font-size: 13px; font-weight: 600; margin: 18px 0 8px }
+    details { margin-top: 14px; font-size: 13px }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px; background: var(--bg); border-radius: 8px }
+    .toast { font-size: 13px; margin-top: 8px }
+    @media (max-width: 960px) {
+      .filters { position: static; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px }
+      .filter.search { grid-column: 1/-1 }
+      .filter:nth-child(2) { grid-column: span 2 }
+    }
+    @media (max-width: 620px) {
+      .page { padding: 14px 16px 28px }
+      .top nav { gap: 12px }
+      .top label span, .sample-label, .results .subtle { display: none }
+      .top select { padding-inline: 6px; max-width: 105px }
+      .hero { padding: 20px 0 8px }
+      .hero p { font-size: 14px }
+      .stats { flex: 1; justify-content: space-between }
+      .stats strong { font-size: 21px }
+      .filters .filter:nth-child(2) { grid-column: auto }
+      .filters { grid-template-columns: repeat(2,minmax(0,1fr)) }
+      .toggle { grid-column: 1/-1; min-height: 38px }
+      .sample { gap: 6px }
+      .sample button { padding: 7px; font-size: 12px; gap: 5px }
+      .grid { grid-template-columns: repeat(auto-fill,minmax(100px,1fr)); gap: 8px }
+      .card { min-height: 105px }
+      .card .name { font-size: 11px }
+      .specimens { padding: 20px 8px; gap: 10px }
+    }
   </style>
 </head>
 <body>
 <main class="page">
-  <div class="top"><div class="word">Duskmoon / Design</div><div><span class="badge">ORIGINAL · DRAFT 0.1</span> &nbsp; <a href="../index.html">Design tokens ↗</a></div></div>
-  <header class="hero"><div><div class="eyebrow">A shared visual language</div><h1>Small shapes.<br>Clear intentions.</h1><p class="subtle">Original icons for interfaces, agents and connected tools. One geometric source, consistent across platforms.</p></div><div class="stats"><div><strong id="ui-count">—</strong><span>UI icons</span></div><div><strong id="variant-count">—</strong><span>UI variants</span></div><div><strong id="brand-count">—</strong><span>brand drafts</span></div></div></header>
-  <section class="sample" aria-label="Icons in controls"><div class="sample-group"><span class="sample-label">In context</span><button data-role="navigation.back">Back</button><button data-role="action.search">Search</button><button data-role="action.save">Save</button></div><div class="sample-group"><button data-role="attachment.remove">Remove attachment</button><button data-role="conversation.send">Send</button></div></section>
+  <div class="top">
+    <nav aria-label="Duskmoon Design">
+      <a href="../index.html" id="tokens">Design tokens</a>
+      <span aria-current="page">Icons</span>
+    </nav>
+    <label for="theme"><span>Theme</span><select id="theme" aria-label="Theme">
+      <option>sunshine</option><option>moonlight</option><option>forest</option><option>ocean</option>
+    </select></label>
+  </div>
+  <header class="hero">
+    <div><h1>Duskmoon icons</h1><p class="subtle">Inspect each variant and download the original SVG.</p></div>
+    <div class="stats">
+      <div><strong id="ui-count">—</strong>UI icons</div>
+      <div><strong id="variant-count">—</strong>UI variants</div>
+      <div><strong id="brand-count">—</strong>brand drafts</div>
+    </div>
+  </header>
   <form class="filters" role="search" onsubmit="return false">
-    <div class="filter search"><label for="search">Find an icon, role or legacy name</label><input id="search" type="search" placeholder="Try search, attachment.remove or mdi:magnify" autocomplete="off"></div>
-    <div class="filter"><label for="collection">Collection</label><select id="collection"><option value="ui">Interface</option><option value="brand">Brand marks</option><option value="brand-assets">All brand assets</option></select></div>
+    <div class="filter search">
+      <label for="search">Find an icon, role or legacy name</label>
+      <input id="search" type="search" placeholder="Search icons…" autocomplete="off">
+    </div>
+    <div class="filter"><label for="collection">Collection</label><select id="collection">
+      <option value="ui">Interface</option><option value="brand">Brand marks</option><option value="brand-assets">All brand assets</option>
+    </select></div>
     <div class="filter"><label for="category">Category</label><select id="category"><option value="all">All categories</option></select></div>
-    <div class="filter"><label for="variant">Variant</label><select id="variant"><option>outline</option><option>solid</option><option>mono</option><option>reversed</option><option>small</option></select></div>
-    <div class="filter"><label for="size">Size</label><select id="size"><option>16</option><option>20</option><option selected>24</option><option>32</option></select></div>
-    <div class="filter"><label for="theme">Theme</label><select id="theme"><option>sunshine</option><option>moonlight</option><option>forest</option><option>ocean</option></select></div>
+    <div class="filter"><label for="variant">Variant</label><select id="variant"></select></div>
+    <div class="filter"><label for="size">Size</label><select id="size">
+      <option value="16">16 px</option><option value="20">20 px</option><option value="24" selected>24 px</option><option value="32">32 px</option>
+    </select></div>
     <button type="button" class="toggle" id="rtl" aria-pressed="false">RTL roles</button>
   </form>
-  <div class="results"><span id="result-count" role="status" aria-live="polite"></span><span class="subtle">Click to inspect · Physical arrows keep their direction</span></div>
-  <div class="grid" id="grid"></div><p class="empty" id="empty" hidden>No matching icons. Try a canonical name or a source family.</p>
-  <footer class="footer">All geometry is independently constructed from purpose briefs. Brand identities are draft concepts for review. Selected variants fall back to the asset default when unavailable; available variants are listed in each inspector.</footer>
+  <section class="sample" aria-label="Icons in controls">
+    <span class="sample-label">In context</span>
+    <button data-role="navigation.back">Back</button><button data-role="action.search">Search</button>
+    <button data-role="action.save">Save</button><button data-role="attachment.remove">Remove attachment</button>
+    <button data-role="conversation.send">Send</button>
+  </section>
+  <div class="results">
+    <span id="result-count" role="status" aria-live="polite"></span>
+    <span class="subtle">Select an icon to see all variants</span>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No matching icons. Try a different collection or search term.</p>
+  <footer>Original artwork and product identities are drafts for review. If the chosen variant is unavailable, the gallery shows the default. RTL mirrors logical roles and preserves physical directions.</footer>
 </main>
-<dialog id="inspector" aria-labelledby="detail-name"><div class="dialog-top"><div><h2 id="detail-name"></h2><p class="subtle" id="detail-label"></p></div><button type="button" id="close-dialog" aria-label="Close icon inspector">Close</button></div><div class="preview-variants" id="preview-variants"></div><div class="specimens" id="specimens"></div><div class="detail-title">Semantic roles</div><div class="pill-list" id="detail-roles"></div><div class="detail-title">Explicit legacy names</div><div class="pill-list" id="detail-aliases"></div><div class="dialog-actions"><button type="button" id="copy-id">Copy ID</button><button type="button" id="download-svg">Download SVG</button></div><div class="toast" id="toast" role="status" aria-live="polite"></div></dialog>
+<dialog id="inspector" aria-labelledby="detail-name">
+  <div class="dialog-top">
+    <div><h2 id="detail-name"></h2><p class="subtle" id="detail-label"></p></div>
+    <button type="button" id="close-dialog" aria-label="Close icon inspector">Close</button>
+  </div>
+  <div class="preview-variants" id="preview-variants"></div>
+  <div class="specimens" id="specimens"></div>
+  <div class="dialog-actions">
+    <button type="button" class="primary" id="download-svg">Download SVG</button>
+    <button type="button" id="copy-id">Copy ID</button>
+    <a id="source-link" target="_blank" rel="noopener">View on GitHub ↗</a>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <details id="source-code"><summary>SVG source</summary><pre><code id="source-svg"></code></pre></details>
+  <div class="detail-title">Semantic roles</div><div class="pill-list" id="detail-roles"></div>
+  <div class="detail-title">Legacy names</div><div class="pill-list" id="detail-aliases"></div>
+</dialog>
 <script type="application/json" id="atlas-data">__ICON_ATLAS_DATA__</script>
 <script>
   'use strict';
-  const {registry,themes,brands}=JSON.parse(document.getElementById('atlas-data').textContent);
-  const icons=Object.values(registry.icons), ui=icons.filter(x=>x.id.startsWith('ui:'));
-  const $=id=>document.getElementById(id), svgNS='http://www.w3.org/2000/svg';
-  const aliases=registry.aliases||{}, roles=registry.roles||{};
-  const markIds=new Set(brands.map(x=>x.assets.mark));
-  const keysFor=(mapping,id)=>Object.entries(mapping).filter(([,x])=>x.target===id).map(([name])=>name).sort();
-  const index=new Map(icons.map(icon=>[icon.id,[icon.id,...Object.values(icon.labels),...keysFor(aliases,icon.id),...keysFor(roles,icon.id)].join(' ').toLowerCase()]));
-  let selected=null, selectedVariant=null, lastFocus=null;
-  $('ui-count').textContent=ui.length;
-  $('variant-count').textContent=ui.reduce((n,x)=>n+Object.keys(x.variants).length,0);
-  $('brand-count').textContent=brands.length;
-  for(const category of [...new Set(ui.map(x=>x.category))].sort()){const o=document.createElement('option');o.value=category;o.textContent=category.replaceAll('-',' ');$('category').append(o)}
-  function glyph(icon,variant,size,mirror=false){
-    const v=icon.variants[variant]||icon.variants[icon.defaultVariant];
-    const span=document.createElement('span');span.className='glyph';span.dataset.mirror=String(mirror);span.style.setProperty('--icon-size',size+'px');
-    const svg=document.createElementNS(svgNS,'svg');svg.setAttribute('viewBox',icon.viewBox.join(' '));svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');
-    for(const [key,value]of Object.entries(v.style))svg.setAttribute(key,String(value));
-    for(const item of v.nodes){const n=document.createElementNS(svgNS,item.tag);for(const [key,value]of Object.entries(item.attrs))n.setAttribute(key,String(value));svg.append(n)}
-    span.append(svg);return span;
+  const $ = id => document.getElementById(id);
+  const { registry, themes, brands, revision = 'main' } = JSON.parse($('atlas-data').textContent);
+  const { aliases, roles } = registry;
+  const icons = Object.values(registry.icons);
+  const ui = icons.filter(x => x.id.startsWith('ui:'));
+  const markIds = new Set(brands.map(x => x.assets.mark));
+  const keysFor = (mapping, id) => Object.keys(mapping).filter(key => mapping[key].target === id).sort();
+  const index = new Map(icons.map(icon => [
+    icon.id, [icon.id, ...Object.values(icon.labels), ...keysFor(aliases, icon.id), ...keysFor(roles, icon.id)].join(' ').toLowerCase()
+  ]));
+  const requestedTheme = new URLSearchParams(location.search).get('theme');
+  if (Object.hasOwn(themes, requestedTheme)) $('theme').value = requestedTheme;
+  $('ui-count').textContent = ui.length;
+  $('variant-count').textContent = ui.reduce((n, x) => n + Object.keys(x.variants).length, 0);
+  $('brand-count').textContent = brands.length;
+  for (const category of [...new Set(ui.map(x => x.category))].sort()) {
+    $('category').add(new Option(category.replaceAll(/[-_]/g, ' '), category));
   }
-  function applyTheme(){
-    const theme=themes[$('theme').value];const c=theme.colors;const hex=(k,f)=>c[k]?.hex||f;
-    document.documentElement.style.setProperty('--bg',hex('surface','#faf8f5'));
-    document.documentElement.style.setProperty('--ink',hex('on-surface','#292a3a'));
-    document.documentElement.style.setProperty('--surface',hex('surface-container-lowest',hex('surface-container','#fff')));
-    document.documentElement.style.setProperty('--line',hex('outline-variant','#dedbe3'));
-    document.documentElement.style.setProperty('--accent',hex('on-primary-container',hex('on-surface','#292a3a')));
-    document.documentElement.style.colorScheme=theme.meta.mode;
+
+  function glyph(icon, variant, size, mirror = false) {
+    const v = icon.variants[variant];
+    const span = document.createElement('span');
+    span.className = 'glyph';
+    span.dataset.mirror = String(mirror);
+    span.style.setProperty('--icon-size', size + 'px');
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', icon.viewBox.join(' '));
+    svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('focusable', 'false');
+    for (const [key, value] of Object.entries(v.style)) svg.setAttribute(key, value);
+    for (const item of v.nodes) {
+      const node = document.createElementNS(svgNS, item.tag);
+      for (const [key, value] of Object.entries(item.attrs)) node.setAttribute(key, value);
+      svg.append(node);
+    }
+    span.append(svg);
+    return span;
   }
-  function samples(){for(const button of document.querySelectorAll('[data-role]')){button.querySelector('.glyph')?.remove();const r=roles[button.dataset.role];if(r)button.prepend(glyph(registry.icons[r.target],r.variant,18,r.direction==='mirror'))}}
-  function render(){
-    const q=$('search').value.trim().toLowerCase(),collection=$('collection').value,category=$('category').value;
-    const matches=icons.filter(x=>(collection==='ui'?x.id.startsWith('ui:'):collection==='brand'?markIds.has(x.id):x.id.startsWith('brand:'))&&(collection!=='ui'||category==='all'||x.category===category)&&(!q||index.get(x.id).includes(q)));
-    const grid=$('grid');grid.replaceChildren();
-    for(const icon of matches){const card=document.createElement('button');card.type='button';card.className='card'+(icon.id.startsWith('brand:')?' brand':'');card.setAttribute('aria-label','Inspect '+icon.id);card.append(glyph(icon,$('variant').value,Number($('size').value),icon.rtl==='mirror'));const label=document.createElement('span');label.className='name';label.textContent=icon.id.replace(/^(ui|brand):/,'');card.append(label);card.addEventListener('click',()=>inspect(icon,card));grid.append(card)}
-    $('result-count').textContent=matches.length+' '+(collection==='ui'?'interface icons':'brand assets');$('empty').hidden=matches.length>0;$('category').disabled=collection!=='ui';
+
+  function applyTheme() {
+    const theme = themes[$('theme').value];
+    const properties = {
+      bg: 'surface', ink: 'on-surface', muted: 'on-surface-variant', surface: 'surface-container-lowest',
+      line: 'outline-variant', accent: 'on-primary-container', highlight: 'primary-container', primary: 'primary'
+    };
+    for (const [name, token] of Object.entries(properties)) {
+      document.documentElement.style.setProperty('--' + name, theme.colors[token].hex);
+    }
+    document.documentElement.style.colorScheme = theme.meta.mode;
+    $('tokens').href = '../index.html?theme=' + encodeURIComponent($('theme').value);
   }
-  function pills(id,values){const target=$(id);target.replaceChildren();if(!values.length){target.textContent='—';return}for(const value of values){const p=document.createElement('span');p.className='pill';p.textContent=value;target.append(p)}}
-  function specimens(){const target=$('specimens');target.replaceChildren();for(const size of selected.id.startsWith('brand:')?[32,64,96,128]:[16,20,24,32]){const cell=document.createElement('div');cell.className='specimen';cell.append(glyph(selected,selectedVariant,size));const label=document.createElement('span');label.textContent=size+' px';cell.append(label);target.append(cell)}}
-  function inspect(icon,trigger){selected=icon;lastFocus=trigger;selectedVariant=icon.variants[$('variant').value]?$('variant').value:icon.defaultVariant;$('detail-name').textContent=icon.id;$('detail-label').textContent=icon.labels.en+' · '+icon.labels['zh-CN']+' · '+icon.status;$('toast').textContent='';const buttons=$('preview-variants');buttons.replaceChildren();for(const name of Object.keys(icon.variants)){const button=document.createElement('button');button.type='button';button.textContent=name;button.setAttribute('aria-pressed',String(name===selectedVariant));button.onclick=()=>{selectedVariant=name;for(const b of buttons.children)b.setAttribute('aria-pressed',String(b===button));specimens()};buttons.append(button)}pills('detail-roles',keysFor(roles,icon.id));pills('detail-aliases',keysFor(aliases,icon.id));specimens();$('inspector').showModal()}
-  function close(){ $('inspector').close();lastFocus?.focus() }
-  $('close-dialog').onclick=close;$('inspector').addEventListener('close',()=>lastFocus?.focus());
-  $('copy-id').onclick=async()=>{try{await navigator.clipboard.writeText(selected.id);$('toast').textContent='Copied '+selected.id}catch{$('toast').textContent='Select and copy the ID above: '+selected.id}};
-  $('download-svg').onclick=()=>{const blob=new Blob([selected.variants[selectedVariant].svg],{type:'image/svg+xml'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=selected.id.replace(':','-')+'.'+selectedVariant+'.svg';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
-  $('rtl').onclick=()=>{const on=$('rtl').getAttribute('aria-pressed')!=='true';$('rtl').setAttribute('aria-pressed',String(on));document.body.dataset.rtl=String(on)};
-  for(const id of ['search','collection','category','variant','size'])$(id).addEventListener(id==='search'?'input':'change',render);
-  $('theme').onchange=applyTheme;applyTheme();samples();render();
+
+  function samples() {
+    for (const button of document.querySelectorAll('[data-role]')) {
+      const role = roles[button.dataset.role];
+      if (!role) continue;
+      const icon = registry.icons[role.target];
+      button.prepend(glyph(icon, role.variant, 18, role.direction === 'mirror'));
+      button.title = 'Inspect ' + button.dataset.role;
+      button.onclick = () => inspect(icon, button, role.variant);
+    }
+    const search = roles['action.search'];
+    if (search) $('search').after(glyph(registry.icons[search.target], search.variant, 18));
+  }
+
+  function setVariants() {
+    const select = $('variant');
+    const previous = select.value;
+    const isUI = $('collection').value === 'ui';
+    const group = isUI ? ui : icons.filter(icon => icon.id.startsWith('brand:'));
+    const options = new Set(group.flatMap(icon => Object.keys(icon.variants)));
+    select.replaceChildren(...Array.from(options, name => new Option(name, name)));
+    if (options.has(previous)) select.value = previous;
+    else if (group.length) select.value = group[0].defaultVariant;
+  }
+
+  function render() {
+    const q = $('search').value.trim().toLowerCase();
+    const collection = $('collection').value;
+    const category = $('category').value;
+    const isUI = collection === 'ui';
+    const matches = icons.filter(icon => {
+      if (q && !index.get(icon.id).includes(q)) return false;
+      if (isUI) return icon.id.startsWith('ui:') && (category === 'all' || icon.category === category);
+      return collection === 'brand' ? markIds.has(icon.id) : icon.id.startsWith('brand:');
+    });
+    const grid = $('grid');
+    grid.replaceChildren();
+    grid.classList.toggle('brands', !isUI);
+    $('category').disabled = !isUI;
+    $('size').disabled = !isUI;
+    for (const icon of matches) {
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.className = isUI ? 'card' : 'card brand';
+      card.setAttribute('aria-label', 'Inspect ' + icon.id);
+      const variant = icon.variants[$('variant').value] ? $('variant').value : icon.defaultVariant;
+      card.dataset.paint = variant;
+      const size = isUI ? Number($('size').value) : (markIds.has(icon.id) ? 104 : 200);
+      card.append(glyph(icon, variant, size, icon.rtl === 'mirror'));
+      const label = document.createElement('span');
+      label.className = 'name';
+      label.textContent = icon.id.split(':')[1];
+      card.append(label);
+      card.onclick = () => inspect(icon, card, variant);
+      grid.append(card);
+    }
+    $('result-count').textContent = matches.length + (isUI ? ' interface icon' : ' brand asset') + (matches.length === 1 ? '' : 's');
+    $('empty').hidden = matches.length > 0;
+  }
+
+  function pills(id, values) {
+    const target = $(id);
+    target.replaceChildren();
+    target.hidden = target.previousElementSibling.hidden = !values.length;
+    for (const value of values) {
+      const p = document.createElement('span');
+      p.className = 'pill';
+      p.textContent = value;
+      target.append(p);
+    }
+  }
+
+  function showVariant(icon, name) {
+    const { source, svg } = icon.variants[name];
+    const brand = icon.id.startsWith('brand:');
+    const target = $('specimens');
+    target.replaceChildren();
+    target.classList.toggle('brand', brand);
+    target.dataset.paint = name;
+    for (const button of $('preview-variants').children) button.setAttribute('aria-pressed', String(button.textContent === name));
+    const sizes = brand ? (markIds.has(icon.id) ? [32, 64, 96, 128] : [128, 224]) : [16, 20, 24, 32, 80];
+    for (const size of sizes) {
+      const cell = document.createElement('div');
+      cell.className = 'specimen';
+      const label = document.createElement('span');
+      label.textContent = size + ' px';
+      cell.append(glyph(icon, name, size), label);
+      target.append(cell);
+    }
+    $('source-svg').textContent = svg;
+    $('source-link').href = 'https://github.com/duskmoon-dev/design/blob/' + revision + '/' + source;
+    $('source-link').title = source;
+    $('download-svg').onclick = () => {
+      const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = icon.id.replace(':', '-') + '.' + name + '.svg';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    };
+  }
+
+  function inspect(icon, trigger, variant) {
+    $('detail-name').textContent = icon.id;
+    $('detail-label').textContent = [...new Set([icon.labels.en, icon.labels['zh-CN']]), icon.status, 'viewBox ' + icon.viewBox.join(' ')].join(' · ');
+    $('toast').textContent = '';
+    $('source-code').open = false;
+    const buttons = $('preview-variants');
+    buttons.replaceChildren();
+    for (const name of Object.keys(icon.variants)) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = name;
+      button.onclick = () => showVariant(icon, name);
+      buttons.append(button);
+    }
+    pills('detail-roles', keysFor(roles, icon.id));
+    pills('detail-aliases', keysFor(aliases, icon.id));
+    showVariant(icon, variant);
+    $('copy-id').onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(icon.id);
+        $('toast').textContent = 'Copied ' + icon.id;
+      } catch {
+        $('toast').textContent = 'Select and copy the ID above: ' + icon.id;
+      }
+    };
+    $('inspector').onclose = () => trigger.focus();
+    $('inspector').showModal();
+  }
+
+  $('close-dialog').onclick = () => $('inspector').close();
+  $('rtl').onclick = () => {
+    const on = $('rtl').getAttribute('aria-pressed') !== 'true';
+    $('rtl').setAttribute('aria-pressed', String(on));
+    document.body.dataset.rtl = String(on);
+  };
+  $('collection').addEventListener('change', setVariants);
+  for (const id of ['search', 'collection', 'category', 'variant', 'size']) {
+    $(id).addEventListener(id === 'search' ? 'input' : 'change', render);
+  }
+  $('theme').onchange = applyTheme;
+  applyTheme();
+  setVariants();
+  samples();
+  render();
 </script>
 </body>
 </html>

@@ -7,33 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Three equally weighted horizontal rules with generous six-unit rhythm.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 4
-        y1: 6
-        x2: 20
-        y2: 6
-    - tag: line
-      attrs:
-        x1: 4
-        y1: 12
-        x2: 20
-        y2: 12
-    - tag: line
-      attrs:
-        x1: 4
-        y1: 18
-        x2: 20
-        y2: 18
+  outline: menu.outline.svg

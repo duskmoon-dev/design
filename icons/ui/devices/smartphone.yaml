@@ -7,35 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A tall narrow handset has a short earpiece and a small low home indicator.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 7
-        y: 2.5
-        width: 10
-        height: 19
-        rx: 2
-    - tag: line
-      attrs:
-        x1: 10
-        y1: 5
-        x2: 14
-        y2: 5
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 19
-        r: 0.7
-        fill: currentColor
-        stroke: none
+  outline: smartphone.outline.svg

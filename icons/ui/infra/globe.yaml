@@ -7,32 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A round world boundary contains one curved longitude pair and an equator.
 variants:
-  outline:
-    nodes:
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 12
-        r: 9
-    - tag: ellipse
-      attrs:
-        cx: 12
-        cy: 12
-        rx: 4
-        ry: 9
-    - tag: line
-      attrs:
-        x1: 3
-        y1: 12
-        x2: 21
-        y2: 12
+  outline: globe.outline.svg

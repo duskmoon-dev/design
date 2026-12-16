@@ -7,21 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: One low window-control baseline, vertically distinct from the central minus operator.
 variants:
-  outline:
-    nodes:
-    - tag: line
-      attrs:
-        x1: 4
-        y1: 19.5
-        x2: 20
-        y2: 19.5
+  outline: minimize.outline.svg

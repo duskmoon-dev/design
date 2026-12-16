@@ -7,24 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A symmetrical pushpin has a wide head, tapered shoulders and a long fine point.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 8 3 H 16 V 7 L 18 13 H 6 L 8 7 Z
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 13
-        x2: 12
-        y2: 21
+  outline: pin.outline.svg

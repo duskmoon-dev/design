@@ -7,28 +7,10 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: The muted bell keeps a recognizable lower rim and clapper while its dome is interrupted by a
     slash.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 7 10 V 14 L 5 17 H 16 M 17 12 V 9 C 17 4 12.8 2.3 9.5 4.5
-    - tag: path
-      attrs:
-        d: M 9.5 20 C 10.8 22 13.2 22 14.5 20
-    - tag: line
-      attrs:
-        x1: 3.5
-        y1: 3.5
-        x2: 20.5
-        y2: 20.5
+  outline: bell-off.outline.svg

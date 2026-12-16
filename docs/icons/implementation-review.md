@@ -1,4 +1,9 @@
-# Original icons — local engineering review
+# Original icons — initial prototype review
+
+> Historical snapshot of the first prototype on 2026-12-15. The platform
+> emitters and generated icon tree described below have since moved out of
+> design. Use the [current source and gallery guide](README.md) for development.
+
 
 日期：2026-12-15。项目：Duskmoon / design。范围：原创图形源、生成器、Web/Flutter 适配及首批业务试点。
 

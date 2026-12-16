@@ -7,33 +7,10 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A round head sits above one broad open shoulder curve.
 variants:
-  outline:
-    nodes:
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 7
-        r: 3.5
-    - tag: path
-      attrs:
-        d: M 4.5 21 V 19 C 4.5 11.5 19.5 11.5 19.5 19 V 21
-  solid:
-    nodes:
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 6.5
-        r: 4
-    - tag: path
-      attrs:
-        d: M 3.5 21.5 V 19 C 3.5 10.5 20.5 10.5 20.5 19 V 21.5 Z
+  outline: user.outline.svg
+  solid: user.solid.svg

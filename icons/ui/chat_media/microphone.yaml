@@ -7,50 +7,10 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A vertical microphone capsule hangs inside an open supporting yoke.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 8
-        y: 3
-        width: 8
-        height: 12
-        rx: 4
-    - tag: path
-      attrs:
-        d: M 5 11 V 12 C 5 21.3 19 21.3 19 12 V 11
-    - tag: line
-      attrs:
-        x1: 12
-        y1: 19
-        x2: 12
-        y2: 21.5
-  solid:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 7.5
-        y: 2.5
-        width: 9
-        height: 13
-        rx: 4.5
-    - tag: path
-      attrs:
-        d: M 4 11 H 6 V 12 C 6 20 18 20 18 12 V 11 H 20 V 12 C 20 22.7 4 22.7 4 12 Z
-    - tag: rect
-      attrs:
-        x: 11
-        y: 19
-        width: 2
-        height: 3
-        rx: 0.5
+  outline: microphone.outline.svg
+  solid: microphone.solid.svg

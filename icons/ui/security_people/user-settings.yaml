@@ -7,65 +7,10 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A user silhouette is paired with a sparse small adjustment gear; the gear is not a second full-size
     settings glyph.
 variants:
-  outline:
-    nodes:
-    - tag: circle
-      attrs:
-        cx: 8.5
-        cy: 6.5
-        r: 3.5
-    - tag: path
-      attrs:
-        d: M 2.5 21 V 18.5 C 2.5 12.5 10.5 12 13 15
-    - tag: circle
-      attrs:
-        cx: 17.5
-        cy: 17
-        r: 2.2
-    - tag: line
-      attrs:
-        x1: 17.5
-        y1: 12.5
-        x2: 17.5
-        y2: 14.8
-    - tag: line
-      attrs:
-        x1: 17.5
-        y1: 19.2
-        x2: 17.5
-        y2: 21.5
-    - tag: line
-      attrs:
-        x1: 13
-        y1: 17
-        x2: 15.3
-        y2: 17
-    - tag: line
-      attrs:
-        x1: 19.7
-        y1: 17
-        x2: 22
-        y2: 17
-    - tag: line
-      attrs:
-        x1: 14.3
-        y1: 13.8
-        x2: 16
-        y2: 15.5
-    - tag: line
-      attrs:
-        x1: 19
-        y1: 18.5
-        x2: 20.7
-        y2: 20.2
+  outline: user-settings.outline.svg

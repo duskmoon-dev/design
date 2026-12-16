@@ -7,27 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Separated chain halves and an uninterrupted diagonal slash indicate a broken link.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 6.5 11.5 L 4.5 13.5 C 1 17 6.8 23 10.5 19.5 L 12.5 17.5
-    - tag: path
-      attrs:
-        d: M 11.5 6.5 L 13.5 4.5 C 17 1 23 6.8 19.5 10.5 L 17.5 12.5
-    - tag: line
-      attrs:
-        x1: 3.5
-        y1: 3.5
-        x2: 20.5
-        y2: 20.5
+  outline: link-off.outline.svg

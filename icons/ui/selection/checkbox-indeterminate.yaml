@@ -7,28 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A short centered bar expresses a mixed checkbox value rather than an unchecked one.
 variants:
-  outline:
-    nodes:
-    - tag: rect
-      attrs:
-        x: 4
-        y: 4
-        width: 16
-        height: 16
-        rx: 2
-    - tag: line
-      attrs:
-        x1: 8
-        y1: 12
-        x2: 16
-        y2: 12
+  outline: checkbox-indeterminate.outline.svg

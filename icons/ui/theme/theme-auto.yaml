@@ -7,40 +7,11 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A hand-built A inside a circular theme boundary marks automatic selection without relying on
     a platform logo.
 variants:
-  outline:
-    nodes:
-    - tag: circle
-      attrs:
-        cx: 12
-        cy: 12
-        r: 9
-    - tag: polyline
-      attrs:
-        points: 8.5,17 12,7 15.5,17
-    - tag: line
-      attrs:
-        x1: 10
-        y1: 13
-        x2: 14
-        y2: 13
-  solid:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 2 12 A 10 10 0 1 0 22 12 A 10 10 0 1 0 2 12 Z M 7.3 17.8 L 11.2 6.2 L 12.8 6.2 L 16.7 17.8
-          L 14.4 17.8 L 13.5 14.8 L 10.5 14.8 L 9.6 17.8 Z
-        fill-rule: evenodd
-    - tag: polygon
-      attrs:
-        points: 11.1,12.8 12,9.6 12.9,12.8
+  outline: theme-auto.outline.svg
+  solid: theme-auto.solid.svg

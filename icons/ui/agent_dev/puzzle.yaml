@@ -7,19 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: An interlocking tile alternates projecting tabs and inward sockets on its four sides.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 4 5 H 9 C 7 2 14 2 12 5 H 19 V 10 C 22 8 22 15 19 13 V 20 H 14 C 16 17 9 17 11 20 H 4 V 15
-          C 7 17 7 10 4 12 Z
+  outline: puzzle.outline.svg

@@ -7,18 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: An upright double angular exchange mark is newly proportioned from intersecting line segments.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 11.5 3 V 21 L 18.5 15 L 5.5 5.5 M 5.5 18.5 L 18.5 9 L 11.5 3
+  outline: bluetooth.outline.svg

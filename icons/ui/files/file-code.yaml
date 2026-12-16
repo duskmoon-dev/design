@@ -7,27 +7,9 @@ labels:
 phase: P0
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: Small opposed brackets identify code while leaving the sheet fold visible.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 5 3 H 14 L 20 9 V 21 H 5 Z
-    - tag: path
-      attrs:
-        d: M 14 3 V 9 H 20
-    - tag: polyline
-      attrs:
-        points: 10,12 7.5,15 10,18
-    - tag: polyline
-      attrs:
-        points: 15,12 17.5,15 15,18
+  outline: file-code.outline.svg

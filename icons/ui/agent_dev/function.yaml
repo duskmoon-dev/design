@@ -7,24 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A hand-constructed mathematical f has a curved top, long stem and clear crossbar.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 17 3 H 14 C 11 3 10 5 10 8 V 17 C 10 20 8 21 5 21
-    - tag: line
-      attrs:
-        x1: 6.5
-        y1: 9
-        x2: 16.5
-        y2: 9
+  outline: function.outline.svg

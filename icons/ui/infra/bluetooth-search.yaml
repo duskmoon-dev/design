@@ -7,29 +7,9 @@ labels:
 phase: P1
 rtl: none
 status: draft
-viewBox:
-- 0
-- 0
-- 24
-- 24
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
   brief: A smaller exchange mark is paired with a clearly separated search lens.
 variants:
-  outline:
-    nodes:
-    - tag: path
-      attrs:
-        d: M 8.5 3 V 20 L 13.5 15.5 L 3.5 6 M 3.5 17.5 L 13.5 7.5 L 8.5 3
-    - tag: circle
-      attrs:
-        cx: 18
-        cy: 15
-        r: 3
-    - tag: line
-      attrs:
-        x1: 20.2
-        y1: 17.2
-        x2: 22
-        y2: 19
+  outline: bluetooth-search.outline.svg

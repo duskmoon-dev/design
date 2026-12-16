@@ -17,11 +17,7 @@ function schemaOf(document: SourceDocument): IconSchema {
   if (!Array.isArray(data.commonAttributes) || !data.commonAttributes.every(value => typeof value === 'string')) throw new Error(document.path + ': invalid commonAttributes');
   if (!Array.isArray(data.statuses) || !data.statuses.every(value => typeof value === 'string')) throw new Error(document.path + ': invalid statuses');
   if (JSON.stringify(data.uiViewBox) !== '[0,0,24,24]') throw new Error(document.path + ': UI viewBox contract must be 0 0 24 24');
-  requireRecord(data.variantDefaults, document.path + '.variantDefaults');
-  for (const variant of ['outline','solid']) requireRecord(data.variantDefaults[variant], document.path + '.variantDefaults.' + variant);
-  const schema = data as unknown as IconSchema;
-  for (const variant of ['outline','solid'] as const) normalizeAttributes(schema.variantDefaults[variant], schema.commonAttributes, 'schema default ' + variant, schema, false);
-  return schema;
+  return data as unknown as IconSchema;
 }
 function iconOf(document: SourceDocument, schema: IconSchema): IconSource {
   const data = document.value;
@@ -80,7 +76,7 @@ function referenceOf(raw: unknown, context: string, definitions: ReadonlyMap<str
   requireString(raw.variant, context + '.variant');
   const target = definitions.get(raw.target);
   if (!target) throw new Error(context + ': target must be an existing canonical id (alias chains are not supported): ' + raw.target);
-  if (!(raw.variant in target.variants)) throw new Error(context + ': unknown variant ' + raw.variant + ' on ' + raw.target);
+  if (!Object.hasOwn(target.variants, raw.variant)) throw new Error(context + ': unknown variant ' + raw.variant + ' on ' + raw.target);
   const direction = raw.direction === 'logical-mirror-in-rtl' ? 'mirror' : (raw.direction ?? 'none');
   if (direction !== 'none' && direction !== 'mirror') throw new Error(context + ': direction must be resolved to none or mirror');
   return { target: raw.target, variant: raw.variant, direction };
