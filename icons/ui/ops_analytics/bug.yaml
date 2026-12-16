@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:bug
+category: ops_analytics
+labels:
+  en: bug
+  zh-CN: 缺陷
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A segmented oval bug has six separated legs and a small rounded head.
+variants:
+  outline: bug.outline.svg

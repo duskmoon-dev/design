@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:sign-in
+category: security_people
+labels:
+  en: sign in
+  zh-CN: 登录
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An incoming arrow crosses into a door frame located on the right.
+variants:
+  outline: sign-in.outline.svg

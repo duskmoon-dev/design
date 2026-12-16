@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:map-pin
+category: ops_analytics
+labels:
+  en: map pin
+  zh-CN: 位置
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A rounded location head narrows into a long centered geographic point.
+variants:
+  outline: map-pin.outline.svg

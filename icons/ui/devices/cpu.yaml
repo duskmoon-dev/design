@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:cpu
+category: devices
+labels:
+  en: cpu
+  zh-CN: 处理器
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A square processor die sits within a larger package with three pins on each side.
+variants:
+  outline: cpu.outline.svg

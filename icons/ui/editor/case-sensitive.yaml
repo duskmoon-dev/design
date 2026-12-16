@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:case-sensitive
+category: editor
+labels:
+  en: case sensitive
+  zh-CN: 区分大小写
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An independently constructed capital A and round lowercase-like a distinguish case-sensitive
+    matching.
+variants:
+  outline: case-sensitive.outline.svg

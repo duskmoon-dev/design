@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:database
+category: infra
+labels:
+  en: database
+  zh-CN: 数据库
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A cylindrical database has an elliptical top and two visible front layer curves.
+variants:
+  outline: database.outline.svg

@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:check-circle
+category: status
+labels:
+  en: check circle
+  zh-CN: 成功
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A check retains its asymmetric rising arm within a success circle.
+variants:
+  outline: check-circle.outline.svg
+  solid: check-circle.solid.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:sparkles-off
+category: agent_dev
+labels:
+  en: sparkles off
+  zh-CN: 关闭智能辅助
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The large glint is broken by a visible slash while the small glint preserves family recognition.
+variants:
+  outline: sparkles-off.outline.svg

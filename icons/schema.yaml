@@ -1,0 +1,38 @@
+documentType: icon-source-schema
+schemaVersion: 1
+generatorVersion: 0.1.0
+numericPrecision: 4
+idPattern: '^(ui|brand):[a-z][a-z0-9]*(?:-[a-z0-9]+)*$'
+variantPattern: '^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$'
+statuses:
+  - draft
+  - reviewed
+  - deprecated
+uiViewBox: [0, 0, 24, 24]
+nodeAttributes:
+  path: [d]
+  line: [x1, y1, x2, y2]
+  rect: [x, y, width, height, rx, ry]
+  circle: [cx, cy, r]
+  ellipse: [cx, cy, rx, ry]
+  polyline: [points]
+  polygon: [points]
+commonAttributes:
+  - fill
+  - stroke
+  - stroke-width
+  - stroke-linecap
+  - stroke-linejoin
+  - stroke-miterlimit
+  - stroke-dasharray
+  - stroke-dashoffset
+  - fill-rule
+  - opacity
+  - fill-opacity
+  - stroke-opacity
+invariants:
+  - Each YAML definition lists the sibling SVG filename for every variant. Each file has one owner.
+  - The SVG root supplies the viewBox and presentation attributes. All variants share a viewBox.
+  - UI definitions include an outline variant on the 24 unit viewBox. Brand definitions may use wider canvases.
+  - Author flat SVG primitives with explicit paint. Text, fonts, transforms, URLs and style strings are unsupported.
+  - A migration alias or role points directly to an existing canonical id and variant.

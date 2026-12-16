@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:arrow-left
+category: navigation
+labels:
+  en: arrow left
+  zh-CN: 左箭头
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A six-unit angled arrowhead and a long horizontal shaft pointing physically left.
+variants:
+  outline: arrow-left.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:container
+category: infra
+labels:
+  en: container
+  zh-CN: 容器
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A low shipping-container body carries three tall reinforcing ribs and short feet.
+variants:
+  outline: container.outline.svg

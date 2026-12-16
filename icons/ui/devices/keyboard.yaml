@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:keyboard
+category: devices
+labels:
+  en: keyboard
+  zh-CN: 键盘
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two sparse key rows and a long spacebar identify a keyboard without tiny per-key outlines.
+variants:
+  outline: keyboard.outline.svg

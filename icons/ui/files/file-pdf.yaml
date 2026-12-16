@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:file-pdf
+category: files
+labels:
+  en: file pdf
+  zh-CN: PDF文件
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Independently drafted P, D and F micro-letter strokes identify PDF without embedding any font;
+    use a text label when small.
+variants:
+  outline: file-pdf.outline.svg

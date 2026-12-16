@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:activity
+category: ops_analytics
+labels:
+  en: activity
+  zh-CN: 活动脉冲
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: One continuous irregular pulse waveform communicates live activity without a medical brand mark.
+variants:
+  outline: activity.outline.svg

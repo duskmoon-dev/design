@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:bookmark
+category: files
+labels:
+  en: bookmark
+  zh-CN: 书签
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A narrow ribbon ends in a deep notched tail.
+variants:
+  outline: bookmark.outline.svg

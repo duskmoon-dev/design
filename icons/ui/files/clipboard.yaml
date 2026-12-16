@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:clipboard
+category: files
+labels:
+  en: clipboard
+  zh-CN: 剪贴板
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A clipboard has a separate top clip and two text rules, distinct from the paste action.
+variants:
+  outline: clipboard.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:puzzle
+category: agent_dev
+labels:
+  en: puzzle
+  zh-CN: 插件
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An interlocking tile alternates projecting tabs and inward sockets on its four sides.
+variants:
+  outline: puzzle.outline.svg

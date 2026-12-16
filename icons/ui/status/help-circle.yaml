@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:help-circle
+category: status
+labels:
+  en: help circle
+  zh-CN: 帮助
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An open question curve, short neck and separate dot occupy a generous circular boundary.
+variants:
+  outline: help-circle.outline.svg

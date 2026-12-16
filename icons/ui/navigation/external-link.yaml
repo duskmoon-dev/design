@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:external-link
+category: navigation
+labels:
+  en: external link
+  zh-CN: 外部链接
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An interrupted window frame and northeast arrow identify an external destination.
+variants:
+  outline: external-link.outline.svg

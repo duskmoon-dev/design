@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:code-block
+category: editor
+labels:
+  en: code block
+  zh-CN: 代码块
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Code brackets are contained in a separate rectangular block.
+variants:
+  outline: code-block.outline.svg

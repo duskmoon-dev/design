@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:keyring
+category: security_people
+labels:
+  en: keyring
+  zh-CN: 密钥环
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two diverging keys hang from one open ring, retaining a readable shared attachment point.
+variants:
+  outline: keyring.outline.svg

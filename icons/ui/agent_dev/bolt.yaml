@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:bolt
+category: agent_dev
+labels:
+  en: bolt
+  zh-CN: 闪电
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A broad six-corner lightning silhouette expresses energy or a fast action.
+variants:
+  outline: bolt.outline.svg
+  solid: bolt.solid.svg

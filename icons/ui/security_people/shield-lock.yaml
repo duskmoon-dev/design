@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:shield-lock
+category: security_people
+labels:
+  en: shield lock
+  zh-CN: 加密保护
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A small closed lock occupies the shield center without a tiny unreadable keyhole.
+variants:
+  outline: shield-lock.outline.svg

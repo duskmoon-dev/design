@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:bell
+category: status
+labels:
+  en: bell
+  zh-CN: 通知
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A smooth bell dome, wide lower rim and separate clapper arc.
+variants:
+  outline: bell.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:filter-off
+category: selection
+labels:
+  en: filter off
+  zh-CN: 取消筛选
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A broken funnel and independent diagonal slash identify cleared or disabled filtering.
+variants:
+  outline: filter-off.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:shield-key
+category: security_people
+labels:
+  en: shield key
+  zh-CN: 凭据保护
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A small diagonal key is centered within the protective shield.
+variants:
+  outline: shield-key.outline.svg

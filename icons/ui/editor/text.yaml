@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:text
+category: editor
+labels:
+  en: text
+  zh-CN: 文本
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A hand-drawn capital T uses a long cap and a small baseline foot.
+variants:
+  outline: text.outline.svg

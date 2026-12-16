@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:fullscreen
+category: navigation
+labels:
+  en: fullscreen
+  zh-CN: 进入全屏
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Four outward-facing right-angle corners mark fullscreen entry.
+variants:
+  outline: fullscreen.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:loading
+category: status
+labels:
+  en: loading
+  zh-CN: 加载
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two unequal open arc segments form a static spinner; animation is delegated to the component.
+variants:
+  outline: loading.outline.svg

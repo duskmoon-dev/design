@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:sort
+category: selection
+labels:
+  en: sort
+  zh-CN: 排序
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two opposed vertical ordering arrows avoid implying a specific sorted direction.
+variants:
+  outline: sort.outline.svg

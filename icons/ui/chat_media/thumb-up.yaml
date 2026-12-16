@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:thumb-up
+category: chat_media
+labels:
+  en: thumb up
+  zh-CN: 赞
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A raised thumb emerges above a broad hand and separate cuff.
+variants:
+  outline: thumb-up.outline.svg

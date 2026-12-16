@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-video
+category: files
+labels:
+  en: file video
+  zh-CN: 视频文件
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An inset play triangle identifies video content within the folded sheet.
+variants:
+  outline: file-video.outline.svg

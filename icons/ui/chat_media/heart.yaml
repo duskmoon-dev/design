@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:heart
+category: chat_media
+labels:
+  en: heart
+  zh-CN: 心形
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two independently curved lobes meet in a long centered lower point.
+variants:
+  outline: heart.outline.svg

@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:duskmoon
+category: brand
+phase: brand
+labels:
+  en: Duskmoon
+  zh-CN: Duskmoon
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An offset lunar arc opens toward a low sun; a short horizon binds the two
+    bodies into one compact silhouette.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

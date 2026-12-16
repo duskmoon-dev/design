@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:list-check
+category: editor
+labels:
+  en: list check
+  zh-CN: 任务列表
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two checked rows combine affirmative markers and textual rules.
+variants:
+  outline: list-check.outline.svg

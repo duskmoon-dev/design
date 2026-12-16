@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:memory
+category: devices
+labels:
+  en: memory
+  zh-CN: 内存
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A long memory module holds two chips above a regular row of edge contacts.
+variants:
+  outline: memory.outline.svg

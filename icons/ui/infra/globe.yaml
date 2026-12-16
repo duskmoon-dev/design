@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:globe
+category: infra
+labels:
+  en: globe
+  zh-CN: 全球网络
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A round world boundary contains one curved longitude pair and an equator.
+variants:
+  outline: globe.outline.svg

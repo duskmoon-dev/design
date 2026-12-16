@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:folder
+category: files
+labels:
+  en: folder
+  zh-CN: 文件夹
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A low folder body carries a visible stepped tab and generous content space.
+variants:
+  outline: folder.outline.svg
+  solid: folder.solid.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:chart-bar
+category: ops_analytics
+labels:
+  en: chart bar
+  zh-CN: 柱状图
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three upright bars increase in height while sharing one baseline.
+variants:
+  outline: chart-bar.outline.svg

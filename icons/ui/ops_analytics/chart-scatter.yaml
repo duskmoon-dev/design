@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:chart-scatter
+category: ops_analytics
+labels:
+  en: chart scatter
+  zh-CN: 散点图
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Five nonuniform sample dots sit above visible chart axes.
+variants:
+  outline: chart-scatter.outline.svg

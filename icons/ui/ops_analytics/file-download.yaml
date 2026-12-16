@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-download
+category: ops_analytics
+labels:
+  en: file download
+  zh-CN: 下载文件
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A downward transfer arrow sits inside the folded document silhouette.
+variants:
+  outline: file-download.outline.svg

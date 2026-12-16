@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:cloud-upload
+category: files
+labels:
+  en: cloud upload
+  zh-CN: 云端上传
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A cloud opens around an ascending transfer arrow to keep arrow and cloud legible.
+variants:
+  outline: cloud-upload.outline.svg

@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:backplane-wordmark
+category: brand
+phase: brand
+labels:
+  en: Backplane
+  zh-CN: 背板
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Independently constructed monoline uppercase wordmark; lettering is an editable
+    draft and uses no imported font outlines.
+variants:
+  mark: wordmark.mark.svg
+  mono: wordmark.mono.svg
+  reversed: wordmark.reversed.svg

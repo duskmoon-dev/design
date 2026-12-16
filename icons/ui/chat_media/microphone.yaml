@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:microphone
+category: chat_media
+labels:
+  en: microphone
+  zh-CN: 麦克风
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A vertical microphone capsule hangs inside an open supporting yoke.
+variants:
+  outline: microphone.outline.svg
+  solid: microphone.solid.svg

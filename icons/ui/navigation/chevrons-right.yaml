@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:chevrons-right
+category: navigation
+labels:
+  en: chevrons right
+  zh-CN: 右双折角
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two separated right chevrons retain an eight-unit rhythm at small sizes.
+variants:
+  outline: chevrons-right.outline.svg

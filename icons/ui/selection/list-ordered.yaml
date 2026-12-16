@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:list-ordered
+category: selection
+labels:
+  en: list ordered
+  zh-CN: 有序列表
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Independently drawn one and two numerals prefix two clean list rules; no font outlines are used.
+variants:
+  outline: list-ordered.outline.svg

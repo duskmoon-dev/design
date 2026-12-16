@@ -1,0 +1,17 @@
+schemaVersion: 1
+id: ui:close-circle
+category: status
+labels:
+  en: close circle
+  zh-CN: 圆形关闭
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A crossed round container expresses dismissal or failure without conflating the exclamation error
+    glyph.
+variants:
+  outline: close-circle.outline.svg
+  solid: close-circle.solid.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:shield
+category: security_people
+labels:
+  en: shield
+  zh-CN: 盾牌
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A broad upper shield narrows gently to a centered lower point.
+variants:
+  outline: shield.outline.svg

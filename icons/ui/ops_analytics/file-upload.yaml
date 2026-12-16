@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-upload
+category: ops_analytics
+labels:
+  en: file upload
+  zh-CN: 上传文件
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An upward transfer arrow sits inside the folded document silhouette.
+variants:
+  outline: file-upload.outline.svg

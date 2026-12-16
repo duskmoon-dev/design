@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:package
+category: agent_dev
+labels:
+  en: package
+  zh-CN: 软件包
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An isometric parcel has a visible top seam and three distinct faces.
+variants:
+  outline: package.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:devices
+category: devices
+labels:
+  en: devices
+  zh-CN: 多设备
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A large display stands behind a small phone; their outlines stop before overlapping.
+variants:
+  outline: devices.outline.svg

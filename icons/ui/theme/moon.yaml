@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:moon
+category: theme
+labels:
+  en: moon
+  zh-CN: 深色主题
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two deliberately offset circular arcs form a broad crescent with a large quiet interior.
+variants:
+  outline: moon.outline.svg
+  solid: moon.solid.svg

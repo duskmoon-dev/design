@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:sign-out
+category: security_people
+labels:
+  en: sign out
+  zh-CN: 退出登录
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An outgoing arrow leaves a door frame located on the left.
+variants:
+  outline: sign-out.outline.svg

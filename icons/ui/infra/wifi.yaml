@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:wifi
+category: infra
+labels:
+  en: wifi
+  zh-CN: 无线网络
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three open radiating arcs converge on one small transmitting dot.
+variants:
+  outline: wifi.outline.svg

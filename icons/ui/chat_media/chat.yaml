@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:chat
+category: chat_media
+labels:
+  en: chat
+  zh-CN: 对话
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A softly squared speech bubble has a clear lower-left tail.
+variants:
+  outline: chat.outline.svg

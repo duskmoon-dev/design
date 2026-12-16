@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:file
+category: files
+labels:
+  en: file
+  zh-CN: 文件
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A tall sheet with an explicitly folded upper-right corner.
+variants:
+  outline: file.outline.svg
+  solid: file.solid.svg

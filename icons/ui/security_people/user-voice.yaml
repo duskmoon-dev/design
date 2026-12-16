@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:user-voice
+category: security_people
+labels:
+  en: user voice
+  zh-CN: 语音用户
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A person is accompanied by two distinct speech wave arcs on the right.
+variants:
+  outline: user-voice.outline.svg

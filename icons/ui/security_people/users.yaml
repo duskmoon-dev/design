@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:users
+category: security_people
+labels:
+  en: users
+  zh-CN: 用户组
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A larger foreground user overlaps a smaller rear user while keeping both heads distinct.
+variants:
+  outline: users.outline.svg

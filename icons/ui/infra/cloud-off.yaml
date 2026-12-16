@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:cloud-off
+category: infra
+labels:
+  en: cloud off
+  zh-CN: 云端不可用
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The cloud outline is interrupted around a clear disabled-state slash.
+variants:
+  outline: cloud-off.outline.svg

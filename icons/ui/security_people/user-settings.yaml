@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:user-settings
+category: security_people
+labels:
+  en: user settings
+  zh-CN: 用户设置
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A user silhouette is paired with a sparse small adjustment gear; the gear is not a second full-size
+    settings glyph.
+variants:
+  outline: user-settings.outline.svg

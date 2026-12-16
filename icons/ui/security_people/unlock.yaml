@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:unlock
+category: security_people
+labels:
+  en: unlock
+  zh-CN: 解锁
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The shackle ends above the lock body on its right side to expose an unlocked gap.
+variants:
+  outline: unlock.outline.svg

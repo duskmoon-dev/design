@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:arrow-down
+category: navigation
+labels:
+  en: arrow down
+  zh-CN: 下箭头
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A downward shaft with an open triangular head, distinct from download by omitting a tray.
+variants:
+  outline: arrow-down.outline.svg

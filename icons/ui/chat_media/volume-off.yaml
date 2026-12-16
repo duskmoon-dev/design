@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:volume-off
+category: chat_media
+labels:
+  en: volume off
+  zh-CN: 静音
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The speaker cone keeps its identity while an isolated cross replaces the sound waves.
+variants:
+  outline: volume-off.outline.svg

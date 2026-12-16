@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:api
+category: infra
+labels:
+  en: api
+  zh-CN: API接口
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Explicit square interface boundaries frame three payload dots; no letters or vendor symbols are
+    required.
+variants:
+  outline: api.outline.svg

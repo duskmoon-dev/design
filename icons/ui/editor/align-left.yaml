@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:align-left
+category: editor
+labels:
+  en: align left
+  zh-CN: 左对齐
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Alternating long and short rules share a physical left edge.
+variants:
+  outline: align-left.outline.svg

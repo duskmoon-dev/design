@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:split-view
+category: navigation
+labels:
+  en: split view
+  zh-CN: 分屏
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two equally important separate vertical panes with a clear central gutter.
+variants:
+  outline: split-view.outline.svg

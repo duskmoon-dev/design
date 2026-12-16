@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:archive-restore
+category: ops_analytics
+labels:
+  en: archive restore
+  zh-CN: 恢复归档
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An upward retrieval arrow inside an archive box expresses restoration.
+variants:
+  outline: archive-restore.outline.svg

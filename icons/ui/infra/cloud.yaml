@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:cloud
+category: infra
+labels:
+  en: cloud
+  zh-CN: 云
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A rounded cloud has one dominant upper lobe and unequal side lobes.
+variants:
+  outline: cloud.outline.svg
+  solid: cloud.solid.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:code
+category: editor
+labels:
+  en: code
+  zh-CN: 代码
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Opposed code brackets frame a short slanted separator.
+variants:
+  outline: code.outline.svg

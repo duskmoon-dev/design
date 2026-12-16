@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:expand
+category: navigation
+labels:
+  en: expand
+  zh-CN: 展开区域
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Opposed vertical arrows point outward to expand a region, without window corners.
+variants:
+  outline: expand.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:filter
+category: selection
+labels:
+  en: filter
+  zh-CN: 筛选
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A funnel narrows to an offset lower stem, retaining an open top area.
+variants:
+  outline: filter.outline.svg

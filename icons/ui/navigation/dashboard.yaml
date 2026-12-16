@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:dashboard
+category: navigation
+labels:
+  en: dashboard
+  zh-CN: 仪表盘
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Four unequal panels express an overview dashboard rather than the equal cells of a grid.
+variants:
+  outline: dashboard.outline.svg
+  solid: dashboard.solid.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:quote
+category: editor
+labels:
+  en: quote
+  zh-CN: 引用
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two tall quotation forms share clear spacing and visible lower hooks.
+variants:
+  outline: quote.outline.svg

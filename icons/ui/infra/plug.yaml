@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:plug
+category: infra
+labels:
+  en: plug
+  zh-CN: 插头
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two prongs, a rounded connector body and one short cord identify an electrical plug.
+variants:
+  outline: plug.outline.svg

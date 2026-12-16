@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:download
+category: actions
+labels:
+  en: download
+  zh-CN: 下载
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A downward arrow enters a low open transfer tray.
+variants:
+  outline: download.outline.svg

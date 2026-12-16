@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:route
+category: infra
+labels:
+  en: route
+  zh-CN: 路由
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A winding route turns twice between two separate endpoint circles.
+variants:
+  outline: route.outline.svg

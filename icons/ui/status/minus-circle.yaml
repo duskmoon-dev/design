@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:minus-circle
+category: status
+labels:
+  en: minus circle
+  zh-CN: 圆形减号
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A centered minus retains clear padding inside its circular container.
+variants:
+  outline: minus-circle.outline.svg

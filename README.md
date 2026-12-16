@@ -3,9 +3,10 @@
 [![CI](https://github.com/duskmoon-dev/design/actions/workflows/ci.yml/badge.svg)](https://github.com/duskmoon-dev/design/actions)
 [![Pages](https://github.com/duskmoon-dev/design/actions/workflows/pages.yml/badge.svg)](https://duskmoon-dev.github.io/design)
 
-Design tokens for DuskMoonUI. This package keeps YAML token files as the source of truth and generates TypeScript, Dart, JSON, and CSS outputs for web and Flutter consumers.
+Duskmoon design tokens and editable SVG originals. The design galleries show
+the same sources used by the Web and Flutter workspaces.
 
-[Interactive Token Gallery](https://duskmoon-dev.github.io/design)
+[Token gallery](https://duskmoon-dev.github.io/design/) · [Icon gallery](https://duskmoon-dev.github.io/design/icons/)
 
 ## Quick Start
 
@@ -20,12 +21,15 @@ bun run check
 | Path | Purpose |
 |------|---------|
 | `tokens/` | Source YAML for themes, typography, spacing, radius, elevation, and schema |
+| `icons/` | Original UI geometry, product brand drafts, roles and bounded migration names |
 | `scripts/codegen.ts` | Generator and validator for all output targets |
-| `generated/` | Committed generated package artifacts |
+| `scripts/icons/` | Platform-independent SVG and metadata reader |
+| `generated/` | Committed design token outputs |
 | `docs/index.html` | GitHub Pages gallery template |
+| `docs/icons/` | Original icon atlas template, contracts and migration evidence |
 | `_site/` | Built GitHub Pages output from `bun run build:pages` |
 
-The generated files are committed so package consumers do not need to run codegen.
+Token outputs are committed so consumers can import them directly.
 
 ## Used By
 
@@ -33,12 +37,24 @@ These DuskMoon projects use this design token package:
 
 | Repository | Purpose |
 |------------|---------|
-| [`duskmoon-elements`](https://github.com/duskmoon-dev/duskmoon-elements) | Web Components |
-| [`duskmoon-react`](https://github.com/duskmoon-dev/duskmoon-react) | React components |
-| [`duskmoonui`](https://github.com/duskmoon-dev/duskmoonui) | Core DuskMoon UI |
-| [`flutter-duskmoon-ui`](https://github.com/duskmoon-dev/flutter-duskmoon-ui) | Flutter UI components |
-| [`phoenix-duskmoon-ui`](https://github.com/duskmoon-dev/phoenix-duskmoon-ui) | Phoenix UI components |
-| [`yew-duskmoon-ui`](https://github.com/duskmoon-dev/yew-duskmoon-ui) | Yew UI components |
+| [`duskmoon-web`](https://github.com/duskmoon-dev/duskmoon-web) | Active monorepo for Core/CSS, React, Elements, Phoenix and Yew |
+| [`duskmoon-flutter`](https://github.com/duskmoon-dev/duskmoon-flutter) | Active Flutter workspace |
+
+## Original icons
+
+The first draft contains **241 UI identities / 274 variants**, plus **eight
+product brand profiles** with separate mark, wordmark and lockup definitions.
+All geometry is independently constructed; vendor icon names are retained only
+as explicit, bounded migration keys. Draft status does not represent publication
+or approval of a product's new identity.
+
+Edit the SVG files in [icons/ui](icons/ui) and [icons/brands](icons/brands).
+Each YAML sidecar maps variants to original artwork and records design intent.
+Run `bun run build:pages` to inspect and download the originals from
+`_site/icons/index.html`. The Web and Flutter repositories generate
+`@duskmoon-dev/icons` and `duskmoon_icons` directly from a pinned design checkout.
+See the [authoring and generation guide](docs/icons/README.md) and
+[draft asset policy](icons/POLICY-DRAFT.md).
 
 ## Using Tokens
 

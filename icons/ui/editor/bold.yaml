@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:bold
+category: editor
+labels:
+  en: bold
+  zh-CN: 粗体
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two stacked independently curved bowls share a straight vertical stem.
+variants:
+  outline: bold.outline.svg
+  solid: bold.solid.svg

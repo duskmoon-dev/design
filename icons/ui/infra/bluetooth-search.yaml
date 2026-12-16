@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:bluetooth-search
+category: infra
+labels:
+  en: bluetooth search
+  zh-CN: 搜索蓝牙
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A smaller exchange mark is paired with a clearly separated search lens.
+variants:
+  outline: bluetooth-search.outline.svg

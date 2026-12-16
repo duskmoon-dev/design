@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:image
+category: chat_media
+labels:
+  en: image
+  zh-CN: 图片
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A framed sun and two unequal mountain peaks form a generic image thumbnail.
+variants:
+  outline: image.outline.svg

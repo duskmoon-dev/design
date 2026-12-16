@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:copy
+category: actions
+labels:
+  en: copy
+  zh-CN: 复制
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two offset sheets with the rear sheet visible only along its upper and left edges.
+variants:
+  outline: copy.outline.svg

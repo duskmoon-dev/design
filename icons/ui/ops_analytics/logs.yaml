@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:logs
+category: ops_analytics
+labels:
+  en: logs
+  zh-CN: 日志
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three timestamp-like bullets and text rows sit inside a log document panel.
+variants:
+  outline: logs.outline.svg

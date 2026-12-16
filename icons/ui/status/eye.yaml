@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:eye
+category: status
+labels:
+  en: eye
+  zh-CN: 显示
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two broad eyelid curves enclose a circular pupil with open negative space.
+variants:
+  outline: eye.outline.svg
+  solid: eye.solid.svg

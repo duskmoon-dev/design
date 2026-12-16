@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:archive
+category: actions
+labels:
+  en: archive
+  zh-CN: 归档
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A shallow box lid over a deeper archive body with one label slot.
+variants:
+  outline: archive.outline.svg

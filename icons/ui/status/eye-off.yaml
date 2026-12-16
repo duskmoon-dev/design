@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:eye-off
+category: status
+labels:
+  en: eye off
+  zh-CN: 隐藏
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Interrupted eyelids and a full slash retain the eye identity while clearly disabling it.
+variants:
+  outline: eye-off.outline.svg
+  solid: eye-off.solid.svg

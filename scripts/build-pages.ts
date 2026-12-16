@@ -10,6 +10,7 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync } from "fs";
 import { join } from "path";
 import { hexToOklch, isInSrgbGamut, contrastRatio } from "./color";
 import { sunshineContrastChecks } from "./palette";
+import { buildIconPages } from "./build-icons-pages";
 
 const ROOT = join(import.meta.dir, "..");
 const GENERATED = join(ROOT, "generated");
@@ -60,3 +61,5 @@ const themeCount = Object.keys(themeData).length;
 console.log(
   `✓ Built _site/index.html with ${themeCount} themes: ${Object.keys(themeData).join(", ")}`,
 );
+
+buildIconPages(ROOT);

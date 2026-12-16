@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:palette
+category: theme
+labels:
+  en: palette
+  zh-CN: 调色板
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An asymmetric artist palette has four separate pigment wells and an open thumb cutaway.
+variants:
+  outline: palette.outline.svg

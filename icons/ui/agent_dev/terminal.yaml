@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:terminal
+category: agent_dev
+labels:
+  en: terminal
+  zh-CN: 终端
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A terminal panel contains a broad prompt chevron and a separate low cursor rule.
+variants:
+  outline: terminal.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:microphone-off
+category: chat_media
+labels:
+  en: microphone off
+  zh-CN: 关闭麦克风
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The capsule and yoke break around a continuous mute slash; the lower stem remains visible.
+variants:
+  outline: microphone-off.outline.svg

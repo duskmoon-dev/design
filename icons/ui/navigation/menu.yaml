@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:menu
+category: navigation
+labels:
+  en: menu
+  zh-CN: 菜单
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three equally weighted horizontal rules with generous six-unit rhythm.
+variants:
+  outline: menu.outline.svg

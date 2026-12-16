@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:network
+category: infra
+labels:
+  en: network
+  zh-CN: 网络
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A small upper node feeds a horizontal wired bus with two lower endpoints.
+variants:
+  outline: network.outline.svg

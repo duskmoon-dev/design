@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:plug-off
+category: infra
+labels:
+  en: plug off
+  zh-CN: 拔出插头
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The prongs remain visible while the connector body breaks around a disabling slash.
+variants:
+  outline: plug-off.outline.svg

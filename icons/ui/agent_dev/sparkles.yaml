@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:sparkles
+category: agent_dev
+labels:
+  en: sparkles
+  zh-CN: 智能辅助
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: One large four-point glint and a smaller offset glint express assisted or enhanced action.
+variants:
+  outline: sparkles.outline.svg

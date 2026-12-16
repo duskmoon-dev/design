@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:italic
+category: editor
+labels:
+  en: italic
+  zh-CN: 斜体
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A slanted stem joins independently drawn cap and foot rules.
+variants:
+  outline: italic.outline.svg
+  solid: italic.solid.svg

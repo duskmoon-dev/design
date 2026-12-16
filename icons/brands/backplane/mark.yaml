@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:backplane
+category: brand
+phase: brand
+labels:
+  en: Backplane
+  zh-CN: 背板
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three horizontal signal channels dock into alternating nodes along one open
+    vertical spine.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

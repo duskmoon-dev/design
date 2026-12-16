@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gsmlg
+category: brand
+phase: brand
+labels:
+  en: gsmlg
+  zh-CN: 个人工作台
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three interlocking workspace tiles form a compact open pinwheel; the upper
+    tile is offset to establish a distinctive silhouette.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

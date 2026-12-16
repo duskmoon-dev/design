@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:sun
+category: theme
+labels:
+  en: sun
+  zh-CN: 浅色主题
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A round sun has eight evenly spaced short rays with an open gap around the core.
+variants:
+  outline: sun.outline.svg
+  solid: sun.solid.svg

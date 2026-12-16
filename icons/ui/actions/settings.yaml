@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:settings
+category: actions
+labels:
+  en: settings
+  zh-CN: 设置
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Eight newly proportioned flat gear teeth surround a small round axle.
+variants:
+  outline: settings.outline.svg
+  solid: settings.solid.svg

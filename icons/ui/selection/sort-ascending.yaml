@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:sort-ascending
+category: selection
+labels:
+  en: sort ascending
+  zh-CN: 升序
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Increasing horizontal bars and an upward ordering arrow express ascending order.
+variants:
+  outline: sort-ascending.outline.svg

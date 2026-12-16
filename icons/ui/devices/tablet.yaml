@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:tablet
+category: devices
+labels:
+  en: tablet
+  zh-CN: 平板
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A broad tablet has generous screen space and a low horizontal home indicator.
+variants:
+  outline: tablet.outline.svg

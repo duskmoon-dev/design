@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:timer
+category: theme
+labels:
+  en: timer
+  zh-CN: 计时器
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A clock body has a separate top button and side trigger to identify a timer.
+variants:
+  outline: timer.outline.svg

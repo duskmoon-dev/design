@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:chat-text
+category: chat_media
+labels:
+  en: chat text
+  zh-CN: 文本消息
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two text rules sit within the shared speech bubble without touching its tail.
+variants:
+  outline: chat-text.outline.svg

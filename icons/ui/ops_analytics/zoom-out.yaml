@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:zoom-out
+category: ops_analytics
+labels:
+  en: zoom out
+  zh-CN: 缩小
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A magnifying lens encloses a centered minus.
+variants:
+  outline: zoom-out.outline.svg

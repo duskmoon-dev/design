@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:share
+category: actions
+labels:
+  en: share
+  zh-CN: 分享
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three separated endpoints joined by two diagonal distribution links.
+variants:
+  outline: share.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:minimize
+category: navigation
+labels:
+  en: minimize
+  zh-CN: 最小化窗口
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: One low window-control baseline, vertically distinct from the central minus operator.
+variants:
+  outline: minimize.outline.svg

@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:stop
+category: chat_media
+labels:
+  en: stop
+  zh-CN: 停止
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A compact media stop square is intentionally smaller than a checkbox boundary.
+variants:
+  outline: stop.outline.svg
+  solid: stop.solid.svg

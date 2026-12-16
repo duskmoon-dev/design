@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:attachment
+category: files
+labels:
+  en: attachment
+  zh-CN: 附件
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A doubled open loop and returning wire express a paperclip attachment.
+variants:
+  outline: attachment.outline.svg

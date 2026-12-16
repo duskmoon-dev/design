@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:checkbox-checked
+category: selection
+labels:
+  en: checkbox checked
+  zh-CN: 复选已选
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A check is inset well inside the same square used by unchecked and mixed states.
+variants:
+  outline: checkbox-checked.outline.svg
+  solid: checkbox-checked.solid.svg

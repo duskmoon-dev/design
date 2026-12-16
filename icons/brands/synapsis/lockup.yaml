@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:synapsis-lockup
+category: brand
+phase: brand
+labels:
+  en: Synapsis
+  zh-CN: 连接
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Horizontal mark and original monoline wordmark lockup with a fixed 32-unit
+    separation.
+variants:
+  mark: lockup.mark.svg
+  mono: lockup.mono.svg
+  reversed: lockup.reversed.svg

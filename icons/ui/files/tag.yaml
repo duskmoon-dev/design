@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:tag
+category: files
+labels:
+  en: tag
+  zh-CN: 标签
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A clipped rectangular tag has a circular attachment hole and a broad diagonal body.
+variants:
+  outline: tag.outline.svg

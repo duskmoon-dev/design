@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:calendar
+category: theme
+labels:
+  en: calendar
+  zh-CN: 日历
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A bound calendar page uses a bold header and a small regular day grid.
+variants:
+  outline: calendar.outline.svg
+  solid: calendar.solid.svg

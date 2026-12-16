@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:calendar-range
+category: theme
+labels:
+  en: calendar range
+  zh-CN: 日期范围
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A continuous selection strip in the calendar body denotes a date range rather than an isolated
+    day.
+variants:
+  outline: calendar-range.outline.svg

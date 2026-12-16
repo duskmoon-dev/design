@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:language
+category: theme
+labels:
+  en: language
+  zh-CN: 语言
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A geometric A is paired with independently drawn crossing language strokes, avoiding any font
+    dependency.
+variants:
+  outline: language.outline.svg

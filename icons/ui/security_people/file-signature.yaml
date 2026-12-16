@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-signature
+category: security_people
+labels:
+  en: file signature
+  zh-CN: 文件签名
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A flowing independently drawn signature mark identifies a signed document.
+variants:
+  outline: file-signature.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:page-first
+category: navigation
+labels:
+  en: page first
+  zh-CN: 首页
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A vertical boundary and a left chevron distinguish first-page navigation from previous-page navigation.
+variants:
+  outline: page-first.outline.svg

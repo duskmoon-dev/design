@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:trash
+category: actions
+labels:
+  en: trash
+  zh-CN: 删除
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A tapered bin, wide lid and raised handle remain distinct from archive.
+variants:
+  outline: trash.outline.svg
+  solid: trash.solid.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-text
+category: files
+labels:
+  en: file text
+  zh-CN: 文本文档
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two short rules identify textual content inside the folded sheet.
+variants:
+  outline: file-text.outline.svg

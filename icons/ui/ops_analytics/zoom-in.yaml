@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:zoom-in
+category: ops_analytics
+labels:
+  en: zoom in
+  zh-CN: 放大
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A magnifying lens encloses an equal-arm plus.
+variants:
+  outline: zoom-in.outline.svg

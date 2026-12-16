@@ -128,7 +128,7 @@ describe('Approved Sunshine palette', () => {
       };
       await run('generate'); await run('docs');
       const first = files(join(dir,'generated'));
-      expect(first).toEqual(files(join(ROOT,'generated')));
+      expect(first).toEqual(files(join(ROOT, 'generated')));
       await run('generate'); await run('docs');
       expect(files(join(dir,'generated'))).toEqual(first);
     } finally { rmSync(dir, { recursive: true, force: true }); }

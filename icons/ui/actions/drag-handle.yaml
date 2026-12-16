@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:drag-handle
+category: actions
+labels:
+  en: drag handle
+  zh-CN: 拖动柄
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two columns of three circular grip marks avoid font-dependent dotted glyphs.
+variants:
+  outline: drag-handle.outline.svg

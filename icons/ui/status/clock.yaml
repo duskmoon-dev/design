@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:clock
+category: status
+labels:
+  en: clock
+  zh-CN: 时间
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An upright hour hand and short southeast minute hand read clearly within a plain clock.
+variants:
+  outline: clock.outline.svg
+  solid: clock.solid.svg

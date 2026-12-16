@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:function
+category: agent_dev
+labels:
+  en: function
+  zh-CN: 函数
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A hand-constructed mathematical f has a curved top, long stem and clear crossbar.
+variants:
+  outline: function.outline.svg

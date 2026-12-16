@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:bell-off
+category: status
+labels:
+  en: bell off
+  zh-CN: 关闭通知
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The muted bell keeps a recognizable lower rim and clapper while its dome is interrupted by a
+    slash.
+variants:
+  outline: bell-off.outline.svg

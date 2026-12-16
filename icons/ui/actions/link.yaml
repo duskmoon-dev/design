@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:link
+category: actions
+labels:
+  en: link
+  zh-CN: 链接
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two diagonal rounded chain ends connected across a clear central bridge.
+variants:
+  outline: link.outline.svg

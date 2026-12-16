@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:close
+category: actions
+labels:
+  en: close
+  zh-CN: 关闭
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two diagonal strokes form a balanced close mark with no enclosing status container.
+variants:
+  outline: close.outline.svg

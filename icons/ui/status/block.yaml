@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:block
+category: status
+labels:
+  en: block
+  zh-CN: 禁止
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A strong diagonal crosses the circular prohibition boundary.
+variants:
+  outline: block.outline.svg

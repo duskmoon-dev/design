@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:bookmarks
+category: files
+labels:
+  en: bookmarks
+  zh-CN: 书签集合
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A second offset ribbon is visible behind the front notched bookmark.
+variants:
+  outline: bookmarks.outline.svg

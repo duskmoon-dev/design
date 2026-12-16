@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:play
+category: chat_media
+labels:
+  en: play
+  zh-CN: 播放
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A large right-pointing play triangle retains a clear inner aperture.
+variants:
+  outline: play.outline.svg
+  solid: play.solid.svg

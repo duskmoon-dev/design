@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:error-circle
+category: status
+labels:
+  en: error circle
+  zh-CN: 错误
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A circular error boundary uses an exclamation rather than a close cross.
+variants:
+  outline: error-circle.outline.svg
+  solid: error-circle.solid.svg

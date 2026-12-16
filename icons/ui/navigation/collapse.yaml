@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:collapse
+category: navigation
+labels:
+  en: collapse
+  zh-CN: 收起区域
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Opposed vertical arrows point toward the central gap to collapse a region.
+variants:
+  outline: collapse.outline.svg

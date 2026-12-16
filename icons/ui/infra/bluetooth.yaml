@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:bluetooth
+category: infra
+labels:
+  en: bluetooth
+  zh-CN: 蓝牙
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An upright double angular exchange mark is newly proportioned from intersecting line segments.
+variants:
+  outline: bluetooth.outline.svg

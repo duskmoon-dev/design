@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:table
+category: selection
+labels:
+  en: table
+  zh-CN: 表格
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A shared outer frame, header row and column dividers form a table.
+variants:
+  outline: table.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:redo
+category: actions
+labels:
+  en: redo
+  zh-CN: 重做
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A right-facing return arrow followed by a broad lower return curve.
+variants:
+  outline: redo.outline.svg

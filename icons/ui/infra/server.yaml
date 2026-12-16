@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:server
+category: infra
+labels:
+  en: server
+  zh-CN: 服务器
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two independent rack units carry status dots and short ventilation rules.
+variants:
+  outline: server.outline.svg
+  solid: server.solid.svg

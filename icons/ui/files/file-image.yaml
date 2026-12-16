@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-image
+category: files
+labels:
+  en: file image
+  zh-CN: 图片文件
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A small horizon, mountain pair and sun dot identify image content inside a sheet.
+variants:
+  outline: file-image.outline.svg

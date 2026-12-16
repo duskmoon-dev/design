@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:info-circle
+category: status
+labels:
+  en: info circle
+  zh-CN: 信息
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An information stem and a separately filled dot sit inside a round status boundary.
+variants:
+  outline: info-circle.outline.svg

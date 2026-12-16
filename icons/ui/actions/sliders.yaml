@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:sliders
+category: actions
+labels:
+  en: sliders
+  zh-CN: 调节
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three separated horizontal tracks with alternating circular control positions.
+variants:
+  outline: sliders.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:link-off
+category: actions
+labels:
+  en: link off
+  zh-CN: 断开链接
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Separated chain halves and an uninterrupted diagonal slash indicate a broken link.
+variants:
+  outline: link-off.outline.svg

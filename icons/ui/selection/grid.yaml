@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:grid
+category: selection
+labels:
+  en: grid
+  zh-CN: 网格
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Four equal independent square cells distinguish the grid from an asymmetric dashboard.
+variants:
+  outline: grid.outline.svg

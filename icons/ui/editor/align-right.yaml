@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:align-right
+category: editor
+labels:
+  en: align right
+  zh-CN: 右对齐
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Alternating long and short rules share a physical right edge.
+variants:
+  outline: align-right.outline.svg

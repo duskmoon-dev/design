@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:inbox
+category: status
+labels:
+  en: inbox
+  zh-CN: 收件托盘
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A deep open tray with a central receiving notch represents an inbox.
+variants:
+  outline: inbox.outline.svg

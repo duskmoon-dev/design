@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:strikethrough
+category: editor
+labels:
+  en: strikethrough
+  zh-CN: 删除线
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two open S segments are interrupted by a strong horizontal strike line.
+variants:
+  outline: strikethrough.outline.svg

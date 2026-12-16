@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:image-error
+category: chat_media
+labels:
+  en: image error
+  zh-CN: 图片加载失败
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An image frame stops before a distinct circular error badge, preserving the difference from image-off.
+variants:
+  outline: image-error.outline.svg
+  solid: image-error.solid.svg

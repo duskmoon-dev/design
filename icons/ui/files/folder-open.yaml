@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:folder-open
+category: files
+labels:
+  en: folder open
+  zh-CN: 打开文件夹
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A tilted forward flap exposes the rear folder tab and visibly differs from a closed folder.
+variants:
+  outline: folder-open.outline.svg

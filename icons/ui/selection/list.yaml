@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:list
+category: selection
+labels:
+  en: list
+  zh-CN: 列表
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three bullet rows use explicit geometry and do not depend on Unicode bullets.
+variants:
+  outline: list.outline.svg

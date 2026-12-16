@@ -1,0 +1,11 @@
+schemaVersion: 1
+family: fluent
+note: Bounded visual-name compatibility. Application action roles are resolved separately;
+  no suffix inference.
+aliases:
+- name: back
+  target: ui:arrow-left
+  variant: outline
+- name: chrome_close
+  target: ui:close
+  variant: outline

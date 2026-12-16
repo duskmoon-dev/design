@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:text-wrap
+category: editor
+labels:
+  en: text wrap
+  zh-CN: 自动换行
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A long text rule bends into the next line, with a visible return arrow.
+variants:
+  outline: text-wrap.outline.svg

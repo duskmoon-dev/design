@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:laptop
+category: devices
+labels:
+  en: laptop
+  zh-CN: 笔记本
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A raised screen sits above a trapezoidal keyboard base and short touchpad mark.
+variants:
+  outline: laptop.outline.svg

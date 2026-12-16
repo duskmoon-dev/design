@@ -1,0 +1,14 @@
+schemaVersion: 1
+family: bsi
+note: Bounded visual-name compatibility. Application action roles are resolved separately;
+  no suffix inference.
+aliases:
+- name: arrow-repeat
+  target: ui:sync
+  variant: outline
+- name: exclamation-circle
+  target: ui:error-circle
+  variant: outline
+- name: info-circle
+  target: ui:info-circle
+  variant: outline

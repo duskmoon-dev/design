@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:edit
+category: actions
+labels:
+  en: edit
+  zh-CN: 编辑
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A diagonally held pencil has an explicitly drawn point, barrel and separate cap seam.
+variants:
+  outline: edit.outline.svg
+  solid: edit.solid.svg

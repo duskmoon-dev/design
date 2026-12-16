@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-code
+category: files
+labels:
+  en: file code
+  zh-CN: 代码文件
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Small opposed brackets identify code while leaving the sheet fold visible.
+variants:
+  outline: file-code.outline.svg

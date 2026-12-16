@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:folder-lock
+category: ops_analytics
+labels:
+  en: folder lock
+  zh-CN: 受保护文件夹
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The folder leaves an open lower-right corner for a separate compact lock badge.
+variants:
+  outline: folder-lock.outline.svg

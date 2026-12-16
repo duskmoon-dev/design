@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:align-center
+category: editor
+labels:
+  en: align center
+  zh-CN: 居中
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Alternating long and short rules share one center axis.
+variants:
+  outline: align-center.outline.svg

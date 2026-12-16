@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:agent
+category: agent_dev
+labels:
+  en: agent
+  zh-CN: 智能体
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A softly squared agent face combines two eyes, one calm mouth and a short sensing antenna.
+variants:
+  outline: agent.outline.svg

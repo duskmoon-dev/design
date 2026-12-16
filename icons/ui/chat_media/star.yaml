@@ -1,0 +1,17 @@
+schemaVersion: 1
+id: ui:star
+category: chat_media
+labels:
+  en: star
+  zh-CN: 星标
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Five freshly calculated points with a deep inner radius remain recognizable in selected and unselected
+    states.
+variants:
+  outline: star.outline.svg
+  solid: star.solid.svg

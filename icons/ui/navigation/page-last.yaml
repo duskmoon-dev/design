@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:page-last
+category: navigation
+labels:
+  en: page last
+  zh-CN: 末页
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A right chevron approaches a distinct vertical last-page boundary.
+variants:
+  outline: page-last.outline.svg

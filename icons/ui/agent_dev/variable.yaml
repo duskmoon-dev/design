@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:variable
+category: agent_dev
+labels:
+  en: variable
+  zh-CN: 变量
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A newly drawn x sits between two open braces, expressing a variable without embedding a font.
+variants:
+  outline: variable.outline.svg

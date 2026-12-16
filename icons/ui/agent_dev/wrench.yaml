@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:wrench
+category: agent_dev
+labels:
+  en: wrench
+  zh-CN: 扳手
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An open-jaw head joins a diagonal handle and a small hanging hole.
+variants:
+  outline: wrench.outline.svg

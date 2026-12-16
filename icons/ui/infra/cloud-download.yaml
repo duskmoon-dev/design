@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:cloud-download
+category: infra
+labels:
+  en: cloud download
+  zh-CN: 云端下载
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A descending arrow exits the cloud through a deliberate lower opening.
+variants:
+  outline: cloud-download.outline.svg

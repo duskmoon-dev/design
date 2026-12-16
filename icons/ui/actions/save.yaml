@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:save
+category: actions
+labels:
+  en: save
+  zh-CN: 保存
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A square storage disk with a top shutter and lower label field; all details are newly proportioned.
+variants:
+  outline: save.outline.svg

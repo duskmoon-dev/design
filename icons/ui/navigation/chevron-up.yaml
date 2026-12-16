@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:chevron-up
+category: navigation
+labels:
+  en: chevron up
+  zh-CN: 上折角
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A single broad open chevron without a shaft; its physical direction is part of the ID.
+variants:
+  outline: chevron-up.outline.svg

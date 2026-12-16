@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:save-check
+category: ops_analytics
+labels:
+  en: save check
+  zh-CN: 保存成功
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The storage disk opens at its lower-right corner for an independent saved-state check.
+variants:
+  outline: save-check.outline.svg

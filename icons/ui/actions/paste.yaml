@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:paste
+category: actions
+labels:
+  en: paste
+  zh-CN: 粘贴
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A clipboard opens its right edge around an incoming arrow, distinguishing paste from the passive
+    clipboard.
+variants:
+  outline: paste.outline.svg

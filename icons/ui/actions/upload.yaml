@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:upload
+category: actions
+labels:
+  en: upload
+  zh-CN: 上传
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An upward arrow leaves a low open transfer tray.
+variants:
+  outline: upload.outline.svg

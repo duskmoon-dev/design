@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:replace
+category: actions
+labels:
+  en: replace
+  zh-CN: 替换
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two straight opposing horizontal flows express replacement, distinct from circular sync.
+variants:
+  outline: replace.outline.svg

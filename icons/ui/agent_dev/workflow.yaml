@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:workflow
+category: agent_dev
+labels:
+  en: workflow
+  zh-CN: 工作流
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A task rectangle, decision diamond and lower result form a small branching workflow.
+variants:
+  outline: workflow.outline.svg

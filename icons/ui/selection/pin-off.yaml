@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:pin-off
+category: selection
+labels:
+  en: pin off
+  zh-CN: 取消固定
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An interrupted pin head plus a diagonal slash keeps the unpinned state recognizable.
+variants:
+  outline: pin-off.outline.svg

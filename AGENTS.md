@@ -52,6 +52,26 @@ The codegen reads `codegen.yaml` for config (input/output dirs, file patterns, s
 - `scripts/codegen.ts` — the entire generation pipeline
 - `scripts/codegen.test.ts` — test suite (148 tests)
 
+## Original icon domain
+
+Edit original SVGs in `icons/ui/<category>/` or `icons/brands/<product>/`.
+Sibling YAML files reference each variant and contain metadata. Keep all
+geometry in the SVGs. Interaction intent lives in `icons/roles.yaml`. Only
+`icons/migrations/` supplies runtime aliases. See `docs/icons/README.md`.
+
+Run `bun run icons:validate`, `bun run check`, and `bun run build:pages`. Test
+the gallery with `bun run test:icons:browser` after installing Playwright
+Chromium or setting `CHROMIUM_PATH`. The offline gallery reads source files
+directly. `scripts/icons/build.ts` exposes a platform-neutral in-memory
+catalog. Keep platform emitters and icon package output in duskmoon-web
+and duskmoon-flutter. The committed generated directory is for tokens only.
+
+Every new glyph requires a semantic brief and independent geometry. Never import
+or transform vendor SVG/font paths into this domain. Preserve draft provenance;
+static names do not automatically provide accessible labels. Physical arrow IDs
+and logical navigation roles have different RTL behavior. A source content hash
+is a reproducibility check, not proof of originality or a license grant.
+
 ## Themes
 
 4 themes in 2 paired families, each with a light + dark variant:

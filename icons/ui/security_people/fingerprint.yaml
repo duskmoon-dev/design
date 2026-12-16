@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:fingerprint
+category: security_people
+labels:
+  en: fingerprint
+  zh-CN: 指纹
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Four independently drawn open ridges form a generic fingerprint, never real biometric data.
+variants:
+  outline: fingerprint.outline.svg

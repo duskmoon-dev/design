@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:timeline
+category: ops_analytics
+labels:
+  en: timeline
+  zh-CN: 时间线
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three time nodes alternate annotations along one vertical sequence.
+variants:
+  outline: timeline.outline.svg

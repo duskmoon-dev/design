@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:book-open
+category: files
+labels:
+  en: book open
+  zh-CN: 打开的书
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two gently curved page groups meet at a central spine; the lower edges stay visibly open.
+variants:
+  outline: book-open.outline.svg

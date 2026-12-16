@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:git-merge
+category: agent_dev
+labels:
+  en: git merge
+  zh-CN: 合并
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two upper revision routes curve into one lower merge node.
+variants:
+  outline: git-merge.outline.svg

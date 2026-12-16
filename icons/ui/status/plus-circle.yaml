@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:plus-circle
+category: status
+labels:
+  en: plus circle
+  zh-CN: 圆形加号
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An equal-arm plus retains clear padding inside its circular container.
+variants:
+  outline: plus-circle.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:refresh
+category: actions
+labels:
+  en: refresh
+  zh-CN: 刷新
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A nearly complete round refresh sweep terminates in a deliberately open upper-right arrowhead.
+variants:
+  outline: refresh.outline.svg

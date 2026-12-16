@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:certificate
+category: security_people
+labels:
+  en: certificate
+  zh-CN: 证书
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A formal document gains a separate seal and two short ribbon tails.
+variants:
+  outline: certificate.outline.svg

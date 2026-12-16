@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:checkbox-indeterminate
+category: selection
+labels:
+  en: checkbox indeterminate
+  zh-CN: 复选混合
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A short centered bar expresses a mixed checkbox value rather than an unchecked one.
+variants:
+  outline: checkbox-indeterminate.outline.svg

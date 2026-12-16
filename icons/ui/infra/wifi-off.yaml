@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:wifi-off
+category: infra
+labels:
+  en: wifi off
+  zh-CN: 断开无线
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Interrupted broadcast arcs plus a slash distinguish disconnected wireless status.
+variants:
+  outline: wifi-off.outline.svg

@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:hub
+category: agent_dev
+labels:
+  en: hub
+  zh-CN: 中心节点
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: One central round hub distributes to three clearly separated endpoints; no third-party brand
+    geometry is used.
+variants:
+  outline: hub.outline.svg

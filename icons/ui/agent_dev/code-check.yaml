@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:code-check
+category: agent_dev
+labels:
+  en: code check
+  zh-CN: 代码验证
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Small code brackets are paired with a separate lower affirmative check.
+variants:
+  outline: code-check.outline.svg

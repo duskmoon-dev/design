@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:maximize
+category: navigation
+labels:
+  en: maximize
+  zh-CN: 最大化窗口
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A single full window outline; window maximize is not a four-corner fullscreen glyph.
+variants:
+  outline: maximize.outline.svg

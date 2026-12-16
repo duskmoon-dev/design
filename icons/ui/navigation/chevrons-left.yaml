@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:chevrons-left
+category: navigation
+labels:
+  en: chevrons left
+  zh-CN: 左双折角
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two separated left chevrons retain an eight-unit rhythm at small sizes.
+variants:
+  outline: chevrons-left.outline.svg

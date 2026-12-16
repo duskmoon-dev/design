@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:user-add
+category: security_people
+labels:
+  en: user add
+  zh-CN: 添加用户
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A foreground user and a separate right-side plus express adding a person.
+variants:
+  outline: user-add.outline.svg

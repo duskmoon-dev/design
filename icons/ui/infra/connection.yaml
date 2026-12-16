@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:connection
+category: infra
+labels:
+  en: connection
+  zh-CN: 连接
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two opposed socket housings join through a short parallel cable segment.
+variants:
+  outline: connection.outline.svg

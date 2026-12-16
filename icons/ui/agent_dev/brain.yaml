@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:brain
+category: agent_dev
+labels:
+  en: brain
+  zh-CN: 思考
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two rounded hemispheres have individually branched internal grooves and a clear center seam.
+variants:
+  outline: brain.outline.svg

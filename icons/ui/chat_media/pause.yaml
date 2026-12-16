@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:pause
+category: chat_media
+labels:
+  en: pause
+  zh-CN: 暂停
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two tall narrow pause bars retain a wider central gap.
+variants:
+  outline: pause.outline.svg
+  solid: pause.solid.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:shield-check
+category: security_people
+labels:
+  en: shield check
+  zh-CN: 验证通过
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The shield contains a compact affirmative check with clear edge spacing.
+variants:
+  outline: shield-check.outline.svg

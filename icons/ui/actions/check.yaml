@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:check
+category: actions
+labels:
+  en: check
+  zh-CN: 确认
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An asymmetric affirmative check with an extended ascending arm.
+variants:
+  outline: check.outline.svg

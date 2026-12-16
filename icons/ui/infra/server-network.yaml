@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:server-network
+category: infra
+labels:
+  en: server network
+  zh-CN: 服务器网络
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A compact rack connects to a low horizontal network bus and two endpoints.
+variants:
+  outline: server-network.outline.svg

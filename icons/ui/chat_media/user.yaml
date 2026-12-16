@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:user
+category: chat_media
+labels:
+  en: user
+  zh-CN: 用户
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A round head sits above one broad open shoulder curve.
+variants:
+  outline: user.outline.svg
+  solid: user.solid.svg

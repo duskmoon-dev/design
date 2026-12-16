@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:tags
+category: files
+labels:
+  en: tags
+  zh-CN: 标签集合
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two staggered tags preserve separate edges and one readable front attachment hole.
+variants:
+  outline: tags.outline.svg
