@@ -4,6 +4,14 @@ roles:
   target: ui:add
   variant: outline
   direction: none
+- role: action.enable
+  target: ui:enable
+  variant: outline
+  direction: none
+- role: action.disable
+  target: ui:disable
+  variant: outline
+  direction: none
 - role: action.edit
   target: ui:edit
   variant: outline

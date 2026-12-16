@@ -1,11 +1,11 @@
 documentType: icon-catalog
 schemaVersion: 1
 catalogVersion: 0.1.0-draft
-asOf: '2026-12-15'
+asOf: '2026-12-16'
 status: draft
-canonicalCount: 241
+canonicalCount: 243
 phaseCounts:
-  P0: 155
+  P0: 157
   P1: 86
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
@@ -649,6 +649,38 @@ icons:
   source: icons/ui/actions/check.yaml
   variants:
   - outline
+  rtl: none
+- id: ui:enable
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 启用
+    en: enable
+  brief: 滑块在右，左侧的勾表示将目标设为启用。
+  status: draft
+  demandBasis: admin-row-and-bulk-actions
+  relatedSourceNames: []
+  source: icons/ui/actions/enable.yaml
+  variants:
+  - outline
+  - solid
+  rtl: none
+- id: ui:disable
+  category: actions
+  categoryLabel: 通用操作
+  phase: P0
+  labels:
+    zh-CN: 禁用
+    en: disable
+  brief: 滑块在左，右侧的叉表示将目标设为禁用。
+  status: draft
+  demandBasis: admin-row-and-bulk-actions
+  relatedSourceNames: []
+  source: icons/ui/actions/disable.yaml
+  variants:
+  - outline
+  - solid
   rtl: none
 - id: ui:edit
   category: actions

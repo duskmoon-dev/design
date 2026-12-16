@@ -34,6 +34,13 @@ their direction. Logical roles can request mirroring. Callers supply accessible
 labels appropriate to the action. Only reviewed mappings in `icons/migrations/`
 are active. The research in `docs/icons/audit/` is historical.
 
+For row and bulk commands, show the action the user can take. A disabled
+item offers `action.enable` (check and right thumb). An enabled item offers
+`action.disable` (cross and left thumb). Both use the outline by default and
+keep the same orientation in RTL. The corresponding `ui:enable` and
+`ui:disable` originals also have solid variants. Keep the label explicit,
+including for an icon-only button. Use the playback icons only for playback.
+
 ## Review the artwork
 
 Install dependencies with `bun install --frozen-lockfile`, then run `bun run check`
