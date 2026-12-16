@@ -1,6 +1,6 @@
 // Explicit browser gate; not automatically imported by the Bun unit runner.
 const {chromium}=require('playwright');
-const {existsSync,mkdirSync,readFileSync,writeFileSync}=require('node:fs');
+const {existsSync,mkdirSync,readdirSync,readFileSync,writeFileSync}=require('node:fs');
 const {resolve}=require('node:path');
 const {pathToFileURL}=require('node:url');
 const assert=require('node:assert/strict');
@@ -32,19 +32,45 @@ async function main(){
       for (const {source, svg} of Object.values(icon.variants)) {
         assert.match(source, /^icons\/(ui|brands)\/[a-z0-9_-]+\/[a-z0-9.-]+\.svg$/);
         assert.equal(svg, readFileSync(resolve(root, source), 'utf8'), source);
+        assert.ok(!originals.has(source), 'Repeated SVG source: ' + source);
         originals.add(source);
       }
     }
-    assert.equal(originals.size, 354);
-    checks.push('all 354 embedded originals match distinct source SVG files');
+    const svgFiles = readdirSync(resolve(root, 'icons'), {recursive:true})
+      .filter(path => path.endsWith('.svg')).map(path => 'icons/' + path.replaceAll('\\','/'));
+    assert.deepEqual(originals, new Set(svgFiles));
+    checks.push('all ' + originals.size + ' embedded originals match distinct source SVG files');
     async function checkSource(path) {
       assert.equal(await page.locator('#source-link').getAttribute('href'),
         'https://github.com/duskmoon-dev/design/blob/' + revision + '/' + path);
       assert.equal(await page.locator('#source-svg').textContent(), readFileSync(resolve(root, path),'utf8'));
     }
-    await page.waitForFunction(()=>document.querySelectorAll('.card').length===241);
-    assert.equal(await page.locator('.card').count(),241);checks.push('241 UI definitions render');
-    assert.equal(await page.locator('#variant-count').textContent(),'274');
+    const ui = Object.values(registry.icons).filter(icon => icon.id.startsWith('ui:'));
+    const uiCount = ui.length;
+    const variantCount = ui.reduce((total, icon) => total + Object.keys(icon.variants).length, 0);
+    assert.equal(await page.locator('.card').count(), uiCount);
+    assert.equal(await page.locator('#ui-count').textContent(), String(uiCount));
+    assert.equal(await page.locator('#variant-count').textContent(), String(variantCount));
+    checks.push(uiCount + ' UI definitions render');
+    await page.locator('#rtl').click();
+    for (const [name, label] of [['enable', '启用'], ['disable', '禁用']]) {
+      const role = 'action.' + name;
+      assert.deepEqual(registry.roles[role], {target:'ui:' + name, variant:'outline', direction:'none'});
+      for (const query of [label, role]) {
+        await page.locator('#search').fill(query);
+        assert.equal(await page.locator('.card').count(), 1);
+        assert.equal(await page.locator('.card').getAttribute('aria-label'), 'Inspect ui:' + name);
+      }
+      const example = page.locator('[data-role="' + role + '"]');
+      assert.equal(await example.locator('svg').evaluate(el => getComputedStyle(el).transform), 'none');
+      await example.click();
+      await checkSource('icons/ui/actions/' + name + '.outline.svg');
+      await page.getByRole('button', {name:'solid', exact:true}).click();
+      await checkSource('icons/ui/actions/' + name + '.solid.svg');
+      await page.keyboard.press('Escape');
+    }
+    await page.locator('#rtl').click();
+    checks.push('enable and disable keep distinct target actions, SVGs and orientation in RTL');
     for(const [query,id]of [['mdi:magnify','ui:search'],['attachment.remove','ui:close'],['queue.confirm-edit','ui:check']]){
       await page.locator('#search').fill(query);
       assert.equal(await page.locator('.card').count(),1);
@@ -75,7 +101,7 @@ async function main(){
     for(const theme of ['sunshine','moonlight','forest','ocean']){
       await page.locator('#theme').selectOption(theme);
       assert.ok((await page.locator('body').evaluate(x=>getComputedStyle(x).color)).startsWith('rgb'));
-      assert.equal(await page.locator('.card svg').count(),241);
+      assert.equal(await page.locator('.card svg').count(),uiCount);
     }
     checks.push('all four token themes render');
     await page.locator('#theme').selectOption('sunshine');
@@ -106,7 +132,7 @@ async function main(){
     const retina=await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:2});
     await retina.goto(pathToFileURL(entry).href);
     assert.equal(await retina.evaluate(()=>devicePixelRatio),2);
-    assert.equal(await retina.locator('.card svg').count(),241);
+    assert.equal(await retina.locator('.card svg').count(),uiCount);
     assert.equal(await retina.locator('[aria-label="Inspect ui:search"] svg').evaluate(x=>x.getBoundingClientRect().width),24);
     await retina.screenshot({path:resolve(evidence,'atlas-retina.png')});await retina.close();
     checks.push('2x pixel density preserves the 24px layout contract');

@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:enable
+category: actions
+labels:
+  en: enable
+  zh-CN: 启用
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A right-hand thumb and a check describe the result of enabling a feature.
+variants:
+  outline: enable.outline.svg
+  solid: enable.solid.svg

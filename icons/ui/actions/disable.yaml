@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: ui:disable
+category: actions
+labels:
+  en: disable
+  zh-CN: 禁用
+phase: P0
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A left-hand thumb and a cross describe the result of disabling a feature.
+variants:
+  outline: disable.outline.svg
+  solid: disable.solid.svg
