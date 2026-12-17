@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+  <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
+  <!-- Duskmoon design / OpenAI | https://github.com/duskmoon-dev/design/tree/main/icons/ui | https://creativecommons.org/licenses/by-nc-nd/4.0/ -->
   <path d="M 2.5 7.5 A 5 5 0 1 0 12.5 7.5 A 5 5 0 1 0 2.5 7.5 Z M 5.4 7.5 A 2.1 2.1 0 1 0 9.6 7.5 A 2.1 2.1 0 1 0 5.4 7.5 Z" fill-rule="evenodd"/>
   <polygon points="10 8.5 14.5 13 16.5 11 18 12.5 16 14.5 18 16.5 20 14.5 21.5 16 19.5 18 22 20.5 20.5 22 8.5 10"/>
 </svg>

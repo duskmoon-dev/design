@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+  <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
+  <!-- Duskmoon design / OpenAI | https://github.com/duskmoon-dev/design/tree/main/icons/ui | https://creativecommons.org/licenses/by-nc-nd/4.0/ -->
   <polyline points="3 6 5 8 8 4"/>
   <line x1="11" x2="21" y1="6" y2="6"/>
   <polyline points="3 17 5 19 8 15"/>

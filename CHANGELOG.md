@@ -4,6 +4,10 @@
 
 ### Changed
 
+- License the UI icon artwork under CC BY-NC-ND 4.0. Include attribution
+  and license links in the original SVGs, gallery and shared catalog. Brand
+  drafts and software remain outside this grant.
+
 - Implement the approved Sunshine palette in authoritative raw OKLCH YAML and
   regenerate CSS, TypeScript, JSON, Dart and the token reference. Golden amber
   primary, muted lavender secondary (superseding rejected coral), sky-blue

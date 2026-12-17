@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+  <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
+  <!-- Duskmoon design / OpenAI | https://github.com/duskmoon-dev/design/tree/main/icons/ui | https://creativecommons.org/licenses/by-nc-nd/4.0/ -->
   <rect height="7" rx="0.4" width="3.5" x="4" y="13"/>
   <rect height="12" rx="0.4" width="3.5" x="10.5" y="8"/>
   <rect height="16.5" rx="0.4" width="3.5" x="17" y="3.5"/>

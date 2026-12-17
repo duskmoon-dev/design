@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+  <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
+  <!-- Duskmoon design / OpenAI | https://github.com/duskmoon-dev/design/tree/main/icons/ui | https://creativecommons.org/licenses/by-nc-nd/4.0/ -->
   <path d="M 15 16 H 3 Q 2.5 16 2.5 15.5 V 4.5 Q 2.5 4 3 4 H 16 V 8"/>
   <line x1="9" x2="9" y1="16" y2="20"/>
   <line x1="5.5" x2="12.5" y1="20" y2="20"/>

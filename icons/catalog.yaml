@@ -10,6 +10,11 @@ phaseCounts:
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
+uiArtworkLicense:
+  spdx: CC-BY-NC-ND-4.0
+  url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  credit: Duskmoon design / OpenAI
+  source: https://github.com/duskmoon-dev/design/tree/main/icons/ui
 uiDefaults:
   viewBox:
   - 0

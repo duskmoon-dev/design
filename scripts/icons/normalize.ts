@@ -3,7 +3,7 @@ import { normalizeAttributes } from './geometry';
 import { sha256, sortedRecord, stableJSON, stableValue } from './util';
 
 export function normalizeRepository(validated: ValidatedRepository): NormalizedBundle {
-  const { schema } = validated;
+  const { schema, catalogVersion, uiArtworkLicense } = validated;
   const icons: NormalizedIcon[] = [...validated.definitions].sort((a,b) => a.icon.id.localeCompare(b.icon.id, 'en')).map(({source, icon}) => {
     const brand = icon.id.startsWith('brand:');
     const variants = Object.fromEntries(Object.keys(icon.variants).sort().map(name => {
@@ -27,8 +27,10 @@ export function normalizeRepository(validated: ValidatedRepository): NormalizedB
   });
   const aliases = sortedRecord(validated.aliases);
   const roles = sortedRecord(validated.roles);
-  const semanticSource = { schema: validated.schema, catalogVersion: validated.catalogVersion, icons, aliases, roles, brandProfiles: [...validated.brandProfiles].sort((a,b) => a.path.localeCompare(b.path, 'en')).map(profile => ({path:profile.path,value:stableValue(profile.value)})) };
+  // Licensing changes affect source provenance without invalidating identical artwork.
+  const semanticSource = { schema, catalogVersion, uiArtworkLicense, icons, aliases, roles, brandProfiles: [...validated.brandProfiles].sort((a,b) => a.path.localeCompare(b.path, 'en')).map(profile => ({path:profile.path,value:stableValue(profile.value)})) };
   const sourceHash = sha256(stableJSON(semanticSource));
-  const contentHash = sha256(stableJSON({ schemaVersion: schema.schemaVersion, catalogVersion: validated.catalogVersion, generatorVersion: schema.generatorVersion, icons, aliases, roles }));
-  return { schemaVersion: schema.schemaVersion, catalogVersion: validated.catalogVersion, generatorVersion: schema.generatorVersion, sourceHash, contentHash, icons, aliases, roles };
+  const content = { schemaVersion: schema.schemaVersion, catalogVersion, generatorVersion: schema.generatorVersion, icons, aliases, roles };
+  const contentHash = sha256(stableJSON(content));
+  return { ...content, uiArtworkLicense, sourceHash, contentHash };
 }

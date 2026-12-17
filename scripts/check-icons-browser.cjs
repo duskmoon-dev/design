@@ -27,6 +27,8 @@ async function main(){
     checks.push('token gallery and icon navigation preserve the selected theme');
     const {revision, registry} = JSON.parse(await page.locator('#atlas-data').textContent());
     assert.match(revision, /^(main|[a-f0-9]{40})$/);
+    const licenseURL = 'https://creativecommons.org/licenses/by-nc-nd/4.0/';
+    assert.equal(await page.locator('.hero [data-ui-license]').getAttribute('href'), licenseURL);
     const originals = new Set();
     for (const icon of Object.values(registry.icons)) {
       for (const {source, svg} of Object.values(icon.variants)) {
@@ -41,6 +43,13 @@ async function main(){
     assert.deepEqual(originals, new Set(svgFiles));
     checks.push('all ' + originals.size + ' embedded originals match distinct source SVG files');
     async function checkSource(path) {
+      const ui = path.startsWith('icons/ui/');
+      assert.equal(await page.locator('#ui-notice').isVisible(), ui);
+      assert.equal(await page.locator('#brand-notice').isVisible(), !ui);
+      if (ui) {
+        assert.equal(await page.locator('#ui-notice a').getAttribute('href'), licenseURL);
+        assert.equal(await page.locator('#ui-credit').textContent(), registry.uiArtworkLicense.credit);
+      }
       assert.equal(await page.locator('#source-link').getAttribute('href'),
         'https://github.com/duskmoon-dev/design/blob/' + revision + '/' + path);
       assert.equal(await page.locator('#source-svg').textContent(), readFileSync(resolve(root, path),'utf8'));
@@ -119,6 +128,7 @@ async function main(){
     await page.locator('[aria-label="Inspect brand:duskmoon-lockup"]').click();
     await page.locator('#preview-variants button').filter({hasText:/^reversed$/}).click();
     await checkSource('icons/brands/duskmoon/lockup.reversed.svg');
+    checks.push('UI downloads display attribution and CC BY-NC-ND 4.0 while brand drafts show separate terms');
     assert.equal(await page.locator('#specimens').getAttribute('data-paint'),'reversed');
     assert.ok(await page.locator('#inspector').evaluate(el => el.scrollWidth <= el.clientWidth + 1));
     await page.locator('#close-dialog').click();

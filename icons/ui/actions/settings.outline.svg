@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+  <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
+  <!-- Duskmoon design / OpenAI | https://github.com/duskmoon-dev/design/tree/main/icons/ui | https://creativecommons.org/licenses/by-nc-nd/4.0/ -->
   <polygon points="18.665 10.214 20.666 10.472 20.666 13.528 18.665 13.786 17.976 15.45 19.209 17.047 17.047 19.209 15.45 17.976 13.786 18.665 13.528 20.666 10.472 20.666 10.214 18.665 8.55 17.976 6.953 19.209 4.791 17.047 6.024 15.45 5.335 13.786 3.334 13.528 3.334 10.472 5.335 10.214 6.024 8.55 4.791 6.953 6.953 4.791 8.55 6.024 10.214 5.335 10.472 3.334 13.528 3.334 13.786 5.335 15.45 6.024 17.047 4.791 19.209 6.953 17.976 8.55"/>
   <circle cx="12" cy="12" r="2.8"/>
 </svg>
