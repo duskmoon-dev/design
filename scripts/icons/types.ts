@@ -17,6 +17,12 @@ export type IconSource = Readonly<{
   variants: Readonly<Record<string, IconVariantSource>>;
 }>;
 export type SourceDocument = Readonly<{ path: string; value: unknown }>;
+export type ArtworkLicense = Readonly<{
+  spdx: string;
+  url: string;
+  credit: string;
+  source: string;
+}>;
 export type IconSchema = Readonly<{
   schemaVersion: number;
   generatorVersion: string;
@@ -41,6 +47,7 @@ export type LoadedRepository = Readonly<{
 export type ValidatedRepository = Readonly<{
   schema: IconSchema;
   catalogVersion: string;
+  uiArtworkLicense: ArtworkLicense;
   definitions: readonly Readonly<{ source: string; icon: IconSource }>[];
   aliases: Readonly<Record<string, AliasReference>>;
   roles: Readonly<Record<string, AliasReference>>;
@@ -63,6 +70,7 @@ export type NormalizedIcon = Readonly<{
 export type NormalizedBundle = Readonly<{
   schemaVersion: number;
   catalogVersion: string;
+  uiArtworkLicense: ArtworkLicense;
   generatorVersion: string;
   sourceHash: string;
   contentHash: string;

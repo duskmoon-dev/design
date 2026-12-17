@@ -54,7 +54,7 @@ Run `bun run build:pages` to inspect and download the originals from
 `_site/icons/index.html`. The Web and Flutter repositories generate
 `@duskmoon-dev/icons` and `duskmoon_icons` directly from a pinned design checkout.
 See the [authoring and generation guide](docs/icons/README.md) and
-[draft asset policy](icons/POLICY-DRAFT.md).
+[icon and brand policy](icons/POLICY-DRAFT.md).
 
 ## Using Tokens
 
@@ -303,4 +303,7 @@ and run `bun run scripts/audit-palette.ts` for the shared context report.
 
 ## License
 
-Part of DuskMoonUI.
+[UI icon artwork](icons/ui/LICENSE.md) is licensed under
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+This license excludes [brand drafts](icons/POLICY-DRAFT.md#product-identities),
+design tokens, metadata, documentation and software.

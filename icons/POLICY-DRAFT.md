@@ -1,18 +1,28 @@
-# Icon and brand policy — draft
+# Icon and brand policy
 
-The icon sources in this change were independently constructed for Duskmoon from
+## UI icons
+
+The [UI artwork license](ui/LICENSE.md) covers every original SVG variant
+under `icons/ui/` (`ui:*`). The license is
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+Draft status describes visual review. It does not change the license.
+
+Platform packages should keep the artwork credit, source and license with
+the distributed icons, including when the generator emits drawing commands
+instead of SVG. Software licenses for generators, adapters and application
+code do not confer additional rights to the artwork.
+
+## Product identities
+
+The marks, wordmarks, lockups and palettes under `icons/brands/` remain
+drafts for review. The UI license excludes them. This policy grants no
+permission to reuse brand assets or trademarks and makes no claim of
+trademark clearance.
+
+## Provenance
+
+The icon sources were independently constructed for Duskmoon from
 semantic briefs and elementary geometry. Third-party SVG, icon-font outlines,
 existing inline paths and converted vendor artwork were not used as source.
-Provenance records document this process; hashes alone do not establish originality.
-
-The project owner has not selected an explicit new license for these assets.
-Before publication, record separately:
-
-1. the license for generator and adapter code;
-2. the license for original general-purpose UI artwork;
-3. the permitted use of product marks, palettes and wordmarks;
-4. any required contributor attribution and provenance retention.
-
-The eight brand concepts are drafts, not adopted identities or cleared trademarks.
-No new license grant, trademark permission, or assertion of legal clearance is
-made by this document. The change is for local review and does not publish assets.
+Provenance records document this process. Hashes alone do not establish
+originality.

@@ -90,6 +90,7 @@
     .pill { border: 1px solid var(--line); border-radius: 6px; padding: 5px 7px }
     .dialog-actions { margin-top: 18px; font-size: 14px; gap: 8px }
     .dialog-actions a { padding: 10px 4px }
+    .artwork-notice { font-size: 13px; margin-top: 12px }
     .detail-title { font-size: 13px; font-weight: 600; margin: 18px 0 8px }
     details { margin-top: 14px; font-size: 13px }
     pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px; background: var(--bg); border-radius: 8px }
@@ -132,7 +133,10 @@
     </select></label>
   </div>
   <header class="hero">
-    <div><h1>Duskmoon icons</h1><p class="subtle">Inspect each variant and download the original SVG.</p></div>
+    <div>
+      <h1>Duskmoon icons</h1>
+      <p class="subtle">UI icons use <a data-ui-license target="_blank" rel="noopener"></a>. Brand drafts are excluded.</p>
+    </div>
     <div class="stats">
       <div><strong id="ui-count">—</strong>UI icons</div>
       <div><strong id="variant-count">—</strong>UI variants</div>
@@ -181,6 +185,13 @@
     <button type="button" id="copy-id">Copy ID</button>
     <a id="source-link" target="_blank" rel="noopener">View on GitHub ↗</a>
   </div>
+  <p id="ui-notice" class="artwork-notice subtle" hidden>
+    <span id="ui-credit"></span> · <a data-ui-license target="_blank" rel="noopener"></a><br>
+    Credit the source. Share only unadapted artwork for noncommercial purposes.
+  </p>
+  <p id="brand-notice" class="artwork-notice subtle" hidden>
+    Brand draft for review. No reuse or trademark permission is granted.
+  </p>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <details id="source-code"><summary>SVG source</summary><pre><code id="source-svg"></code></pre></details>
   <div class="detail-title">Semantic roles</div><div class="pill-list" id="detail-roles"></div>
@@ -191,7 +202,12 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const { registry, themes, brands, revision = 'main' } = JSON.parse($('atlas-data').textContent);
-  const { aliases, roles } = registry;
+  const { aliases, roles, uiArtworkLicense } = registry;
+  for (const link of document.querySelectorAll('[data-ui-license]')) {
+    link.href = uiArtworkLicense.url;
+    link.textContent = 'CC BY-NC-ND 4.0';
+  }
+  $('ui-credit').textContent = uiArtworkLicense.credit;
   const icons = Object.values(registry.icons);
   const ui = icons.filter(x => x.id.startsWith('ui:'));
   const markIds = new Set(brands.map(x => x.assets.mark));
@@ -316,6 +332,8 @@
   function showVariant(icon, name) {
     const { source, svg } = icon.variants[name];
     const brand = icon.id.startsWith('brand:');
+    $('ui-notice').hidden = brand;
+    $('brand-notice').hidden = !brand;
     const target = $('specimens');
     target.replaceChildren();
     target.classList.toggle('brand', brand);

@@ -2,6 +2,13 @@
 
 [Browse the gallery](https://duskmoon-dev.github.io/design/icons/) · [UI artwork](../../icons/ui/) · [Product artwork](../../icons/brands/) · [Asset policy](../../icons/POLICY-DRAFT.md)
 
+## Artwork license
+
+[CC BY-NC-ND 4.0](../../icons/ui/LICENSE.md) applies to `ui:*` artwork,
+including the enable and disable icons. Product identities (`brand:*`) have
+[separate terms](../../icons/POLICY-DRAFT.md#product-identities). The editing
+instructions below are for maintainers and authorized contributors.
+
 ## Edit an icon
 
 Open [add.outline.svg](../../icons/ui/actions/add.outline.svg) in a vector editor
@@ -15,7 +22,9 @@ variants under `icons/ui/<category>/`. Register the ID, metadata path and
 variant names in [catalog.yaml](../../icons/catalog.yaml). The catalog records
 the design brief and demand history. Use the per-icon metadata for display labels.
 Each original belongs to one variant. A missing, reused or unreferenced SVG
-fails validation.
+fails validation. Preserve the two license and credit comments immediately
+inside each UI SVG. For new originals, use the add icon as a template and
+verify the credit against the contributor's provenance.
 
 Use a 24-unit viewBox for UI artwork. Keep the SVG flat, with explicit paint
 and presentation attributes. The standard outline uses currentColor and a
@@ -61,6 +70,12 @@ validates the original SVGs, metadata, semantic roles and migration aliases. It
 returns data in memory, including the SVG text and normalized geometry. It has
 no platform emitters and writes no files. The existing `generated/` tree belongs
 to theme and shared design tokens.
+
+Use `readCatalog(designRoot).uiArtworkLicense` for the SPDX identifier,
+license URL, credit and source of the UI icons. Include this notice in
+distribution files when generating code that omits SVG comments. Keep the
+artwork license separate from package code licenses. Check the
+[reuse terms](../../icons/ui/LICENSE.md#reuse) before distribution.
 
 | Repository | Generator | Owned outputs |
 | --- | --- | --- |

@@ -33,7 +33,11 @@ function source(name = 'sample') {
 function loaded(): any {
   return {
     schema:{path:'icons/schema.yaml',value:structuredClone(schema)},
-    catalog:{path:'icons/catalog.yaml',value:{schemaVersion:1,catalogVersion:'0.1.0-test',canonicalCount:1,icons:[{id:'ui:sample',phase:'P0',source:'icons/ui/test/sample.yaml',variants:['outline','solid']}]}},
+    catalog:{path:'icons/catalog.yaml',value:{
+      schemaVersion:1,catalogVersion:'0.1.0-test',canonicalCount:1,
+      uiArtworkLicense:{spdx:'CC-BY-NC-ND-4.0',url:'https://creativecommons.org/licenses/by-nc-nd/4.0/',credit:'Duskmoon test',source:'https://example.org/icons'},
+      icons:[{id:'ui:sample',phase:'P0',source:'icons/ui/test/sample.yaml',variants:['outline','solid']}],
+    }},
     definitions:[{path:'icons/ui/test/sample.yaml',value:source()}],
     roles:{path:'icons/roles.yaml',value:{schemaVersion:1,roles:[{role:'action.sample',target:'ui:sample',variant:'outline',direction:'mirror'}]}},
     migrations:[{path:'icons/migrations/legacy.yaml',value:{schemaVersion:1,family:'legacy',aliases:[{name:'sample-mark',target:'ui:sample',variant:'solid'}]}}],
@@ -60,6 +64,16 @@ function fixture(root: string, data = loaded()): void {
 function changeNode(data: any, node: unknown): void { data.definitions[0].value.variants.outline.nodes=[node]; }
 
 describe('source validation', () => {
+  test('records artwork credit in the source hash and rejects mismatched license links', () => {
+    const data = loaded();
+    const original = normalize(data);
+    data.catalog.value.uiArtworkLicense.credit = 'New credit';
+    const updated = normalize(data);
+    expect(updated.sourceHash).not.toBe(original.sourceHash);
+    expect(updated.contentHash).toBe(original.contentHash);
+    data.catalog.value.uiArtworkLicense.url = 'https://creativecommons.org/licenses/by/4.0/';
+    expect(() => normalize(data)).toThrow('CC BY-NC-ND 4.0');
+  });
   test('validates independent geometry and keeps UI and brand defaults distinct', () => {
     const data=loaded();
     const brand={...source('symbol'),id:'brand:symbol',phase:'brand',viewBox:[0,0,2048,1024],defaultVariant:'mark',variants:{mark:{style:{fill:'#CC8800'},nodes:[{tag:'rect',attrs:{x:10,y:10,width:100,height:100}}]}}};
@@ -142,12 +156,22 @@ describe('original SVG files', () => {
   test('exposes every original to the gallery and both generators without writing output', () => {
     const root = resolve(import.meta.dir, '../..');
     const { catalog, paths } = readSources(root);
+    const { spdx, credit, source, url } = catalog.uiArtworkLicense;
+    const license = readFileSync(join(root, 'icons/ui/LICENSE.md'), 'utf8');
+    for (const field of [spdx, credit, source, url]) expect(license).toContain(field);
     const seen = new Set<string>();
     for (const icon of catalog.icons) {
       for (const [name, variant] of Object.entries(icon.variants)) {
         const path = paths[icon.id][name];
         expect(seen.has(path)).toBe(false);
         expect(variant.svg).toBe(readFileSync(join(root, path), 'utf8'));
+        if (icon.id.startsWith('ui:')) {
+          expect(variant.svg).toContain('<!-- SPDX-License-Identifier: ' + spdx + ' -->');
+          expect(variant.svg).toContain('<!-- ' + [credit, source, url].join(' | ') + ' -->');
+        } else {
+          expect(variant.svg).not.toContain(spdx);
+          expect(variant.svg).not.toContain(url);
+        }
         seen.add(path);
       }
     }

@@ -81,10 +81,17 @@ function referenceOf(raw: unknown, context: string, definitions: ReadonlyMap<str
   if (direction !== 'none' && direction !== 'mirror') throw new Error(context + ': direction must be resolved to none or mirror');
   return { target: raw.target, variant: raw.variant, direction };
 }
-function validateCatalog(document: SourceDocument, definitions: readonly { source: string; icon: IconSource }[]): string {
+function validateCatalog(document: SourceDocument, definitions: readonly { source: string; icon: IconSource }[]) {
   const catalog = document.value;
   requireRecord(catalog, document.path);
   requireString(catalog.catalogVersion, document.path + '.catalogVersion');
+  requireRecord(catalog.uiArtworkLicense, document.path + '.uiArtworkLicense');
+  const { spdx, url, credit, source } = catalog.uiArtworkLicense;
+  if (spdx !== 'CC-BY-NC-ND-4.0' || url !== 'https://creativecommons.org/licenses/by-nc-nd/4.0/') {
+    throw new Error(document.path + ': expected CC BY-NC-ND 4.0 for UI artwork');
+  }
+  requireString(credit, document.path + '.uiArtworkLicense.credit');
+  requireString(source, document.path + '.uiArtworkLicense.source');
   if (!Array.isArray(catalog.icons)) throw new Error(document.path + ': icons must be an array');
   const byId = new Map(definitions.map(definition => [definition.icon.id, definition]));
   const seen = new Set<string>();
@@ -109,7 +116,7 @@ function validateCatalog(document: SourceDocument, definitions: readonly { sourc
     if (definition.icon.id.startsWith('ui:') && !seen.has(definition.icon.id)) throw new Error(document.path + ': uncatalogued UI icon ' + definition.icon.id);
   }
   if (catalog.canonicalCount !== undefined && catalog.canonicalCount !== catalog.icons.length) throw new Error(document.path + ': canonicalCount does not match entries');
-  return catalog.catalogVersion;
+  return { catalogVersion: catalog.catalogVersion, uiArtworkLicense: { spdx, url, credit, source } };
 }
 export function validateRepository(loaded: LoadedRepository): ValidatedRepository {
   const schema = schemaOf(loaded.schema);
@@ -128,7 +135,7 @@ export function validateRepository(loaded: LoadedRepository): ValidatedRepositor
   }
   if (!definitions.length && !errors.length) errors.push('No icon definitions found');
   if (errors.length) throw new Error(errors.join('\n'));
-  const catalogVersion = validateCatalog(loaded.catalog, definitions);
+  const catalog = validateCatalog(loaded.catalog, definitions);
   const aliases: Record<string, AliasReference> = {};
   const roles: Record<string, AliasReference> = {};
   if (loaded.roles) {
@@ -162,5 +169,5 @@ export function validateRepository(loaded: LoadedRepository): ValidatedRepositor
   for (const profile of loaded.brandProfiles) {
     if (!isRecord(profile.value) || profile.value.documentType !== 'brand-profile') throw new Error(profile.path + ': invalid brand profile');
   }
-  return { schema, catalogVersion, definitions, aliases, roles, brandProfiles: loaded.brandProfiles };
+  return { schema, ...catalog, definitions, aliases, roles, brandProfiles: loaded.brandProfiles };
 }

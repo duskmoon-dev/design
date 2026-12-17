@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+  <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
+  <!-- Duskmoon design / OpenAI | https://github.com/duskmoon-dev/design/tree/main/icons/ui | https://creativecommons.org/licenses/by-nc-nd/4.0/ -->
   <path d="M 4 3 H 20 Q 22 3 22 5 V 9 Q 22 11 20 11 H 4 Q 2 11 2 9 V 5 Q 2 3 4 3 Z M 5.4 7 A 1.1 1.1 0 1 0 7.6 7 A 1.1 1.1 0 1 0 5.4 7 Z M 10 6 H 18 V 8 H 10 Z" fill-rule="evenodd"/>
   <path d="M 4 13 H 20 Q 22 13 22 15 V 19 Q 22 21 20 21 H 4 Q 2 21 2 19 V 15 Q 2 13 4 13 Z M 5.4 17 A 1.1 1.1 0 1 0 7.6 17 A 1.1 1.1 0 1 0 5.4 17 Z M 10 16 H 18 V 18 H 10 Z" fill-rule="evenodd"/>
 </svg>
