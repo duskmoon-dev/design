@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:mail-add
+category: chat_media
+labels:
+  en: mail add
+  zh-CN: 添加邮件账户
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A closed-envelope flap and a reserved plus mark indicate adding a mail account.
+variants:
+  outline: mail-add.outline.svg

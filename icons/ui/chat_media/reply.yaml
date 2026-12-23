@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:reply
+category: chat_media
+labels:
+  en: reply
+  zh-CN: 回复
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: One arrow curls back toward a single recipient.
+variants:
+  outline: reply.outline.svg

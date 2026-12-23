@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:address-book
+category: security_people
+labels:
+  en: address book
+  zh-CN: 通讯录
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Binding tabs and a portrait distinguish a contact book from a reading book.
+variants:
+  outline: address-book.outline.svg

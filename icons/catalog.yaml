@@ -3,10 +3,10 @@ schemaVersion: 1
 catalogVersion: 0.1.0-draft
 asOf: '2026-12-23'
 status: draft
-canonicalCount: 256
+canonicalCount: 268
 phaseCounts:
   P0: 157
-  P1: 99
+  P1: 111
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -2398,6 +2398,126 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:mail
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P1
+  labels:
+    zh-CN: 邮件
+    en: mail
+  brief: 闭合的信封以宽阔的折角表示邮件或电子邮箱。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/chat_media/mail.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:mail-open
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P1
+  labels:
+    zh-CN: 已读邮件
+    en: mail open
+  brief: 抬起的封口与下方折面表示已经打开的邮件。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/chat_media/mail-open.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:mail-stack
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P1
+  labels:
+    zh-CN: 邮件集合
+    en: mail stack
+  brief: 错开的两层信封轮廓表示多封邮件。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/chat_media/mail-stack.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:mail-add
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P1
+  labels:
+    zh-CN: 添加邮件账户
+    en: mail add
+  brief: 信封右下角的加号表示添加邮件账户。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/chat_media/mail-add.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:mail-draft
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P1
+  labels:
+    zh-CN: 邮件草稿
+    en: mail draft
+  brief: 信封前的铅笔表示尚在撰写的草稿。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/chat_media/mail-draft.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:reply
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P1
+  labels:
+    zh-CN: 回复
+    en: reply
+  brief: 单个向左弯回的箭头表示回复发件人。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/chat_media/reply.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:reply-all
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P1
+  labels:
+    zh-CN: 全部回复
+    en: reply all
+  brief: 弯回的箭杆配以双箭头，表示回复全部收件人。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/chat_media/reply-all.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:forward
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P1
+  labels:
+    zh-CN: 转发
+    en: forward
+  brief: 向右弯出的箭头表示转发邮件。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/chat_media/forward.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:send
   category: chat_media
   categoryLabel: 对话、输入与媒体
@@ -2557,6 +2677,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/chat_media/volume-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:phone
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P1
+  labels:
+    zh-CN: 电话
+    en: phone
+  brief: 弯曲手柄两端的听筒和话筒表示电话。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/chat_media/phone.yaml
   variants:
   - outline
   rtl: none
@@ -3332,6 +3467,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:cloud-sync
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 云同步
+    en: cloud sync
+  brief: 云朵下方的往返箭头表示与云端同步。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/infra/cloud-sync.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:database
   category: infra
   categoryLabel: 服务与连接
@@ -3728,6 +3878,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:address-book
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 通讯录
+    en: address book
+  brief: 带有装订环和人像的册子表示通讯录。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/security_people/address-book.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:users
   category: security_people
   categoryLabel: 身份与凭据
@@ -3755,6 +3920,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/security_people/user-add.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:user-search
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 查找联系人
+    en: user search
+  brief: 人像旁的放大镜表示查找联系人。
+  status: draft
+  demandBasis: duskmoon-dev/design#10
+  relatedSourceNames: []
+  source: icons/ui/security_people/user-search.yaml
   variants:
   - outline
   rtl: none

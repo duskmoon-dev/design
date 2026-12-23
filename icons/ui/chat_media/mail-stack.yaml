@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:mail-stack
+category: chat_media
+labels:
+  en: mail stack
+  zh-CN: 邮件集合
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An offset second envelope gives a message collection a visibly layered edge.
+variants:
+  outline: mail-stack.outline.svg

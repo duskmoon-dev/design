@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:mail-open
+category: chat_media
+labels:
+  en: mail open
+  zh-CN: 已读邮件
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A raised envelope flap and folded front suggest a message that has been opened.
+variants:
+  outline: mail-open.outline.svg

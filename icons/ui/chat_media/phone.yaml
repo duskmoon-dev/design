@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:phone
+category: chat_media
+labels:
+  en: phone
+  zh-CN: 电话
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two broad earpieces frame the curved handle of a telephone receiver.
+variants:
+  outline: phone.outline.svg

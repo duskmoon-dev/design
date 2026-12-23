@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:reply-all
+category: chat_media
+labels:
+  en: reply all
+  zh-CN: 全部回复
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two spaced arrowheads share a return curve to show the full recipient list.
+variants:
+  outline: reply-all.outline.svg

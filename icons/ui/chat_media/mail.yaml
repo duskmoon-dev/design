@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:mail
+category: chat_media
+labels:
+  en: mail
+  zh-CN: 邮件
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A closed envelope with a broad folded flap marks a message or email address.
+variants:
+  outline: mail.outline.svg

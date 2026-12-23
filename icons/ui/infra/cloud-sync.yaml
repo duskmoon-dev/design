@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:cloud-sync
+category: infra
+labels:
+  en: cloud sync
+  zh-CN: 云同步
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Opposing arrows below a cloud contour mark synchronization with a cloud service.
+variants:
+  outline: cloud-sync.outline.svg

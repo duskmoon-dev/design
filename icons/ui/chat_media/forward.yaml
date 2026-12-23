@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:forward
+category: chat_media
+labels:
+  en: forward
+  zh-CN: 转发
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A curved arrow turns outward to indicate forwarding a message.
+variants:
+  outline: forward.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:user-search
+category: security_people
+labels:
+  en: user search
+  zh-CN: 查找联系人
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A magnifier sits beside a portrait to identify a search for people.
+variants:
+  outline: user-search.outline.svg

@@ -50,6 +50,20 @@ keep the same orientation in RTL. The corresponding `ui:enable` and
 `ui:disable` originals also have solid variants. Keep the label explicit,
 including for an icon-only button. Use the playback icons only for playback.
 
+### Mail and provider choices
+
+Use `ui:mail` for a closed envelope and `ui:mail-open` for an opened one.
+When the button changes read state, label the action “Mark as unread” or
+“Mark as read”. Give the adjacent `ui:reply`, `ui:reply-all` and `ui:forward`
+buttons their own accessible names. The double arrowhead identifies Reply all.
+
+For Gmail, Microsoft 365 and iCloud, show the provider name as visible text.
+Pair it with `ui:mail` for email, `ui:mail-add` for adding an account or
+`ui:cloud-sync` for synchronization. These symbols describe the task. The
+catalog supplies no approved provider logos. The [UI artwork license](../../icons/ui/LICENSE.md)
+grants no rights to provider identities or trademarks. See the
+[brand policy](../../icons/POLICY-DRAFT.md#product-identities).
+
 ## Review the artwork
 
 Install dependencies with `bun install --frozen-lockfile`, then run `bun run check`

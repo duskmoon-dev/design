@@ -161,6 +161,8 @@ describe('original SVG files', () => {
       'agent-off', 'shield-alert', 'swap-horizontal',
       'folder-settings', 'folder-edit', 'folder-code', 'folder-warning',
       'git-branch-remove', 'chat-off', 'restart', 'form-input',
+      'mail', 'mail-open', 'mail-stack', 'mail-add', 'mail-draft',
+      'reply', 'reply-all', 'forward', 'address-book', 'user-search', 'phone', 'cloud-sync',
     ];
     const drawings = new Set<string>();
     for (const name of names) {

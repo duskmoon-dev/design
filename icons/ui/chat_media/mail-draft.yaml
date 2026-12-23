@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:mail-draft
+category: chat_media
+labels:
+  en: mail draft
+  zh-CN: 邮件草稿
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A pencil in front of an envelope marks a message still being written.
+variants:
+  outline: mail-draft.outline.svg
