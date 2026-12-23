@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:git-pull-request
+category: agent_dev
+labels:
+  en: git pull request
+  zh-CN: 拉取请求
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A pending branch curves back toward the base lane, with an arrow and a visible gap before the base node.
+variants:
+  outline: git-pull-request.outline.svg

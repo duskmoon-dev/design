@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:git-submodule
+category: agent_dev
+labels:
+  en: git submodule
+  zh-CN: Git 子模块
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A smaller revision panel sits over a parent panel, with one pinned revision on the smaller panel.
+variants:
+  outline: git-submodule.outline.svg

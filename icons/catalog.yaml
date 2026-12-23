@@ -3,10 +3,10 @@ schemaVersion: 1
 catalogVersion: 0.1.0-draft
 asOf: '2026-12-23'
 status: draft
-canonicalCount: 268
+canonicalCount: 275
 phaseCounts:
   P0: 157
-  P1: 111
+  P1: 118
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -973,6 +973,21 @@ icons:
   - material:download
   - scoped-default:chat action text glyphs
   source: icons/ui/actions/download.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:import
+  category: actions
+  categoryLabel: 通用操作
+  phase: P1
+  labels:
+    zh-CN: 导入
+    en: import
+  brief: 斜向箭头穿过容器的开口，表示将外部数据导入。
+  status: draft
+  demandBasis: duskmoon-dev/design#11
+  relatedSourceNames: []
+  source: icons/ui/actions/import.yaml
   variants:
   - outline
   rtl: none
@@ -2096,6 +2111,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/files/file-diff.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-symlink
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 符号链接文件
+    en: file symlink
+  brief: 折角文件内的转向箭头表示指向其他路径的符号链接。
+  status: draft
+  demandBasis: duskmoon-dev/design#11
+  relatedSourceNames: []
+  source: icons/ui/files/file-symlink.yaml
   variants:
   - outline
   rtl: none
@@ -3244,6 +3274,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:git-repository
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: Git 仓库
+    en: git repository
+  brief: 带书脊的封面上标出提交节点，表示 Git 仓库。
+  status: draft
+  demandBasis: duskmoon-dev/design#11
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/git-repository.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:git-branch
   category: agent_dev
   categoryLabel: Agent 与开发
@@ -3302,6 +3347,51 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/agent_dev/git-merge.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:git-pull-request
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 拉取请求
+    en: git pull request
+  brief: 分支箭头朝向主干并保留间隙，表示尚未合并的拉取请求。
+  status: draft
+  demandBasis: duskmoon-dev/design#11
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/git-pull-request.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:git-issue
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 议题
+    en: git issue
+  brief: 带有感叹号的讨论框表示待跟踪的需求或问题。
+  status: draft
+  demandBasis: duskmoon-dev/design#11
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/git-issue.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:git-submodule
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: Git 子模块
+    en: git submodule
+  brief: 前后叠放的仓库面板在前景标出固定的提交节点，表示子模块。
+  status: draft
+  demandBasis: duskmoon-dev/design#11
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/git-submodule.yaml
   variants:
   - outline
   rtl: none
@@ -3890,6 +3980,21 @@ icons:
   demandBasis: duskmoon-dev/design#10
   relatedSourceNames: []
   source: icons/ui/security_people/address-book.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:organization
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 组织
+    en: organization
+  brief: 阶梯形办公楼以两翼和中央入口表示组织。
+  status: draft
+  demandBasis: duskmoon-dev/design#11
+  relatedSourceNames: []
+  source: icons/ui/security_people/organization.yaml
   variants:
   - outline
   rtl: none

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-symlink
+category: files
+labels:
+  en: file symlink
+  zh-CN: 符号链接文件
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A bent shortcut arrow sits inside a folded sheet to mark a file that points elsewhere.
+variants:
+  outline: file-symlink.outline.svg

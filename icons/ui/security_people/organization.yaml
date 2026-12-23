@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:organization
+category: security_people
+labels:
+  en: organization
+  zh-CN: 组织
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A stepped office building with two wings and a central entrance represents an organization.
+variants:
+  outline: organization.outline.svg

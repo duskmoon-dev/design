@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:git-repository
+category: agent_dev
+labels:
+  en: git repository
+  zh-CN: Git 仓库
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A closed repository ledger has a spine and a single revision node on the cover.
+variants:
+  outline: git-repository.outline.svg

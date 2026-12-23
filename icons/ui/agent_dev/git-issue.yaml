@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:git-issue
+category: agent_dev
+labels:
+  en: git issue
+  zh-CN: 议题
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A discussion card with a short tail and an exclamation point marks a tracked issue.
+variants:
+  outline: git-issue.outline.svg

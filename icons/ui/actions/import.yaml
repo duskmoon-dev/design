@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:import
+category: actions
+labels:
+  en: import
+  zh-CN: 导入
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A diagonal arrow crosses the open corner of a receiving box to indicate bringing data in.
+variants:
+  outline: import.outline.svg
