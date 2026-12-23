@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:flame
+category: theme
+labels:
+  en: flame
+  zh-CN: 火焰
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A tall curling tip and a smaller inner flame convey heating or a warmer light.
+variants:
+  outline: flame.outline.svg

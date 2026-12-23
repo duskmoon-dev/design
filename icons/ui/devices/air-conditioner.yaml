@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:air-conditioner
+category: devices
+labels:
+  en: air conditioner
+  zh-CN: 空调
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A horizontal wall unit with a lower vent sends three streams of air into the room.
+variants:
+  outline: air-conditioner.outline.svg

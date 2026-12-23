@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:fan
+category: devices
+labels:
+  en: fan
+  zh-CN: 风扇
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three broad curved blades meet a circular hub for fan-only air circulation.
+variants:
+  outline: fan.outline.svg

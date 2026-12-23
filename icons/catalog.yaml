@@ -3,10 +3,10 @@ schemaVersion: 1
 catalogVersion: 0.1.0-draft
 asOf: '2026-12-23'
 status: draft
-canonicalCount: 275
+canonicalCount: 280
 phaseCounts:
   P0: 157
-  P1: 118
+  P1: 123
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -2973,6 +2973,51 @@ icons:
   - outline
   - solid
   rtl: none
+- id: ui:snowflake
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P1
+  labels:
+    zh-CN: 雪花
+    en: snowflake
+  brief: 六条对称伸展的冰晶分枝表示制冷模式。
+  status: draft
+  demandBasis: duskmoon-dev/design#12
+  relatedSourceNames: []
+  source: icons/ui/theme/snowflake.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:flame
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P1
+  labels:
+    zh-CN: 火焰
+    en: flame
+  brief: 高低两簇火焰表示制热或调暖灯光。
+  status: draft
+  demandBasis: duskmoon-dev/design#12
+  relatedSourceNames: []
+  source: icons/ui/theme/flame.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:humidity
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P1
+  labels:
+    zh-CN: 湿度
+    en: humidity
+  brief: 尖顶水滴内留一道反光，表示湿度或除湿模式。
+  status: draft
+  demandBasis: duskmoon-dev/design#12
+  relatedSourceNames: []
+  source: icons/ui/theme/humidity.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:palette
   category: theme
   categoryLabel: 主题与时间
@@ -3950,6 +3995,36 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/devices/hard-drive.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:air-conditioner
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 空调
+    en: air conditioner
+  brief: 壁挂式空调的下沿有一道出风口，三股气流向下散开。
+  status: draft
+  demandBasis: duskmoon-dev/design#12
+  relatedSourceNames: []
+  source: icons/ui/devices/air-conditioner.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:fan
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 风扇
+    en: fan
+  brief: 三片弯曲的扇叶围绕圆形轴心，表示单独送风。
+  status: draft
+  demandBasis: duskmoon-dev/design#12
+  relatedSourceNames: []
+  source: icons/ui/devices/fan.yaml
   variants:
   - outline
   rtl: none

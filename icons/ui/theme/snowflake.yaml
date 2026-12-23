@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:snowflake
+category: theme
+labels:
+  en: snowflake
+  zh-CN: 雪花
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Six symmetrical arms end in short paired branches to indicate cooling.
+variants:
+  outline: snowflake.outline.svg
