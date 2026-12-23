@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:database-off
+category: infra
+labels:
+  en: database off
+  zh-CN: 数据库不可用
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A slash separates the visible portions of a database cylinder and its middle seam.
+variants:
+  outline: database-off.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:database-clock
+category: infra
+labels:
+  en: database clock
+  zh-CN: 数据库时间记录
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A clock with two hands sits beside the lower edge of a database cylinder to mark the age of stored data.
+variants:
+  outline: database-clock.outline.svg

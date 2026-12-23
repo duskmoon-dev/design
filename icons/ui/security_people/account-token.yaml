@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:account-token
+category: security_people
+labels:
+  en: account token
+  zh-CN: 账户令牌
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A portrait sits beside a clipped credential token with a small keyhole.
+variants:
+  outline: account-token.outline.svg

@@ -167,6 +167,8 @@ describe('original SVG files', () => {
       'file-symlink', 'organization', 'import',
       'air-conditioner', 'snowflake', 'flame', 'humidity', 'fan',
       'bucket', 'folder-up',
+      'ethernet', 'monitor-eye', 'process-tree', 'radar', 'folder-network', 'server-off',
+      'database-off', 'database-clock', 'database-export', 'calendar-sync', 'account-token',
     ];
     const drawings = new Set<string>();
     for (const name of names) {

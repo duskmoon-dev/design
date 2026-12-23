@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+  <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
+  <!-- Duskmoon design / OpenAI | https://github.com/duskmoon-dev/design/tree/main/icons/ui | https://creativecommons.org/licenses/by-nc-nd/4.0/ -->
+  <rect x="7.5" y="3" width="9" height="5.5" rx="1.3"/>
+  <path d="M 12 8.5 V 12.25 M 5.75 16 V 14.25 Q 5.75 12.25 7.75 12.25 H 16.25 Q 18.25 12.25 18.25 14.25 V 16"/>
+  <rect x="2.5" y="16" width="6.5" height="5.5" rx="1.3"/>
+  <rect x="15" y="16" width="6.5" height="5.5" rx="1.3"/>
+</svg>

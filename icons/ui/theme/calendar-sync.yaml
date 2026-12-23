@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:calendar-sync
+category: theme
+labels:
+  en: calendar sync
+  zh-CN: 日程同步
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Opposing arrows below the binding of a calendar represent scheduled synchronization.
+variants:
+  outline: calendar-sync.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:database-export
+category: infra
+labels:
+  en: database export
+  zh-CN: 导出数据库
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A rightward arrow leaves an opening in the side of a database cylinder.
+variants:
+  outline: database-export.outline.svg

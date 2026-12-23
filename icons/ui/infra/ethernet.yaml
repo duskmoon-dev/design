@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:ethernet
+category: infra
+labels:
+  en: ethernet
+  zh-CN: 以太网端口
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three contact bars and the stepped latch opening distinguish a wired Ethernet port.
+variants:
+  outline: ethernet.outline.svg

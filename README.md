@@ -42,7 +42,7 @@ These DuskMoon projects use this design token package:
 
 ## Original icons
 
-The catalog contains **282 UI identities / 317 variants**, plus **eight
+The catalog contains **293 UI identities / 328 variants**, plus **eight
 product brand profiles** with separate mark, wordmark and lockup definitions.
 All geometry is independently constructed; vendor icon names are retained only
 as explicit, bounded migration keys. Draft status does not represent publication

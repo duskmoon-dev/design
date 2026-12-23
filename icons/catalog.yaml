@@ -3,10 +3,10 @@ schemaVersion: 1
 catalogVersion: 0.1.0-draft
 asOf: '2026-12-23'
 status: draft
-canonicalCount: 282
+canonicalCount: 293
 phaseCounts:
   P0: 157
-  P1: 125
+  P1: 136
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -2254,6 +2254,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:folder-network
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 网络文件夹
+    en: folder network
+  brief: 文件夹中的分叉线连接两个节点，表示网络共享目录。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/files/folder-network.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:attachment
   category: files
   categoryLabel: 文件与知识
@@ -3067,6 +3082,21 @@ icons:
   - outline
   - solid
   rtl: none
+- id: ui:calendar-sync
+  category: theme
+  categoryLabel: 主题与时间
+  phase: P1
+  labels:
+    zh-CN: 日程同步
+    en: calendar sync
+  brief: 日历内的双向箭头表示按计划同步。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/theme/calendar-sync.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:calendar-range
   category: theme
   categoryLabel: 主题与时间
@@ -3334,6 +3364,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:process-tree
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 进程树
+    en: process tree
+  brief: 上方的监督进程通过分叉线连接两个子进程。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/process-tree.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:git-repository
   category: agent_dev
   categoryLabel: Agent 与开发
@@ -3551,6 +3596,21 @@ icons:
   - outline
   - solid
   rtl: none
+- id: ui:server-off
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 服务器不可用
+    en: server off
+  brief: 斜线穿过两层机架，表示没有可用服务器。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/infra/server-off.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:server-network
   category: infra
   categoryLabel: 服务与连接
@@ -3662,6 +3722,51 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:database-off
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 数据库不可用
+    en: database off
+  brief: 斜线切断圆柱形数据库的轮廓，表示数据不可用。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/infra/database-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:database-clock
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 数据库时间记录
+    en: database clock
+  brief: 数据库右下方的时钟提示缓存数据的记录时间。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/infra/database-clock.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:database-export
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 导出数据库
+    en: database export
+  brief: 箭头从数据库右侧向外伸出，表示导出存储的数据。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/infra/database-export.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:network
   category: infra
   categoryLabel: 服务与连接
@@ -3689,6 +3794,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/infra/globe.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:ethernet
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 以太网端口
+    en: ethernet
+  brief: 有触点和卡扣凹槽的网线接口表示有线以太网。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/infra/ethernet.yaml
   variants:
   - outline
   rtl: none
@@ -3872,6 +3992,21 @@ icons:
   relatedSourceNames:
   - material:computer
   source: icons/ui/devices/monitor.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:monitor-eye
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 监视屏幕
+    en: monitor eye
+  brief: 显示器内的眼睛表示实时监视服务或流量。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/devices/monitor-eye.yaml
   variants:
   - outline
   rtl: none
@@ -4176,6 +4311,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/security_people/user-voice.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:account-token
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 账户令牌
+    en: account token
+  brief: 人像旁带钥匙孔的令牌表示关联到账户的凭据。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/security_people/account-token.yaml
   variants:
   - outline
   rtl: none
@@ -4484,6 +4634,21 @@ icons:
   relatedSourceNames:
   - mdi:heart-pulse
   source: icons/ui/ops_analytics/activity.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:radar
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 雷达扫描
+    en: radar
+  brief: 圆形雷达中的扫线、内弧和信号点表示发现附近的服务。
+  status: draft
+  demandBasis: duskmoon-dev/design#14
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/radar.yaml
   variants:
   - outline
   rtl: none

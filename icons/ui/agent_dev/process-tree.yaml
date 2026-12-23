@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:process-tree
+category: agent_dev
+labels:
+  en: process tree
+  zh-CN: 进程树
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A wide supervisor block forks into two child process blocks on the level below.
+variants:
+  outline: process-tree.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:radar
+category: ops_analytics
+labels:
+  en: radar
+  zh-CN: 雷达扫描
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A sweep line leaves the center of a circular radar display beside an inner return arc and one detected signal.
+variants:
+  outline: radar.outline.svg

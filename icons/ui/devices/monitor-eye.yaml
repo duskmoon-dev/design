@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:monitor-eye
+category: devices
+labels:
+  en: monitor eye
+  zh-CN: 监视屏幕
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An eye centered in a monitor screen represents watching live service activity.
+variants:
+  outline: monitor-eye.outline.svg
