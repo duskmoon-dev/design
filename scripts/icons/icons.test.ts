@@ -153,6 +153,25 @@ describe('source validation', () => {
 });
 
 describe('original SVG files', () => {
+  test('application icons resolve directly to distinct current-color outlines', () => {
+    const { icons } = readCatalog(resolve(import.meta.dir, '../..'));
+    const byId = new Map(icons.map(icon => [icon.id, icon]));
+    const names = [
+      'target', 'lightbulb',
+    ];
+    const drawings = new Set<string>();
+    for (const name of names) {
+      const id = 'ui:' + name;
+      const icon = byId.get(id);
+      expect(icon?.defaultVariant, id).toBe('outline');
+      const { style, nodes } = icon!.variants.outline;
+      expect(style.stroke, id).toBe('currentColor');
+      const geometry = JSON.stringify(nodes);
+      expect(drawings.has(geometry), id).toBe(false);
+      drawings.add(geometry);
+    }
+  });
+
   test('exposes every original to the gallery and both generators without writing output', () => {
     const root = resolve(import.meta.dir, '../..');
     const { catalog, paths } = readSources(root);

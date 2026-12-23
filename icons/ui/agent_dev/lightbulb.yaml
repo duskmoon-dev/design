@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:lightbulb
+category: agent_dev
+labels:
+  en: lightbulb
+  zh-CN: 灯泡
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A forked filament inside a rounded bulb with a short separate base suggests an idea or plan.
+variants:
+  outline: lightbulb.outline.svg

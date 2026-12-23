@@ -1,12 +1,12 @@
 documentType: icon-catalog
 schemaVersion: 1
 catalogVersion: 0.1.0-draft
-asOf: '2026-12-16'
+asOf: '2026-12-23'
 status: draft
-canonicalCount: 243
+canonicalCount: 245
 phaseCounts:
   P0: 157
-  P1: 86
+  P1: 88
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -2797,6 +2797,36 @@ icons:
   relatedSourceNames:
   - mdi:brain
   source: icons/ui/agent_dev/brain.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:target
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 目标
+    en: target
+  brief: 同心双环围绕实心靶心，表示持续追踪的目标。
+  status: draft
+  demandBasis: duskmoon-dev/design#7
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/target.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:lightbulb
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 灯泡
+    en: lightbulb
+  brief: 圆形灯泡中分叉的灯丝与短灯座表示构思和计划。
+  status: draft
+  demandBasis: duskmoon-dev/design#7
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/lightbulb.yaml
   variants:
   - outline
   rtl: none

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:target
+category: agent_dev
+labels:
+  en: target
+  zh-CN: 目标
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two evenly spaced rings draw the eye to a solid center for a persistent goal.
+variants:
+  outline: target.outline.svg
