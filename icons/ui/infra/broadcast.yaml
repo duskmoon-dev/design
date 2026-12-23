@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:broadcast
+category: infra
+labels:
+  en: broadcast
+  zh-CN: 广播
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Paired signal waves radiate from a central source to show sending a broadcast.
+variants:
+  outline: broadcast.outline.svg

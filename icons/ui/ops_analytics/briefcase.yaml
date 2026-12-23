@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:briefcase
+category: ops_analytics
+labels:
+  en: briefcase
+  zh-CN: 公文包
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A short handle and central clasp mark a work or jobs area.
+variants:
+  outline: briefcase.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:git-fork
+category: agent_dev
+labels:
+  en: git fork
+  zh-CN: 仓库派生
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: One parent node feeds two outward branches to show a repository fork.
+variants:
+  outline: git-fork.outline.svg

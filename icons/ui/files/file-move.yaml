@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-move
+category: files
+labels:
+  en: file move
+  zh-CN: 移动文件
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A right-pointing arrow exits the lower corner of a folded page to mark moving a file.
+variants:
+  outline: file-move.outline.svg

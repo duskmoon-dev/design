@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:rename
+category: actions
+labels:
+  en: rename
+  zh-CN: 重命名
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A text caret in a filename field marks changing its name.
+variants:
+  outline: rename.outline.svg

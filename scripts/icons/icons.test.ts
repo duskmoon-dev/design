@@ -171,6 +171,9 @@ describe('original SVG files', () => {
       'database-off', 'database-clock', 'database-export', 'calendar-sync', 'account-token',
       'lock-alert', 'key-add', 'key-rotate', 'key-revoke', 'vpn',
       'server-add', 'shield-add', 'branch-add', 'file-edit',
+      'rename', 'file-move', 'select-all', 'row-density', 'file-markdown', 'file-archive',
+      'file-json', 'password-reset', 'shield-off', 'file-add', 'edit-off', 'git-fork',
+      'broadcast', 'cookie', 'briefcase',
     ];
     const drawings = new Set<string>();
     for (const name of names) {

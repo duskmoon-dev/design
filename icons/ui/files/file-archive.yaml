@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-archive
+category: files
+labels:
+  en: file archive
+  zh-CN: 压缩文件
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Alternating zipper teeth and a pull mark a compressed archive.
+variants:
+  outline: file-archive.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:select-all
+category: selection
+labels:
+  en: select all
+  zh-CN: 全选
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Four corners surround a checkmark to show selection across the entire view.
+variants:
+  outline: select-all.outline.svg

@@ -59,10 +59,14 @@ buttons their own accessible names. The double arrowhead identifies Reply all.
 
 For Gmail, Microsoft 365 and iCloud, show the provider name as visible text.
 Pair it with `ui:mail` for email, `ui:mail-add` for adding an account or
-`ui:cloud-sync` for synchronization. These symbols describe the task. The
-catalog supplies no approved provider logos. The [UI artwork license](../../icons/ui/LICENSE.md)
-grants no rights to provider identities or trademarks. See the
-[brand policy](../../icons/POLICY-DRAFT.md#product-identities).
+`ui:cloud-sync` for synchronization. For a GitHub link, use `ui:git-repository`
+for a repository or `ui:external-link` for a profile. Pair `ui:sign-in` with
+“Sign in with Google” or “Sign in with Apple” where provider rules allow.
+
+These symbols describe the task. The catalog supplies no approved provider
+logos. The [UI artwork license](../../icons/ui/LICENSE.md) grants no rights to
+provider identities or trademarks. Follow the provider’s branding requirements
+and the [brand policy](../../icons/POLICY-DRAFT.md#product-identities).
 
 ## Review the artwork
 

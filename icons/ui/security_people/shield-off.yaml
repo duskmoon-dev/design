@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:shield-off
+category: security_people
+labels:
+  en: shield off
+  zh-CN: 防护已关闭
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A diagonal slash interrupts the shield outline to mark disabled account protection.
+variants:
+  outline: shield-off.outline.svg

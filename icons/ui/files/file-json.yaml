@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:file-json
+category: files
+labels:
+  en: file json
+  zh-CN: JSON 文件
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Paired curly braces distinguish JSON from other source files.
+variants:
+  outline: file-json.outline.svg

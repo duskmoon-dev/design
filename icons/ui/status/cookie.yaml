@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:cookie
+category: status
+labels:
+  en: cookie
+  zh-CN: Cookie
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A round cookie with a bitten edge and three chips identifies cookie settings.
+variants:
+  outline: cookie.outline.svg

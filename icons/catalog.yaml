@@ -3,10 +3,10 @@ schemaVersion: 1
 catalogVersion: 0.1.0-draft
 asOf: '2026-12-23'
 status: draft
-canonicalCount: 302
+canonicalCount: 317
 phaseCounts:
   P0: 157
-  P1: 145
+  P1: 160
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -717,6 +717,36 @@ icons:
   - outline
   - solid
   rtl: none
+- id: ui:rename
+  category: actions
+  categoryLabel: 通用操作
+  phase: P1
+  labels:
+    zh-CN: 重命名
+    en: rename
+  brief: 文件名框内的插入光标表示修改名称。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/actions/rename.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:edit-off
+  category: actions
+  categoryLabel: 通用操作
+  phase: P1
+  labels:
+    zh-CN: 不可编辑
+    en: edit off
+  brief: 斜线穿过铅笔表示暂无可编辑的内容。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/actions/edit-off.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:save
   category: actions
   categoryLabel: 通用操作
@@ -1405,6 +1435,21 @@ icons:
   - outline
   - solid
   rtl: none
+- id: ui:cookie
+  category: status
+  categoryLabel: 状态与反馈
+  phase: P1
+  labels:
+    zh-CN: Cookie
+    en: cookie
+  brief: 带有缺口和巧克力碎片的圆饼干表示 Cookie 设置。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/status/cookie.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:inbox
   category: status
   categoryLabel: 状态与反馈
@@ -1513,6 +1558,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:select-all
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P1
+  labels:
+    zh-CN: 全选
+    en: select all
+  brief: 四个角框包围一个勾，表示选中当前视图内的所有项目。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/selection/select-all.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:radio-checked
   category: selection
   categoryLabel: 选择、列表与表格
@@ -1541,6 +1601,21 @@ icons:
   relatedSourceNames:
   - mdi:format-list-bulleted
   source: icons/ui/selection/list.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:row-density
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P1
+  labels:
+    zh-CN: 行密度
+    en: row density
+  brief: 三条横线旁的相向折角表示压缩行距。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/selection/row-density.yaml
   variants:
   - outline
   rtl: none
@@ -2006,6 +2081,21 @@ icons:
   - outline
   - solid
   rtl: none
+- id: ui:file-add
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 新建文件
+    en: file add
+  brief: 折角文件旁的加号表示新建文档或文章。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/files/file-add.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:file-text
   category: files
   categoryLabel: 文件与知识
@@ -2099,6 +2189,51 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:file-markdown
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: Markdown 文件
+    en: file markdown
+  brief: 折角文件中的字母 M 和向下箭头表示 Markdown 文档。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/files/file-markdown.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-archive
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 压缩文件
+    en: file archive
+  brief: 交错的拉链齿和拉环表示压缩文件。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/files/file-archive.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-json
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: JSON 文件
+    en: file json
+  brief: 折角文件内的一对花括号表示 JSON 文档。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/files/file-json.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:file-diff
   category: files
   categoryLabel: 文件与知识
@@ -2126,6 +2261,21 @@ icons:
   demandBasis: duskmoon-dev/design#15
   relatedSourceNames: []
   source: icons/ui/files/file-edit.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:file-move
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 移动文件
+    en: file move
+  brief: 向右的箭头从折角文件底部移出，表示移动文件。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/files/file-move.yaml
   variants:
   - outline
   rtl: none
@@ -3455,6 +3605,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:git-fork
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 仓库派生
+    en: git fork
+  brief: 一个源节点连接两个独立节点，表示从原仓库派生新仓库。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/git-fork.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:git-commit
   category: agent_dev
   categoryLabel: Agent 与开发
@@ -3884,6 +4049,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/infra/wifi-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:broadcast
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 广播
+    en: broadcast
+  brief: 两组信号波从中心点向外发散，表示广播消息。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/infra/broadcast.yaml
   variants:
   - outline
   rtl: none
@@ -4467,6 +4647,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:password-reset
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 重置密码
+    en: password reset
+  brief: 密码框下方的回转箭头表示重置密码。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/security_people/password-reset.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:lock
   category: security_people
   categoryLabel: 身份与凭据
@@ -4570,6 +4765,21 @@ icons:
   demandBasis: duskmoon-dev/design#15
   relatedSourceNames: []
   source: icons/ui/security_people/shield-add.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:shield-off
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 防护已关闭
+    en: shield off
+  brief: 斜线穿过盾牌，表示账户保护已关闭。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/security_people/shield-off.yaml
   variants:
   - outline
   rtl: none
@@ -4814,6 +5024,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/ops_analytics/bug.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:briefcase
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 公文包
+    en: briefcase
+  brief: 带提手和搭扣的公文包表示工作任务。
+  status: draft
+  demandBasis: duskmoon-dev/design#16
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/briefcase.yaml
   variants:
   - outline
   rtl: none

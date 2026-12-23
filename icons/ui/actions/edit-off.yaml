@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:edit-off
+category: actions
+labels:
+  en: edit off
+  zh-CN: 不可编辑
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A slash crosses a broken pencil silhouette to indicate that editing is unavailable.
+variants:
+  outline: edit-off.outline.svg

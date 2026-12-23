@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:row-density
+category: selection
+labels:
+  en: row density
+  zh-CN: 行密度
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Inward chevrons beside three rows show a more compact row layout.
+variants:
+  outline: row-density.outline.svg
