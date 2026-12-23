@@ -3,10 +3,10 @@ schemaVersion: 1
 catalogVersion: 0.1.0-draft
 asOf: '2026-12-23'
 status: draft
-canonicalCount: 280
+canonicalCount: 282
 phaseCounts:
   P0: 157
-  P1: 123
+  P1: 125
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -2239,6 +2239,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:folder-up
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 上级文件夹
+    en: folder up
+  brief: 文件夹内的折角箭头向上指，表示进入上级文件夹。
+  status: draft
+  demandBasis: duskmoon-dev/design#13
+  relatedSourceNames: []
+  source: icons/ui/files/folder-up.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:attachment
   category: files
   categoryLabel: 文件与知识
@@ -3614,6 +3629,21 @@ icons:
   demandBasis: duskmoon-dev/design#10
   relatedSourceNames: []
   source: icons/ui/infra/cloud-sync.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:bucket
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 存储桶
+    en: bucket
+  brief: 椭圆桶口、下窄的桶身和弧形提手表示对象存储桶。
+  status: draft
+  demandBasis: duskmoon-dev/design#13
+  relatedSourceNames: []
+  source: icons/ui/infra/bucket.yaml
   variants:
   - outline
   rtl: none

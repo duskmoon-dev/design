@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:bucket
+category: infra
+labels:
+  en: bucket
+  zh-CN: 存储桶
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An open oval rim, tapering sides and a hanging handle identify a bucket for object storage.
+variants:
+  outline: bucket.outline.svg

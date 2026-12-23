@@ -166,6 +166,7 @@ describe('original SVG files', () => {
       'git-repository', 'git-pull-request', 'git-issue', 'git-submodule',
       'file-symlink', 'organization', 'import',
       'air-conditioner', 'snowflake', 'flame', 'humidity', 'fan',
+      'bucket', 'folder-up',
     ];
     const drawings = new Set<string>();
     for (const name of names) {

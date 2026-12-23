@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:folder-up
+category: files
+labels:
+  en: folder up
+  zh-CN: 上级文件夹
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A right-angle arrow turns upward inside a tabbed folder to move one directory level up.
+variants:
+  outline: folder-up.outline.svg
