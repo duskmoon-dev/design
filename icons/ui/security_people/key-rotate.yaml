@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:key-rotate
+category: security_people
+labels:
+  en: key rotate
+  zh-CN: 轮换密钥
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A curved return arrow wraps under a diagonal key to indicate rotating an existing credential.
+variants:
+  outline: key-rotate.outline.svg

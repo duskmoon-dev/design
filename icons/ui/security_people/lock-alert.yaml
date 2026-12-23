@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:lock-alert
+category: security_people
+labels:
+  en: lock alert
+  zh-CN: 锁定警告
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A broad closed padlock carries an exclamation mark in the body to flag a sealed vault that needs attention.
+variants:
+  outline: lock-alert.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:key-revoke
+category: security_people
+labels:
+  en: key revoke
+  zh-CN: 吊销密钥
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A diagonal key sits beside a tilted cross to indicate that the credential is invalidated.
+variants:
+  outline: key-revoke.outline.svg

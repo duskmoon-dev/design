@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:key-add
+category: security_people
+labels:
+  en: key add
+  zh-CN: 添加密钥
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A diagonal key with a round bow and a tooth leaves an open upper corner for a plus, marking a new credential.
+variants:
+  outline: key-add.outline.svg

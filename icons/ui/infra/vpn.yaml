@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:vpn
+category: infra
+labels:
+  en: VPN tunnel
+  zh-CN: VPN 隧道
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two network endpoints connect through a small closed padlock, representing a protected tunnel.
+variants:
+  outline: vpn.outline.svg

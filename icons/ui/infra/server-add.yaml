@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:server-add
+category: infra
+labels:
+  en: server add
+  zh-CN: 添加服务器
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two rack units with indicator dots make room for a plus at the lower right to mark a pending server enrollment.
+variants:
+  outline: server-add.outline.svg

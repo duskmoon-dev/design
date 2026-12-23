@@ -3,10 +3,10 @@ schemaVersion: 1
 catalogVersion: 0.1.0-draft
 asOf: '2026-12-23'
 status: draft
-canonicalCount: 293
+canonicalCount: 302
 phaseCounts:
   P0: 157
-  P1: 136
+  P1: 145
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -2114,6 +2114,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:file-edit
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 编辑文件
+    en: file edit
+  brief: 折角文件右下方的铅笔表示编辑文档。
+  status: draft
+  demandBasis: duskmoon-dev/design#15
+  relatedSourceNames: []
+  source: icons/ui/files/file-edit.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:file-symlink
   category: files
   categoryLabel: 文件与知识
@@ -3379,6 +3394,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:branch-add
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 添加分支
+    en: branch add
+  brief: 从主干延伸到加号的分支表示建立下级节点。
+  status: draft
+  demandBasis: duskmoon-dev/design#15
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/branch-add.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:git-repository
   category: agent_dev
   categoryLabel: Agent 与开发
@@ -3608,6 +3638,21 @@ icons:
   demandBasis: duskmoon-dev/design#14
   relatedSourceNames: []
   source: icons/ui/infra/server-off.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:server-add
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: 添加服务器
+    en: server add
+  brief: 双层机架右下方的加号表示待批准的服务器注册。
+  status: draft
+  demandBasis: duskmoon-dev/design#15
+  relatedSourceNames: []
+  source: icons/ui/infra/server-add.yaml
   variants:
   - outline
   rtl: none
@@ -3961,6 +4006,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/infra/container.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:vpn
+  category: infra
+  categoryLabel: 服务与连接
+  phase: P1
+  labels:
+    zh-CN: VPN 隧道
+    en: VPN tunnel
+  brief: 闭合挂锁连接两个网络端点，表示加密隧道。
+  status: draft
+  demandBasis: duskmoon-dev/design#15
+  relatedSourceNames: []
+  source: icons/ui/infra/vpn.yaml
   variants:
   - outline
   rtl: none
@@ -4347,6 +4407,51 @@ icons:
   - outline
   - solid
   rtl: none
+- id: ui:key-add
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 添加密钥
+    en: key add
+  brief: 钥匙旁的加号表示生成新凭据。
+  status: draft
+  demandBasis: duskmoon-dev/design#15
+  relatedSourceNames: []
+  source: icons/ui/security_people/key-add.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:key-rotate
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 轮换密钥
+    en: key rotate
+  brief: 钥匙下方的弧形回转箭头表示轮换凭据。
+  status: draft
+  demandBasis: duskmoon-dev/design#15
+  relatedSourceNames: []
+  source: icons/ui/security_people/key-rotate.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:key-revoke
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 吊销密钥
+    en: key revoke
+  brief: 钥匙旁的叉号表示吊销凭据，保留独立的删除操作。
+  status: draft
+  demandBasis: duskmoon-dev/design#15
+  relatedSourceNames: []
+  source: icons/ui/security_people/key-revoke.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:keyring
   category: security_people
   categoryLabel: 身份与凭据
@@ -4375,6 +4480,21 @@ icons:
   relatedSourceNames:
   - material:lock_outline
   source: icons/ui/security_people/lock.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:lock-alert
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 锁定警告
+    en: lock alert
+  brief: 闭合挂锁中的感叹号提示密钥库需要处理或恢复。
+  status: draft
+  demandBasis: duskmoon-dev/design#15
+  relatedSourceNames: []
+  source: icons/ui/security_people/lock-alert.yaml
   variants:
   - outline
   rtl: none
@@ -4435,6 +4555,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/security_people/shield-check.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:shield-add
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 添加安全证书
+    en: shield add
+  brief: 盾牌内的加号表示新增证书颁发机构。
+  status: draft
+  demandBasis: duskmoon-dev/design#15
+  relatedSourceNames: []
+  source: icons/ui/security_people/shield-add.yaml
   variants:
   - outline
   rtl: none

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+  <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
+  <!-- Duskmoon design / OpenAI | https://github.com/duskmoon-dev/design/tree/main/icons/ui | https://creativecommons.org/licenses/by-nc-nd/4.0/ -->
+  <circle cx="6.75" cy="7" r="3.75"/>
+  <path d="M 9.4 9.65 L 20.5 20.75 M 15.5 15.75 L 18.5 12.75"/>
+  <path d="M 15.25 6.25 H 21.75 M 18.5 3 V 9.5"/>
+</svg>
