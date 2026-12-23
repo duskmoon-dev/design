@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:form-input
+category: editor
+labels:
+  en: form input
+  zh-CN: 表单输入
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A short label sits over a bordered text field with an insertion cursor and a sample input line.
+variants:
+  outline: form-input.outline.svg

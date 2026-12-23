@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+  <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
+  <!-- Duskmoon design / OpenAI | https://github.com/duskmoon-dev/design/tree/main/icons/ui | https://creativecommons.org/licenses/by-nc-nd/4.0/ -->
+  <path d="M 9.5 4 C 15 2.4 20.75 6.35 20.75 12 C 20.75 16.85 16.85 20.75 12 20.75 C 7.15 20.75 3.25 16.85 3.25 12 C 3.25 9.9 4 8 5.25 6.5"/>
+  <polyline points="1.75 6.5 5.25 6.5 5.25 10.5"/>
+  <polygon points="10.25 8.5 16 12 10.25 15.5" fill="currentColor" stroke="none"/>
+</svg>

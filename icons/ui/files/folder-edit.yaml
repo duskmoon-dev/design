@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:folder-edit
+category: files
+labels:
+  en: folder edit
+  zh-CN: 编辑文件夹
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A diagonal pencil replaces the lower-right corner of a tabbed folder to indicate editing a directory.
+variants:
+  outline: folder-edit.outline.svg

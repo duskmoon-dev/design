@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:folder-settings
+category: files
+labels:
+  en: folder settings
+  zh-CN: 文件夹设置
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two staggered slider handles inside a tabbed folder indicate directory settings.
+variants:
+  outline: folder-settings.outline.svg

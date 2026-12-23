@@ -3,10 +3,10 @@ schemaVersion: 1
 catalogVersion: 0.1.0-draft
 asOf: '2026-12-23'
 status: draft
-canonicalCount: 248
+canonicalCount: 256
 phaseCounts:
   P0: 157
-  P1: 91
+  P1: 99
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -892,6 +892,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:restart
+  category: actions
+  categoryLabel: 通用操作
+  phase: P1
+  labels:
+    zh-CN: 重新启动
+    en: restart
+  brief: 回转箭头包围启动三角，表示重新启动进程。
+  status: draft
+  demandBasis: duskmoon-dev/design#9
+  relatedSourceNames: []
+  source: icons/ui/actions/restart.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:sync
   category: actions
   categoryLabel: 通用操作
@@ -1706,6 +1721,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:form-input
+  category: editor
+  categoryLabel: 编辑器与格式
+  phase: P1
+  labels:
+    zh-CN: 表单输入
+    en: form input
+  brief: 短标签下方的输入框带有插入光标，提示用户填写内容。
+  status: draft
+  demandBasis: duskmoon-dev/design#9
+  relatedSourceNames: []
+  source: icons/ui/editor/form-input.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:bold
   category: editor
   categoryLabel: 编辑器与格式
@@ -2119,6 +2149,66 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:folder-settings
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 文件夹设置
+    en: folder settings
+  brief: 文件夹内两条错开的滑杆表示目录设置。
+  status: draft
+  demandBasis: duskmoon-dev/design#9
+  relatedSourceNames: []
+  source: icons/ui/files/folder-settings.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:folder-edit
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 编辑文件夹
+    en: folder edit
+  brief: 文件夹右下角的斜向铅笔表示编辑目录。
+  status: draft
+  demandBasis: duskmoon-dev/design#9
+  relatedSourceNames: []
+  source: icons/ui/files/folder-edit.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:folder-code
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 代码文件夹
+    en: folder code
+  brief: 文件夹内相对的尖括号表示项目代码目录。
+  status: draft
+  demandBasis: duskmoon-dev/design#9
+  relatedSourceNames: []
+  source: icons/ui/files/folder-code.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:folder-warning
+  category: files
+  categoryLabel: 文件与知识
+  phase: P1
+  labels:
+    zh-CN: 文件夹警告
+    en: folder warning
+  brief: 文件夹内的感叹号提示工作目录异常或缺失。
+  status: draft
+  demandBasis: duskmoon-dev/design#9
+  relatedSourceNames: []
+  source: icons/ui/files/folder-warning.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:attachment
   category: files
   categoryLabel: 文件与知识
@@ -2273,6 +2363,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/chat_media/chat.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:chat-off
+  category: chat_media
+  categoryLabel: 对话、输入与媒体
+  phase: P1
+  labels:
+    zh-CN: 无会话
+    en: chat off
+  brief: 斜线穿过对话气泡，保留气泡尾部，表示暂无会话。
+  status: draft
+  demandBasis: duskmoon-dev/design#9
+  relatedSourceNames: []
+  source: icons/ui/chat_media/chat-off.yaml
   variants:
   - outline
   rtl: none
@@ -3017,6 +3122,21 @@ icons:
   relatedSourceNames:
   - mdi:source-branch
   source: icons/ui/agent_dev/git-branch.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:git-branch-remove
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 移除 Git 分支
+    en: git branch remove
+  brief: 保留主干上的两个节点，用减号代替分支端点，表示移除分支。
+  status: draft
+  demandBasis: duskmoon-dev/design#9
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/git-branch-remove.yaml
   variants:
   - outline
   rtl: none

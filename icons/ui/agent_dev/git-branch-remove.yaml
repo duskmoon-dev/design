@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:git-branch-remove
+category: agent_dev
+labels:
+  en: git branch remove
+  zh-CN: 移除 Git 分支
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An intact two-node trunk forks toward a minus in place of the branch tip, marking branch removal.
+variants:
+  outline: git-branch-remove.outline.svg

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:chat-off
+category: chat_media
+labels:
+  en: chat off
+  zh-CN: 无会话
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A diagonal slash interrupts a speech balloon while its pointed tail remains visible, marking absent or unavailable chat.
+variants:
+  outline: chat-off.outline.svg

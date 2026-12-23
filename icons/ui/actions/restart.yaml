@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:restart
+category: actions
+labels:
+  en: restart
+  zh-CN: 重新启动
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A circular return arrow wraps around a start triangle to show starting the process again.
+variants:
+  outline: restart.outline.svg

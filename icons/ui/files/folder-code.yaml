@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:folder-code
+category: files
+labels:
+  en: folder code
+  zh-CN: 代码文件夹
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A pair of open angle brackets within a tabbed folder marks a directory that holds code or project skills.
+variants:
+  outline: folder-code.outline.svg

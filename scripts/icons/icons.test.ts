@@ -159,6 +159,8 @@ describe('original SVG files', () => {
     const names = [
       'target', 'lightbulb',
       'agent-off', 'shield-alert', 'swap-horizontal',
+      'folder-settings', 'folder-edit', 'folder-code', 'folder-warning',
+      'git-branch-remove', 'chat-off', 'restart', 'form-input',
     ];
     const drawings = new Set<string>();
     for (const name of names) {
