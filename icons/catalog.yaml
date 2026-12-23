@@ -3,10 +3,10 @@ schemaVersion: 1
 catalogVersion: 0.1.0-draft
 asOf: '2026-12-23'
 status: draft
-canonicalCount: 245
+canonicalCount: 248
 phaseCounts:
   P0: 157
-  P1: 88
+  P1: 91
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -908,6 +908,21 @@ icons:
   - material:sync
   - mdi:sync
   source: icons/ui/actions/sync.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:swap-horizontal
+  category: actions
+  categoryLabel: 通用操作
+  phase: P1
+  labels:
+    zh-CN: 水平交换
+    en: swap horizontal
+  brief: 上下两支相反的水平直箭头表示双向移交。
+  status: draft
+  demandBasis: duskmoon-dev/design#8
+  relatedSourceNames: []
+  source: icons/ui/actions/swap-horizontal.yaml
   variants:
   - outline
   rtl: none
@@ -2784,6 +2799,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:agent-off
+  category: agent_dev
+  categoryLabel: Agent 与开发
+  phase: P1
+  labels:
+    zh-CN: 智能体已停用
+    en: agent off
+  brief: 斜线穿过带天线的面孔，双眼仍然可见，表示没有启用的智能体。
+  status: draft
+  demandBasis: duskmoon-dev/design#8
+  relatedSourceNames: []
+  source: icons/ui/agent_dev/agent-off.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:brain
   category: agent_dev
   categoryLabel: Agent 与开发
@@ -3715,6 +3745,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/security_people/shield.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:shield-alert
+  category: security_people
+  categoryLabel: 身份与凭据
+  phase: P1
+  labels:
+    zh-CN: 权限警告
+    en: shield alert
+  brief: 盾牌中央的感叹号提示需要确认权限。
+  status: draft
+  demandBasis: duskmoon-dev/design#8
+  relatedSourceNames: []
+  source: icons/ui/security_people/shield-alert.yaml
   variants:
   - outline
   rtl: none

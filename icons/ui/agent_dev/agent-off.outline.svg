@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+  <!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 -->
+  <!-- Duskmoon design / OpenAI | https://github.com/duskmoon-dev/design/tree/main/icons/ui | https://creativecommons.org/licenses/by-nc-nd/4.0/ -->
+  <path d="M 10.5 6 H 16.5 Q 20.5 6 20.5 10 V 16 M 15.5 20 H 7.5 Q 3.5 20 3.5 16 V 10 Q 3.5 8.5 4 8"/>
+  <line x1="12" y1="2.75" x2="12" y2="6"/>
+  <circle cx="8" cy="12" r="1.2" fill="currentColor" stroke="none"/>
+  <circle cx="16" cy="12" r="1.2" fill="currentColor" stroke="none"/>
+  <line x1="8" y1="16" x2="12" y2="16"/>
+  <line x1="3" y1="3" x2="21" y2="21"/>
+</svg>

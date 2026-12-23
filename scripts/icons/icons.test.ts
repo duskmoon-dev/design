@@ -158,6 +158,7 @@ describe('original SVG files', () => {
     const byId = new Map(icons.map(icon => [icon.id, icon]));
     const names = [
       'target', 'lightbulb',
+      'agent-off', 'shield-alert', 'swap-horizontal',
     ];
     const drawings = new Set<string>();
     for (const name of names) {

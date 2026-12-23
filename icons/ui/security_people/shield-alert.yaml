@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:shield-alert
+category: security_people
+labels:
+  en: shield alert
+  zh-CN: 权限警告
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An exclamation mark in a tapered shield calls attention to a pending permission decision.
+variants:
+  outline: shield-alert.outline.svg
