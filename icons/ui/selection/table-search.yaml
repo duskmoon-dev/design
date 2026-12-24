@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:table-search
+category: selection
+labels:
+  en: table search
+  zh-CN: 搜索表格
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A magnifying glass takes the lower corner of a grid to indicate a search through archived records.
+variants:
+  outline: table-search.outline.svg

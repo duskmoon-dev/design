@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:wallet
+category: ops_analytics
+labels:
+  en: wallet
+  zh-CN: 钱包
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A sloping back pocket and a rounded snap clasp distinguish a wallet for personal finances.
+variants:
+  outline: wallet.outline.svg

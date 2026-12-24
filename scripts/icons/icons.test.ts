@@ -174,6 +174,7 @@ describe('original SVG files', () => {
       'rename', 'file-move', 'select-all', 'row-density', 'file-markdown', 'file-archive',
       'file-json', 'password-reset', 'shield-off', 'file-add', 'edit-off', 'git-fork',
       'broadcast', 'cookie', 'briefcase',
+      'wallet', 'stethoscope', 'table-search',
     ];
     const drawings = new Set<string>();
     for (const name of names) {

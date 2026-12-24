@@ -1,12 +1,12 @@
 documentType: icon-catalog
 schemaVersion: 1
 catalogVersion: 0.1.0-draft
-asOf: '2026-12-23'
+asOf: '2026-12-24'
 status: draft
-canonicalCount: 317
+canonicalCount: 320
 phaseCounts:
   P0: 157
-  P1: 160
+  P1: 163
 note: Independent geometric drafts are present for every canonical icon and declared variant. Draft means
   implemented but still subject to visual refinement; no third-party SVG or font geometry is included.
   Migration aliases remain separately reviewed.
@@ -1666,6 +1666,21 @@ icons:
   - scoped-default:pagination navigation and fields
   - scoped-default:pagination/navigation/refresh
   source: icons/ui/selection/table.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:table-search
+  category: selection
+  categoryLabel: 选择、列表与表格
+  phase: P1
+  labels:
+    zh-CN: 搜索表格
+    en: table search
+  brief: 表格右下角的放大镜表示在归档记录中查找。
+  status: draft
+  demandBasis: duskmoon-dev/design#17
+  relatedSourceNames: []
+  source: icons/ui/selection/table-search.yaml
   variants:
   - outline
   rtl: none
@@ -4433,6 +4448,21 @@ icons:
   variants:
   - outline
   rtl: none
+- id: ui:stethoscope
+  category: devices
+  categoryLabel: 设备与终端
+  phase: P1
+  labels:
+    zh-CN: 听诊器
+    en: stethoscope
+  brief: 相向的耳塞通过弯管连接圆形听头，表示医疗记录。
+  status: draft
+  demandBasis: duskmoon-dev/design#17
+  relatedSourceNames: []
+  source: icons/ui/devices/stethoscope.yaml
+  variants:
+  - outline
+  rtl: none
 - id: ui:power
   category: devices
   categoryLabel: 设备与终端
@@ -5024,6 +5054,21 @@ icons:
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/ops_analytics/bug.yaml
+  variants:
+  - outline
+  rtl: none
+- id: ui:wallet
+  category: ops_analytics
+  categoryLabel: 运维、分析与持久化状态
+  phase: P1
+  labels:
+    zh-CN: 钱包
+    en: wallet
+  brief: 倾斜的后袋和带按扣的搭片勾勒出钱包，表示个人财务。
+  status: draft
+  demandBasis: duskmoon-dev/design#17
+  relatedSourceNames: []
+  source: icons/ui/ops_analytics/wallet.yaml
   variants:
   - outline
   rtl: none

@@ -1,0 +1,15 @@
+schemaVersion: 1
+id: ui:stethoscope
+category: devices
+labels:
+  en: stethoscope
+  zh-CN: 听诊器
+phase: P1
+rtl: none
+status: draft
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two inward-facing earpieces join a looping tube that ends in a round chest piece for medical records.
+variants:
+  outline: stethoscope.outline.svg
