@@ -8,6 +8,7 @@
 
 import { readFileSync, writeFileSync, readdirSync, mkdirSync } from "fs";
 import { join } from "path";
+import { version } from "../package.json";
 import { hexToOklch, isInSrgbGamut, contrastRatio } from "./color";
 import { sunshineContrastChecks } from "./palette";
 import { buildIconPages } from "./build-icons-pages";
@@ -49,6 +50,7 @@ const contrastData = Object.fromEntries(Object.entries(themeData).map(([name, th
 
 // Read HTML template and replace placeholders
 let html = readFileSync(TEMPLATE_PATH, "utf-8");
+html = html.replace("__DESIGN_VERSION__", version);
 html = html.replace("__THEME_DATA__", JSON.stringify(themeData));
 html = html.replace("__SHARED_DATA__", JSON.stringify(sharedData));
 html = html.replace("__CONTRAST_DATA__", JSON.stringify(contrastData));

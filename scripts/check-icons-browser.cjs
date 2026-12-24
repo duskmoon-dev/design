@@ -20,6 +20,9 @@ async function main(){
   try{
     await page.goto(pathToFileURL(resolve(root, '_site/index.html')).href);
     await page.locator('[data-theme-choice="moonlight"]').click();
+    const {version} = require('../package.json');
+    assert.ok((await page.locator('footer').innerText()).includes('DuskMoon Design Tokens v' + version + ' ·'));
+    checks.push('token gallery displays the package version');
     await page.getByRole('navigation', {name:'Duskmoon Design'}).getByRole('link', {name:'Icons'}).click();
     assert.equal(page.url(), pathToFileURL(entry).href + '?theme=moonlight');
     assert.equal(await page.locator('#theme').inputValue(),'moonlight');
