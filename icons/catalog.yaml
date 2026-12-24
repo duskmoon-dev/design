@@ -34,13 +34,14 @@ icons:
   labels:
     zh-CN: 主页
     en: home
-  brief: 独立绘制表达“主页”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  brief: 宽屋檐和内收的墙柱围出房屋轮廓，实心选中态在中央留出门洞。
   status: draft
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/navigation/home.yaml
   variants:
   - outline
+  - solid
   rtl: none
 - id: ui:dashboard
   category: navigation
@@ -5049,13 +5050,14 @@ icons:
   labels:
     zh-CN: 缺陷
     en: bug
-  brief: 独立绘制表达“缺陷”的简洁图形，遵循所在类别的24单位视觉规则；状态、方向与相近图形通过实际控件预览校准。
+  brief: 六条腿分列虫身两侧，实心选中态以留白分隔头部和两片鞘翅。
   status: draft
   demandBasis: family-completion-or-domain-design-proposal
   relatedSourceNames: []
   source: icons/ui/ops_analytics/bug.yaml
   variants:
   - outline
+  - solid
   rtl: none
 - id: ui:wallet
   category: ops_analytics

@@ -10,6 +10,7 @@ status: draft
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
-  brief: A segmented oval bug has six separated legs and a small rounded head.
+  brief: Six legs frame a rounded beetle with gaps separating the head and paired wing covers in the solid variant.
 variants:
   outline: bug.outline.svg
+  solid: bug.solid.svg

@@ -10,6 +10,7 @@ status: draft
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
-  brief: A broad pitched roof, inset wall pillars and an open central doorway form a stable home silhouette.
+  brief: A broad pitched roof and inset walls frame a central doorway left open in the solid home silhouette.
 variants:
   outline: home.outline.svg
+  solid: home.solid.svg

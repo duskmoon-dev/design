@@ -189,6 +189,18 @@ describe('original SVG files', () => {
     }
   });
 
+  test('app bar icons default to outline and offer distinct solid artwork', () => {
+    const { icons } = readCatalog(resolve(import.meta.dir, '../..'));
+    for (const id of ['ui:home', 'ui:settings', 'ui:bug']) {
+      const icon = icons.find(item => item.id === id)!;
+      expect(icon.defaultVariant, id).toBe('outline');
+      const { outline, solid } = icon.variants;
+      expect(outline.style.stroke, id).toBe('currentColor');
+      expect(solid?.style.fill, id).toBe('currentColor');
+      expect(solid.nodes, id).not.toEqual(outline.nodes);
+    }
+  });
+
   test('exposes every original to the gallery and both generators without writing output', () => {
     const root = resolve(import.meta.dir, '../..');
     const { catalog, paths } = readSources(root);
