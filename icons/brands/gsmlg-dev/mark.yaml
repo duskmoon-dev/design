@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gsmlg-dev
+category: brand
+phase: brand
+labels:
+  en: GSMLG.DEV
+  zh-CN: GSMLG.DEV
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two broad curves turn inward around a falling grain. The green and plum echo the original
+    GSMLG.DEV banner.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

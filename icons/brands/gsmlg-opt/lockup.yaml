@@ -1,0 +1,18 @@
+schemaVersion: 1
+id: brand:gsmlg-opt-lockup
+category: brand
+phase: brand
+labels:
+  en: gsmlg-opt
+  zh-CN: gsmlg-opt
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The gsmlg-opt mark sits beside custom capitals on a common centre line.
+variants:
+  mark: lockup.mark.svg
+  mono: lockup.mono.svg
+  reversed: lockup.reversed.svg

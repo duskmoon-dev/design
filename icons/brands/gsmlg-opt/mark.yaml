@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gsmlg-opt
+category: brand
+phase: brand
+labels:
+  en: gsmlg-opt
+  zh-CN: gsmlg-opt
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two routed lanes converge on a freestanding amber junction. A gap keeps the node legible in
+    one colour.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

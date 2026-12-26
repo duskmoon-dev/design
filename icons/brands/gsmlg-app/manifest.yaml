@@ -1,0 +1,27 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: gsmlg-app
+label: GSMLG.APP
+status: draft-not-adopted
+palette:
+  - "#492064"
+  - "#F15A47"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:gsmlg-app
+  wordmark: brand:gsmlg-app-wordmark
+  lockup: brand:gsmlg-app-lockup
+profiles:
+  avatar:
+    sizes:
+      - 16
+      - 20
+      - 24
+      - 32
+      - 48
+      - 96
+      - 192
+      - 400
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

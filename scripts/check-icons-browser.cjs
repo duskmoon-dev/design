@@ -19,16 +19,28 @@ async function main(){
   const checks=[];
   try{
     await page.goto(pathToFileURL(resolve(root, '_site/index.html')).href);
+    const nav = page.getByRole('navigation', {name:'Duskmoon Design'});
+    async function checkGalleryLinks(prefix, theme) {
+      for (const name of ['Brands', 'Artwork']) {
+        assert.equal(await nav.getByRole('link', {name}).getAttribute('href'),
+          prefix + name.toLowerCase() + '/index.html?theme=' + theme);
+      }
+    }
+    await page.setViewportSize({width:320,height:844});
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+    await page.setViewportSize({width:1440,height:1000});
     await page.locator('[data-theme-choice="moonlight"]').click();
+    await checkGalleryLinks('', 'moonlight');
     const {version} = require('../package.json');
     assert.ok((await page.locator('footer').innerText()).includes('DuskMoon Design Tokens v' + version + ' ·'));
     checks.push('token gallery displays the package version');
-    await page.getByRole('navigation', {name:'Duskmoon Design'}).getByRole('link', {name:'Icons'}).click();
+    await nav.getByRole('link', {name:'Icons'}).click();
     assert.equal(page.url(), pathToFileURL(entry).href + '?theme=moonlight');
     assert.equal(await page.locator('#theme').inputValue(),'moonlight');
     assert.equal(await page.locator('#tokens').getAttribute('href'),'../index.html?theme=moonlight');
-    checks.push('token gallery and icon navigation preserve the selected theme');
-    const {revision, registry} = JSON.parse(await page.locator('#atlas-data').textContent());
+    await checkGalleryLinks('../', 'moonlight');
+    checks.push('Tokens, Icons, Brands and Artwork links preserve the selected theme');
+    const {revision, registry, brands} = JSON.parse(await page.locator('#atlas-data').textContent());
     assert.match(revision, /^(main|[a-f0-9]{40})$/);
     const licenseURL = 'https://creativecommons.org/licenses/by-nc-nd/4.0/';
     assert.equal(await page.locator('.hero [data-ui-license]').getAttribute('href'), licenseURL);
@@ -94,6 +106,7 @@ async function main(){
     await page.locator('#search').fill('');
     await page.locator('[aria-label="Inspect ui:star"]').click();
     assert.equal(await page.locator('#inspector').isVisible(),true);
+    assert.equal(await page.locator('#preview-options').isVisible(),false);
     await checkSource('icons/ui/chat_media/star.outline.svg');
     await page.locator('#preview-variants button').filter({hasText:/^solid$/}).click();
     assert.equal(await page.locator('#specimens svg').first().getAttribute('fill'),'currentColor');
@@ -112,6 +125,7 @@ async function main(){
     await page.locator('#rtl').click();
     for(const theme of ['sunshine','moonlight','forest','ocean']){
       await page.locator('#theme').selectOption(theme);
+      await checkGalleryLinks('../', theme);
       assert.ok((await page.locator('body').evaluate(x=>getComputedStyle(x).color)).startsWith('rgb'));
       assert.equal(await page.locator('.card svg').count(),uiCount);
     }
@@ -133,15 +147,44 @@ async function main(){
     await checkSource('icons/brands/duskmoon/lockup.reversed.svg');
     checks.push('UI downloads display attribution and CC BY-NC-ND 4.0 while brand drafts show separate terms');
     assert.equal(await page.locator('#specimens').getAttribute('data-paint'),'reversed');
+    assert.equal(await page.locator('#preview-circle').isVisible(),false);
     assert.ok(await page.locator('#inspector').evaluate(el => el.scrollWidth <= el.clientWidth + 1));
     await page.locator('#close-dialog').click();
     checks.push('brand lockup variant and source fit a 320px inspector');
+    await page.locator('[aria-label="Inspect brand:gsmlg-dev"]').click();
+    const specimens = page.locator('#specimens');
+    for (const variant of ['mark', 'small']) {
+      await page.locator('#preview-variants').getByRole('button', {name:variant,exact:true}).click();
+      await checkSource(registry.icons['brand:gsmlg-dev'].variants[variant].source);
+      assert.deepEqual(await specimens.locator('svg').evaluateAll(nodes => nodes.map(node =>
+        node.getBoundingClientRect().width)), [16,20,24,32,64,96,128]);
+    }
+    for (const background of ['white','dark','checker','theme','auto']) {
+      await page.locator('#preview-background').selectOption(background);
+      assert.equal(await specimens.getAttribute('data-background'), background);
+      assert.equal(await page.locator('#theme').inputValue(), 'sunshine');
+    }
+    await page.locator('#preview-circle').click();
+    assert.equal(await specimens.locator('.glyph').first().evaluate(el => getComputedStyle(el).borderRadius), '50%');
+    assert.ok(await page.locator('#inspector').evaluate(el => el.scrollWidth <= el.clientWidth + 1));
+    await page.keyboard.press('Escape');
+    checks.push('brand marks and small masters support 16–128px previews, independent backgrounds and circular crop');
     await page.setViewportSize({width:1440,height:1000});
+    const markIds = brands.map(brand => brand.assets.mark);
+    const assetIds = brands.flatMap(brand => Object.values(brand.assets));
+    for (const id of ['backplane','duskmoon','gsmlg','sanctum','secrethub','sigma','synapsis','web-terminal',
+                      'gsmlg-dev','gao-os']) {
+      assert.ok(markIds.includes('brand:' + id), 'Missing brand mark: ' + id);
+    }
+    assert.equal(await page.locator('#brand-count').textContent(), String(markIds.length));
+    const renderedIds = () => page.locator('.card').evaluateAll(cards =>
+      cards.map(card => card.getAttribute('aria-label').slice('Inspect '.length)).sort());
     await page.locator('#collection').selectOption('brand');
-    assert.equal(await page.locator('.card').count(),8);
+    assert.deepEqual(await renderedIds(), markIds.sort());
     await page.screenshot({path:resolve(evidence,'brand-marks.png'),fullPage:true});
-    await page.locator('#collection').selectOption('brand-assets');assert.equal(await page.locator('.card').count(),24);
-    checks.push('8 brand marks and 24 independently addressable brand assets');
+    await page.locator('#collection').selectOption('brand-assets');
+    assert.deepEqual(await renderedIds(), assetIds.sort());
+    checks.push(markIds.length + ' brand marks and ' + assetIds.length + ' independently addressable brand assets');
     const retina=await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:2});
     await retina.goto(pathToFileURL(entry).href);
     assert.equal(await retina.evaluate(()=>devicePixelRatio),2);

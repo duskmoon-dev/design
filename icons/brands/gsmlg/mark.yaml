@@ -11,8 +11,8 @@ defaultVariant: mark
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
-  brief: Three interlocking workspace tiles form a compact open pinwheel; the upper
-    tile is offset to establish a distinctive silhouette.
+  brief: Three separated bent tiles turn around a central space. The corners remain disjoint in
+    monochrome.
 variants:
   mark: mark.svg
   mono: mark.mono.svg

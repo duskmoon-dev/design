@@ -11,8 +11,7 @@ defaultVariant: mark
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
-  brief: An open console frame with a link notch, a distinct prompt chevron, and a
-    separated cursor block.
+  brief: A single cursor extends through the open edge of a terminal window, away from the prompt.
 variants:
   mark: mark.svg
   mono: mark.mono.svg

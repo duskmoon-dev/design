@@ -11,8 +11,8 @@ defaultVariant: mark
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
-  brief: Three horizontal signal channels dock into alternating nodes along one open
-    vertical spine.
+  brief: Three unequal branches terminate in round ports. Shorter stems make room for heavier optical
+    endpoints.
 variants:
   mark: mark.svg
   mono: mark.mono.svg

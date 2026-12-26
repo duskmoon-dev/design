@@ -1,0 +1,27 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: gsmlg-opt
+label: gsmlg-opt
+status: draft-not-adopted
+palette:
+  - "#174EAC"
+  - "#ED9911"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:gsmlg-opt
+  wordmark: brand:gsmlg-opt-wordmark
+  lockup: brand:gsmlg-opt-lockup
+profiles:
+  avatar:
+    sizes:
+      - 16
+      - 20
+      - 24
+      - 32
+      - 48
+      - 96
+      - 192
+      - 400
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

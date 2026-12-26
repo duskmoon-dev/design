@@ -12,6 +12,7 @@ import { version } from "../package.json";
 import { hexToOklch, isInSrgbGamut, contrastRatio } from "./color";
 import { sunshineContrastChecks } from "./palette";
 import { buildIconPages } from "./build-icons-pages";
+import { buildStudio } from "./artwork/build";
 
 const ROOT = join(import.meta.dir, "..");
 const GENERATED = join(ROOT, "generated");
@@ -65,3 +66,4 @@ console.log(
 );
 
 buildIconPages(ROOT);
+buildStudio(ROOT);

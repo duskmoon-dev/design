@@ -1,0 +1,131 @@
+schemaVersion: 1
+brands:
+  - id: org:gsmlg-dev
+    kind: organization
+    label: GSMLG.DEV
+    org: gsmlg-dev
+    repositories: []
+    parents: []
+    manifest: icons/brands/gsmlg-dev/manifest.yaml
+    decision: new
+    publication: public
+  - id: org:gsmlg-app
+    kind: organization
+    label: GSMLG.APP
+    org: gsmlg-app
+    repositories: []
+    parents: []
+    manifest: icons/brands/gsmlg-app/manifest.yaml
+    decision: new
+    publication: public
+  - id: org:gsmlg-opt
+    kind: organization
+    label: gsmlg-opt
+    org: gsmlg-opt
+    repositories: []
+    parents: []
+    manifest: icons/brands/gsmlg-opt/manifest.yaml
+    decision: new
+    publication: public
+  - id: org:gao-os
+    kind: organization
+    label: Gao-OS
+    org: Gao-OS
+    repositories: []
+    parents: []
+    manifest: icons/brands/gao-os/manifest.yaml
+    decision: new
+    publication: public
+  - id: org:duskmoon-dev
+    kind: organization
+    label: Duskmoon
+    org: duskmoon-dev
+    repositories: []
+    parents: []
+    manifest: icons/brands/duskmoon/manifest.yaml
+    decision: reuse
+    publication: public
+  - id: org:gsmlg-ci
+    kind: organization
+    label: gsmlg-ci
+    org: gsmlg-ci
+    repositories: []
+    parents: []
+    manifest: icons/brands/gsmlg-ci/manifest.yaml
+    decision: new
+    publication: public
+  - id: org:gsmlg-games
+    kind: organization
+    label: gsmlg-games
+    org: gsmlg-games
+    repositories: []
+    parents: []
+    manifest: icons/brands/gsmlg-games/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:gsmlg
+    kind: product
+    label: GSMLG
+    org: gsmlg-app
+    selection: A11
+    repositories:
+      - gsmlg-app/gsmlg
+    parents: []
+    manifest: icons/brands/gsmlg/manifest.yaml
+    decision: refine
+    publication: public
+  - id: product:web-terminal
+    kind: product
+    label: Web Terminal
+    org: gsmlg-app
+    selection: A12
+    repositories:
+      - gsmlg-app/web-terminal
+    parents: []
+    manifest: icons/brands/web-terminal/manifest.yaml
+    decision: refine
+    publication: public
+  - id: product:backplane
+    kind: product
+    label: Backplane
+    org: gsmlg-opt
+    selection: O13
+    repositories:
+      - gsmlg-opt/backplane
+    parents: []
+    manifest: icons/brands/backplane/manifest.yaml
+    decision: refine
+    publication: public
+  - id: product:synapsis
+    kind: product
+    label: Synapsis
+    org: gsmlg-opt
+    selection: O14
+    repositories:
+      - gsmlg-opt/Synapsis
+    parents: []
+    manifest: icons/brands/synapsis/manifest.yaml
+    decision: refine
+    publication: public
+  - id: product:sigma
+    kind: product
+    label: Sigma
+    org: gsmlg-opt
+    selection: O15
+    repositories:
+      - gsmlg-opt/sigma
+    parents: []
+    manifest: icons/brands/sigma/manifest.yaml
+    decision: refine
+    publication: public
+  - id: product:secrethub
+    kind: product
+    label: SecretHub
+    org: gsmlg-dev
+    selection: D03
+    repositories:
+      - gsmlg-dev/secrethub
+    parents: []
+    manifest: icons/brands/secrethub/manifest.yaml
+    decision: refine
+    publication: public

@@ -248,6 +248,7 @@
     .theme-meta { margin-bottom: 1.5rem; }
     @media (max-width: 600px) {
       .container { padding: 1rem; }
+      .design-nav { gap: 0.75rem; font-size: 0.875rem; }
       header { padding: 1rem 0; }
       .workspace, .status-grid, .role-grid { grid-template-columns: 1fr; }
       .workspace-card { padding: 1rem; }
@@ -423,6 +424,8 @@
         <nav class="design-nav" aria-label="Duskmoon Design">
           <span aria-current="page">Design tokens</span>
           <a href="icons/index.html?theme=${encodeURIComponent(activeTheme)}">Icons</a>
+          <a href="brands/index.html?theme=${encodeURIComponent(activeTheme)}">Brands</a>
+          <a href="artwork/index.html?theme=${encodeURIComponent(activeTheme)}">Artwork</a>
         </nav>
         <header>
           <h1>DuskMoon Design Tokens</h1>

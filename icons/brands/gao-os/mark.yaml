@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gao-os
+category: brand
+phase: brand
+labels:
+  en: Gao-OS
+  zh-CN: Gao-OS
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A cutaway sunrise follows two peaks above a solid foundation. The peaks separate the
+    organization from the kernel project.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

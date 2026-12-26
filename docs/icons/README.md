@@ -74,12 +74,13 @@ Install dependencies with `bun install --frozen-lockfile`, then run `bun run che
 and `bun run build:pages`. Open `_site/icons/index.html` directly. The gallery
 reads original files at build time and works offline. Search by name, role or
 alias, inspect variants at several sizes, switch themes, follow the GitHub source
-link or download the selected original. The Pages workflow deploys the token
-and icon galleries together on main.
+link or download the selected original. The Pages workflow deploys Tokens,
+Icons, [Brands and Artwork](../brands/README.md) together on main.
 
 Run `bun run test:icons:browser` with Playwright Chromium or set `CHROMIUM_PATH`
 to an installed browser. Optional `bun run icons:brands` creates local review
-assets in `_site/icons/brands/`. Brand concepts remain drafts.
+assets in `_site/icons/brands/` for each profile's enabled platforms. The
+browser command also runs the Brands and Artwork checks. Brand concepts remain drafts.
 
 ## Generate platform packages
 

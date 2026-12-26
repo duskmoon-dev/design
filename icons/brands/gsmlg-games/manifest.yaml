@@ -1,0 +1,26 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: gsmlg-games
+label: gsmlg-games
+status: draft-not-adopted
+palette:
+  - "#7027AA"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:gsmlg-games
+  wordmark: brand:gsmlg-games-wordmark
+  lockup: brand:gsmlg-games-lockup
+profiles:
+  avatar:
+    sizes:
+      - 16
+      - 20
+      - 24
+      - 32
+      - 48
+      - 96
+      - 192
+      - 400
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

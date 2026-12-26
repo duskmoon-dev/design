@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:gsmlg-games
+category: brand
+phase: brand
+labels:
+  en: gsmlg-games
+  zh-CN: gsmlg-games
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A shallow saddle joins two curved controller grips. The controls are punched out for avatar use.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

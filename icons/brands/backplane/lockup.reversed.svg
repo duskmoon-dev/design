@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 192" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
-  <rect fill="#ffffff" height="123" rx="7.3125" stroke="none" width="14.625" x="43.5" y="34.5"/>
-  <rect fill="#ffffff" height="13.5" rx="6.75" stroke="none" width="77.25" x="51.75" y="47.625"/>
-  <rect fill="#ffffff" height="13.5" rx="6.75" stroke="none" width="61.875" x="51.75" y="89.25"/>
-  <rect fill="#ffffff" height="13.5" rx="6.75" stroke="none" width="85.5" x="51.75" y="130.875"/>
-  <circle cx="133.125" cy="54.375" fill="#ffffff" r="15.375" stroke="none"/>
-  <circle cx="117.75" cy="96" fill="#ffffff" r="15.375" stroke="none"/>
-  <circle cx="141.375" cy="137.625" fill="#ffffff" r="15.375" stroke="none"/>
+  <path stroke="none" fill="#ffffff" fill-rule="nonzero" d="M33 30H54V162H33Z M54 42H129V60H51Z M54 87H108V105H51Z M54 132H141V150H51Z"/>
+  <circle stroke="none" fill="#ffffff" cx="135" cy="51" r="19.5"/>
+  <circle stroke="none" fill="#ffffff" cx="114" cy="96" r="19.5"/>
+  <circle stroke="none" fill="#ffffff" cx="147" cy="141" r="19.5"/>
   <polyline points="224 152 224 40 280 40 304 64 304 72 280 96 224 96"/>
   <polyline points="280 96 304 120 304 128 280 152 224 152"/>
   <polyline points="336 152 376 40 416 152"/>

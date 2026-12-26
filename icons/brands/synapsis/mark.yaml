@@ -11,8 +11,8 @@ defaultVariant: mark
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
-  brief: Two inward-facing terminals meet through a narrow bridge; open curved shells
-    retain two distinct voices.
+  brief: Two open arcs frame a sunlit bridge. Wide clearances separate its terminals from the outside
+    arcs.
 variants:
   mark: mark.svg
   mono: mark.mono.svg

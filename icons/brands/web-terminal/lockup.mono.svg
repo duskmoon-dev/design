@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 192" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
-  <path d="M 45 39 L 147 39 C 156.562 39 162 44.625 162 54 L 162 96.75 L 141 96.75 L 141 60 L 51 60 L 51 132 L 141 132 L 141 120.75 L 162 120.75 L 162 138 C 162 147.375 156.562 153 147 153 L 45 153 C 35.4375 153 30 147.375 30 138 L 30 54 C 30 44.625 35.4375 39 45 39 Z" fill="currentColor" stroke="none"/>
-  <path d="M 65.25 72.375 L 94.125 96 L 65.25 119.625 L 55.125 106.5 L 67.875 96 L 55.125 85.5 Z" fill="currentColor" stroke="none"/>
-  <rect fill="currentColor" height="13.125" rx="3.375" stroke="none" width="24.75" x="97.5" y="108"/>
-  <rect fill="currentColor" height="11.625" rx="3.75" stroke="none" width="27.375" x="146.625" y="102.75"/>
+  <path stroke="none" fill="currentColor" fill-rule="evenodd" d="M24 36H168V93H147V57H45V135H147V126H168V156H24Z"/>
+  <path stroke="none" fill="currentColor" fill-rule="evenodd" d="M66 66L102 96L66 126L54 111L75 96L54 81Z"/>
+  <path stroke="none" fill="currentColor" fill-rule="evenodd" d="M108 105H174V117H108Z"/>
   <polyline points="224 40 235.2 152 264 96 292.8 152 304 40"/>
   <polyline points="416 40 336 40 336 152 416 152"/>
   <polyline points="336 96 400 96"/>

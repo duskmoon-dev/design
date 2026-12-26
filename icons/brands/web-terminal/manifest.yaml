@@ -1,14 +1,15 @@
 documentType: brand-profile
 schemaVersion: 1
-profileVersion: 0.1.0-draft
+profileVersion: 0.2.0-draft
 product: web-terminal
 label: Web Terminal
 status: draft-not-adopted
 palette:
-- '#25283D'
-- '#238F99'
-background: '#25283D'
-safeForeground: '#FFFFFF'
+  - "#25283D"
+  - "#238F99"
+  - "#D6A13E"
+background: "#25283D"
+safeForeground: "#FFFFFF"
 assets:
   mark: brand:web-terminal
   wordmark: brand:web-terminal-wordmark
@@ -16,47 +17,46 @@ assets:
 profiles:
   web:
     faviconSizes:
-    - 16
-    - 32
-    - 48
+      - 16
+      - 32
+      - 48
     manifestSizes:
-    - 192
-    - 512
+      - 192
+      - 512
     maskableSafeRadius: 0.4
   android:
     canvasDp: 108
     safeDiameterDp: 66
     layers:
-    - background
-    - foreground
-    - monochrome
+      - background
+      - foreground
+      - monochrome
   apple:
     canvas:
-    - 1024
-    - 1024
+      - 1024
+      - 1024
     layers:
-    - background
-    - foreground
+      - background
+      - foreground
     integrationStatus: composer-and-xcode-not-validated
   watchos:
     canvas:
-    - 1088
-    - 1088
+      - 1088
+      - 1088
     integrationStatus: not-validated
   desktop:
     sizes:
-    - 16
-    - 24
-    - 32
-    - 48
-    - 64
-    - 128
-    - 256
+      - 16
+      - 24
+      - 32
+      - 48
+      - 64
+      - 128
+      - 256
     trayVariant: mono
-sourcesReviewedOn: '2026-12-15'
+sourcesReviewedOn: 2026-12-15
 sources:
-- https://developer.apple.com/design/human-interface-guidelines/app-icons
-- https://developer.android.com/develop/ui/compose/system/icon_design_adaptive
-- https://www.w3.org/TR/appmanifest/#icon-masks
-policy: Draft identity assets for review. No trademark clearance or license grant
-  is represented.
+  - https://developer.apple.com/design/human-interface-guidelines/app-icons
+  - https://developer.android.com/develop/ui/compose/system/icon_design_adaptive
+  - https://www.w3.org/TR/appmanifest/#icon-masks
+policy: Draft identity assets for review. No trademark clearance or license grant is represented.

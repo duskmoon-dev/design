@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: artwork:gsmlg-dev-banner
+owner: org:gsmlg-dev
+label: GSMLG.DEV
+category: banner
+status: original
+brief: A transparent, wide-format signature pairing the hourglass with the GSMLG.DEV wordmark.
+source: GSMLG.DEV · Banner.svg · supplied original, revision 1
+publication:
+  repository: true
+  display: true
+  download: true
+presentation: contain
+variants:
+  original: banner.svg
+

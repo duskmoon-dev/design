@@ -1,9 +1,9 @@
-import { mkdirSync, readFileSync, readdirSync, writeFileSync, rmSync, existsSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync, rmSync, existsSync } from 'node:fs';
 import { join, resolve, sep } from 'node:path';
 import { createHash } from 'node:crypto';
-import { parse } from 'yaml';
 import sharp from 'sharp';
-import { readCatalog } from './icons/build';
+import { readSources } from './icons/build';
+import { requireRecord, requireString } from './icons/util';
 import type { GeneratedIcon as Definition, GeneratedVariant as Variant, IconNode as Node } from './icons/types';
 
 const xml = (v: unknown) => String(v).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -29,21 +29,45 @@ function pathData(node: Node): string {
   throw new Error(`Unsupported Android vector node: ${node.tag}`);
 }
 
-function androidVector(icon: Definition, variant: Variant): string {
-  const scale = 66 / 108;
-  const offset = 1024 * (1 - scale) / 2;
+// Fit the complete source viewBox into the target square without cropping or stretching.
+function placement([x, y, w, h]: Definition['viewBox'], canvas: number, fraction: number) {
+  const scale = canvas * fraction / Math.max(w, h);
+  return { scale, dx: canvas / 2 - scale * (x + w / 2), dy: canvas / 2 - scale * (y + h / 2) };
+}
+
+function androidVector(icon: Definition, variant: Variant, dp: number, safe: number): string {
+  const { scale, dx, dy } = placement(icon.viewBox, 1024, safe / dp);
   const paths = variant.nodes.map(node => {
     const a = { ...variant.style, ...node.attrs };
     const paint = (value: unknown) => value === 'none' || value == null ? '#00000000' : value === 'currentColor' ? '#FFFFFFFF' : String(value);
     return `    <path android:pathData="${xml(pathData(node))}" android:fillColor="${paint(a.fill)}" android:strokeColor="${paint(a.stroke)}" android:strokeWidth="${xml(a['stroke-width'] ?? 0)}" android:strokeLineCap="${xml(a['stroke-linecap'] ?? 'round')}" android:strokeLineJoin="${xml(a['stroke-linejoin'] ?? 'round')}" android:fillType="${a['fill-rule'] === 'evenodd' ? 'evenOdd' : 'nonZero'}"/>`;
   }).join('\n');
-  return `<?xml version="1.0" encoding="utf-8"?>\n<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="1024" android:viewportHeight="1024">\n  <group android:scaleX="${scale}" android:scaleY="${scale}" android:translateX="${offset}" android:translateY="${offset}">\n${paths}\n  </group>\n</vector>\n`;
+  return `<?xml version="1.0" encoding="utf-8"?>\n<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="${dp}dp" android:height="${dp}dp" android:viewportWidth="1024" android:viewportHeight="1024">\n  <group android:scaleX="${scale}" android:scaleY="${scale}" android:translateX="${dx}" android:translateY="${dy}">\n${paths}\n  </group>\n</vector>\n`;
 }
 
-function composition(svg: string, background: string, scale: number): string {
-  const offset = 1024 * (1 - scale) / 2;
-  const inner = svg.slice(svg.indexOf('>') + 1, svg.lastIndexOf('</svg>'));
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="${xml(background)}"/><g transform="translate(${offset} ${offset}) scale(${scale})">${inner}</g></svg>\n`;
+function composition(icon: Definition, variant: Variant, background: string, fraction: number, canvas = 1024): string {
+  const { scale, dx, dy } = placement(icon.viewBox, canvas, fraction);
+  // Retain inherited paint, including strokes, even when the outer SVG is replaced.
+  const attrs = (a: Node['attrs']) => Object.entries(a).map(([key, value]) => `${key}="${xml(value)}"`).join(' ');
+  const shapes = variant.nodes.map(node => `<${node.tag} ${attrs(node.attrs)}/>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${canvas} ${canvas}"><rect width="${canvas}" height="${canvas}" fill="${xml(background)}"/><g transform="translate(${dx} ${dy}) scale(${scale})" ${attrs(variant.style)}>${shapes}</g></svg>\n`;
+}
+
+function pixelSize(value: unknown): number {
+  if (typeof value !== 'number' || !Number.isInteger(value) || value <= 0 || value > 4096) {
+    throw new Error('Brand export size must be a positive integer up to 4096');
+  }
+  return value;
+}
+
+function sizes(value: unknown): number[] {
+  if (!Array.isArray(value)) throw new Error('Expected a list of brand export sizes');
+  return [...new Set(value.map(pixelSize))];
+}
+
+function square(value: unknown): number {
+  if (!Array.isArray(value) || value.length !== 2 || value[0] !== value[1]) throw new Error('Expected a square canvas');
+  return pixelSize(value[0]);
 }
 
 function safeOutput(root: string, path: string): string {
@@ -54,50 +78,134 @@ function safeOutput(root: string, path: string): string {
 
 /** Build review assets only. No signing, store submission, or remote deployment. */
 export async function exportBrandAssets(root = join(import.meta.dir, '..')): Promise<void> {
-  const { icons, contentHash } = readCatalog(root);
-  const byId = Object.fromEntries(icons.map(icon => [icon.id, icon]));
+  const { catalog: { icons, contentHash }, brands } = readSources(root);
+  const byId = new Map(icons.map(icon => [icon.id, icon]));
   const out = join(root, '_site/icons/brands');
-  mkdirSync(out, { recursive: true });
   const managed = new Map<string, Buffer>();
-  const add = (path: string, data: string | Buffer) => managed.set(path, Buffer.isBuffer(data) ? data : Buffer.from(data));
-  const products = readdirSync(join(root, 'icons/brands')).sort();
-  for (const product of products) {
-    const profile = parse(readFileSync(join(root, 'icons/brands', product, 'manifest.yaml'), 'utf8'));
-    const icon = byId[profile.assets.mark];
-    const mark = icon.variants.mark, reversed = icon.variants.reversed;
-    for (const asset of Object.values(profile.assets) as string[]) {
-      const definition = byId[asset];
-      for (const [variant, value] of Object.entries(definition.variants)) {
-        add(`${product}/svg/${asset.slice(6)}.${variant}.svg`, value.svg);
+  const products = new Set<string>();
+  for (const profile of brands) {
+    requireRecord(profile, 'brand-profile');
+    const { product, assets, profiles, background } = profile;
+    requireString(product, 'brand-profile.product');
+    if (!/^[a-z][a-z0-9_-]*$/.test(product) || products.has(product)) throw new Error('Invalid or duplicate brand product: ' + product);
+    products.add(product);
+    requireRecord(assets, product + '.assets');
+    requireRecord(profiles, product + '.profiles');
+    const add = (path: string, data: string | Buffer) => {
+      managed.set(`${product}/${path}`, Buffer.isBuffer(data) ? data : Buffer.from(data));
+    };
+    const png = async (path: string, svg: string, size: number) => {
+      // Rasterize directly at target resolution, including sources smaller than the output.
+      const sized = svg.replace('<svg ', `<svg width="${size}" height="${size}" `);
+      add(path, await sharp(Buffer.from(sized)).png().toBuffer());
+    };
+    const asset = (id: unknown) => {
+      requireString(id, product + '.asset');
+      const definition = byId.get(id);
+      if (!id.startsWith('brand:') || !definition) throw new Error(product + ': missing brand asset ' + id);
+      return definition;
+    };
+    const icon = asset(assets.mark);
+    const variant = (name: string) => {
+      if (!Object.hasOwn(icon.variants, name)) throw new Error(product + ': missing variant ' + name);
+      return icon.variants[name];
+    };
+    const bg = () => {
+      if (typeof background !== 'string' || !/^#[a-f0-9]{6}$/i.test(background)) throw new Error(product + ': invalid background');
+      return background;
+    };
+    const app = (scale: number) => composition(icon, variant('reversed'), bg(), scale);
+    const optical = (size: number) => variant(size <= 32 && icon.variants.small ? 'small' : 'mark');
+    for (const id of Object.values(assets)) {
+      const definition = asset(id);
+      for (const [name, value] of Object.entries(definition.variants)) {
+        add(`svg/${definition.id.slice(6)}.${name}.svg`, value.svg);
       }
     }
-    const app = composition(reversed.svg, profile.background, 0.82);
-    const maskable = composition(reversed.svg, profile.background, 0.56);
-    add(`${product}/web/app.svg`, app);
-    add(`${product}/web/maskable.svg`, maskable);
-    for (const size of [192, 512]) {
-      add(`${product}/web/icon-${size}.png`, await sharp(Buffer.from(app)).resize(size, size).png().toBuffer());
-      add(`${product}/web/maskable-${size}.png`, await sharp(Buffer.from(maskable)).resize(size, size).png().toBuffer());
+    const notes = ['These assets are drafts for review. Adoption and device testing are separate steps.'];
+    for (const [platform, config] of Object.entries(profiles)) {
+      if (config === false || config === null) continue;
+      requireRecord(config, product + '.' + platform);
+      if (platform === 'source') continue;
+      if (platform === 'avatar' || platform === 'extension' || platform === 'desktop') {
+        for (const size of sizes(config.sizes)) {
+          await png(`${platform}/icon-${size}.png`, composition(icon, optical(size), 'none', 1), size);
+          if (platform === 'desktop' && config.trayVariant !== undefined) {
+            requireString(config.trayVariant, product + '.desktop.trayVariant');
+            await png(`desktop/tray-${size}.png`, composition(icon, variant(config.trayVariant), 'none', 1), size);
+          }
+        }
+      } else if (platform === 'web') {
+        for (const size of sizes(config.faviconSizes ?? [])) {
+          await png(`web/favicon-${size}.png`, composition(icon, icon.variants.small ?? variant('mark'), 'none', 1), size);
+        }
+        const manifestSizes = sizes(config.manifestSizes ?? []);
+        if (!manifestSizes.length) continue;
+        const radius = config.maskableSafeRadius ?? 0.4;
+        if (typeof radius !== 'number' || !(radius > 0 && radius <= 0.5)) throw new Error(product + ': invalid maskableSafeRadius');
+        // Inscribe the square in the safe circle, rounding down to keep the legacy 0.56 scale.
+        const scale = Math.floor(radius * Math.SQRT2 * 100) / 100;
+        if (!scale) throw new Error(product + ': maskableSafeRadius is too small');
+        const entries = [];
+        for (const [name, fraction] of [['icon', 0.82], ['maskable', scale]] as const) {
+          const svg = app(fraction);
+          add(`web/${name === 'icon' ? 'app' : name}.svg`, svg);
+          for (const size of manifestSizes) {
+            const src = `${name}-${size}.png`;
+            await png('web/' + src, svg, size);
+            entries.push({ src, sizes: `${size}x${size}`, type: 'image/png', purpose: name === 'icon' ? 'any' : 'maskable' });
+          }
+        }
+        add('web/manifest-icons.json', JSON.stringify({ icons: entries }, null, 2) + '\n');
+        notes.push(`Web maskable artwork uses a full-canvas scale of ${scale}.`);
+      } else if (platform === 'android') {
+        const dp = pixelSize(config.canvasDp ?? 108), safe = pixelSize(config.safeDiameterDp ?? 66);
+        if (safe > dp) throw new Error(product + ': Android safe diameter exceeds the canvas');
+        const layers = config.layers ?? ['background', 'foreground', 'monochrome'];
+        if (!Array.isArray(layers) || !layers.includes('background') || !layers.includes('foreground')) {
+          throw new Error(product + ': Android requires background and foreground');
+        }
+        const vector = androidVector(icon, variant('reversed'), dp, safe);
+        add('android/drawable/ic_launcher_foreground.xml', vector);
+        add('android/values/colors.xml', `<resources><color name="duskmoon_icon_background">${bg()}</color></resources>\n`);
+        const adaptive = (extra: string) => `<?xml version="1.0" encoding="utf-8"?>\n<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android"><background android:drawable="@color/duskmoon_icon_background"/><foreground android:drawable="@drawable/ic_launcher_foreground"/>${extra}</adaptive-icon>\n`;
+        add('android/mipmap-anydpi-v26/ic_launcher.xml', adaptive(''));
+        if (layers.includes('monochrome')) {
+          add('android/drawable/ic_launcher_monochrome.xml', vector);
+          add('android/mipmap-anydpi-v33/ic_launcher.xml', adaptive('<monochrome android:drawable="@drawable/ic_launcher_monochrome"/>'));
+        }
+        notes.push(`Android uses a ${dp}dp canvas with a centred ${safe}dp foreground region.`);
+      } else if (platform === 'watchos') {
+        const canvas = square(config.canvas ?? [1088, 1088]);
+        await png(`watchos/preview-${canvas}.png`, app(0.82), canvas);
+      } else if (platform === 'apple' || platform === 'ios') {
+        const canvas = square(config.canvas ?? [1024, 1024]);
+        const layers = config.layers ?? ['background', 'foreground'];
+        if (!Array.isArray(layers) || !layers.length || layers.some(layer => !['background', 'foreground'].includes(layer))) {
+          throw new Error(product + ': invalid Apple layers');
+        }
+        if (layers.includes('background')) {
+          add(`${platform}/background.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${canvas} ${canvas}"><rect width="${canvas}" height="${canvas}" fill="${bg()}"/></svg>\n`);
+        }
+        if (layers.includes('foreground')) {
+          const reversed = variant('reversed');
+          const native = icon.viewBox.join(' ') === `0 0 ${canvas} ${canvas}`;
+          add(`${platform}/foreground.svg`, native ? reversed.svg : composition(icon, reversed, 'none', 1, canvas));
+        }
+        if (layers.includes('background') && layers.includes('foreground')) await png(`${platform}/preview-${canvas}.png`, app(0.82), canvas);
+        add(`${platform}/layers.json`, JSON.stringify({
+          profileVersion: profile.profileVersion, canvas: [canvas, canvas],
+          layers: layers.map((layer, order) => ({ file: layer + '.svg', order })),
+          status: 'source-layers-only-composer-xcode-not-validated', systemMask: true,
+        }, null, 2) + '\n');
+        notes.push('Apple layers have not been validated in Icon Composer or Xcode.');
+      } else {
+        throw new Error(product + ': unknown brand profile ' + platform);
+      }
     }
-    for (const size of [16, 32, 48]) {
-      const small = icon.variants.small ?? mark;
-      add(`${product}/web/favicon-${size}.png`, await sharp(Buffer.from(small.svg)).resize(size, size).png().toBuffer());
-    }
-    add(`${product}/web/manifest-icons.json`, JSON.stringify({icons:[
-      ...[192,512].map(size=>({src:`icon-${size}.png`,sizes:`${size}x${size}`,type:'image/png',purpose:'any'})),
-      ...[192,512].map(size=>({src:`maskable-${size}.png`,sizes:`${size}x${size}`,type:'image/png',purpose:'maskable'})),
-    ]},null,2)+'\n');
-    add(`${product}/android/drawable/ic_launcher_foreground.xml`, androidVector(icon, reversed));
-    add(`${product}/android/drawable/ic_launcher_monochrome.xml`, androidVector(icon, reversed));
-    add(`${product}/android/values/colors.xml`, `<resources><color name="duskmoon_icon_background">${profile.background}</color></resources>\n`);
-    add(`${product}/android/mipmap-anydpi-v26/ic_launcher.xml`, '<?xml version="1.0" encoding="utf-8"?>\n<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android"><background android:drawable="@color/duskmoon_icon_background"/><foreground android:drawable="@drawable/ic_launcher_foreground"/></adaptive-icon>\n');
-    add(`${product}/android/mipmap-anydpi-v33/ic_launcher.xml`, '<?xml version="1.0" encoding="utf-8"?>\n<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android"><background android:drawable="@color/duskmoon_icon_background"/><foreground android:drawable="@drawable/ic_launcher_foreground"/><monochrome android:drawable="@drawable/ic_launcher_monochrome"/></adaptive-icon>\n');
-    add(`${product}/apple/background.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="${profile.background}"/></svg>\n`);
-    add(`${product}/apple/foreground.svg`, reversed.svg);
-    add(`${product}/apple/preview-1024.png`, await sharp(Buffer.from(app)).resize(1024, 1024).png().toBuffer());
-    add(`${product}/apple/layers.json`, JSON.stringify({profileVersion:profile.profileVersion,canvas:[1024,1024],layers:[{file:'background.svg',order:0},{file:'foreground.svg',order:1}],status:'source-layers-only-composer-xcode-not-validated',systemMask:true},null,2)+'\n');
-    add(`${product}/README.md`, `# ${profile.label} — draft export\n\nThese are review assets, not an adopted brand or a store submission.\n\nWeb maskable artwork fits inside the central safe circle (full-canvas scale 0.56).\nAndroid drawables use a 108dp canvas and center the entire source in the 66dp region.\nApple layers can be imported into Icon Composer; Composer/Xcode and device rendering have not been validated here.\n\nSource content hash: ${contentHash}\n`);
+    add('README.md', `# ${profile.label} — draft export\n\n${notes.join('\n\n')}\n\nSource content hash: ${contentHash}\n`);
   }
+  mkdirSync(out, { recursive: true });
   const manifestPath = join(out, 'export-manifest.json');
   const previous = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')).files ?? {} : {};
   for (const path of Object.keys(previous)) if (!managed.has(path)) rmSync(safeOutput(out, path), { force: true });
@@ -106,8 +214,8 @@ export async function exportBrandAssets(root = join(import.meta.dir, '..')): Pro
     const file = safeOutput(out,path);mkdirSync(join(file,'..'),{recursive:true});writeFileSync(file,bytes);
     hashes[path]=createHash('sha256').update(bytes).digest('hex');
   }
-  writeFileSync(manifestPath, JSON.stringify({profileVersion:'0.1.0-draft',sourceContentHash:contentHash,brandCount:products.length,files:hashes},null,2)+'\n');
-  console.log(`Built ${managed.size} draft brand files for Web, Android and Apple layers`);
+  writeFileSync(manifestPath, JSON.stringify({profileVersion:'0.1.0-draft',sourceContentHash:contentHash,brandCount:products.size,files:hashes},null,2)+'\n');
+  console.log(`Built ${managed.size} draft brand files for ${products.size} profiles`);
 }
 
 if (import.meta.main) await exportBrandAssets();

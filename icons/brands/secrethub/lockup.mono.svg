@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 192" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="12">
-  <path d="M 96 27 L 154.5 50.625 L 154.5 92.25 L 134.25 92.25 L 134.25 64.5 L 96 48.75 L 57.75 64.5 L 57.75 103.875 C 57.75 124.312 75 139.875 96 151.125 C 109.688 143.625 121.125 135 128.25 125.25 L 151.125 125.25 C 141.188 145.312 119.812 164.062 96 174.375 C 62.0625 159.188 37.5 135.75 37.5 103.875 L 37.5 50.625 Z" fill="currentColor" stroke="none"/>
-  <circle cx="90.75" cy="87.375" fill="currentColor" r="18" stroke="none"/>
-  <rect fill="currentColor" height="48" rx="3.75" stroke="none" width="13.5" x="84" y="87"/>
-  <rect fill="currentColor" height="10.875" rx="2.25" stroke="none" width="20.625" x="93.75" y="115.125"/>
-  <rect fill="currentColor" height="9.375" rx="2.25" stroke="none" width="14.625" x="93.75" y="132"/>
+  <path stroke="none" fill="currentColor" fill-rule="evenodd" d="M96 21L162 48V90H141V63L96 45L51 63V102Q51 132 96 153Q129 138 141 117H165Q150 153 96 177Q30 147 30 102V48Z"/>
+  <circle stroke="none" fill="currentColor" cx="90" cy="84" r="18"/>
+  <path stroke="none" fill="currentColor" fill-rule="evenodd" d="M81 90H99V108H117V123H81Z"/>
   <polyline points="304 56 288 40 240 40 224 56 224 80 240 96 288 96 304 112 304 136 288 152 240 152 224 136"/>
   <polyline points="416 40 336 40 336 152 416 152"/>
   <polyline points="336 96 400 96"/>

@@ -19,6 +19,12 @@ drafts for review. The UI license excludes them. This policy grants no
 permission to reuse brand assets or trademarks and makes no claim of
 trademark clearance.
 
+## Banners
+
+The original GSMLG.DEV banner under `artwork/` is displayed and offered for
+download with its source credit. The UI artwork license does not apply to
+this original. No permission to reuse the brand is granted by this repository.
+
 ## Provenance
 
 The icon sources were independently constructed for Duskmoon from

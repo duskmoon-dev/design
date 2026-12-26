@@ -1,0 +1,18 @@
+schemaVersion: 1
+id: brand:gsmlg-dev-wordmark
+category: brand
+phase: brand
+labels:
+  en: GSMLG.DEV
+  zh-CN: GSMLG.DEV
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Geometric capitals for GSMLG.DEV use open corners and a uniform stroke, drawn without a font.
+variants:
+  mark: wordmark.mark.svg
+  mono: wordmark.mono.svg
+  reversed: wordmark.reversed.svg

@@ -11,8 +11,7 @@ defaultVariant: mark
 provenance:
   author: Duskmoon design / OpenAI
   method: independent-geometric-construction
-  brief: A folded protective enclosure surrounds an open key aperture and two short
-    wards, with a deliberate gap on the right.
+  brief: The shield has a single open flank. A shorter key gives the outline breathing room.
 variants:
   mark: mark.svg
   mono: mark.mono.svg

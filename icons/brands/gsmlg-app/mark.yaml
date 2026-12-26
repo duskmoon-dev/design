@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gsmlg-app
+category: brand
+phase: brand
+labels:
+  en: GSMLG.APP
+  zh-CN: GSMLG.APP
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A lifted coral tile leaves a two-sided open package. Three distinct planes stay visible
+    without colour.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

@@ -1,0 +1,18 @@
+schemaVersion: 1
+id: brand:gsmlg-games-wordmark
+category: brand
+phase: brand
+labels:
+  en: gsmlg-games
+  zh-CN: gsmlg-games
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Geometric capitals for gsmlg-games use open corners and a uniform stroke, drawn without a font.
+variants:
+  mark: wordmark.mark.svg
+  mono: wordmark.mono.svg
+  reversed: wordmark.reversed.svg

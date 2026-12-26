@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Duskmoon Design</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fffcf5; --panel: #fff; --tint: #fbf6ea; --rule: #dbcfb9; --outline: #887760;
+      --text: #30291f; --muted: #685d4f; --accent: #574010; --primary: #f2bd4b; --on-primary: #35270d;
+      --wash: #e3f2f6; --wash-text: #234753;
+      --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+      font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; min-width: 0 }
+    [hidden] { display: none !important }
+    body { margin: 0; color: var(--text); background: var(--paper); overflow-wrap: anywhere }
+    h1,h2,h3,p,figure,pre,dl,dd { margin: 0 }
+    h1, h2, h3 { line-height: 1.15; text-wrap: balance }
+    h1 { font-size: clamp(2.3rem, 5.3vw, 4.6rem); font-weight: 660; letter-spacing: -.057em }
+    h2 { font-size: 1.35rem; font-weight: 630; letter-spacing: -.03em }
+    h3 { font-size: 1rem; font-weight: 620 }
+    img { display: block; object-fit: contain }
+    a { color: var(--accent); text-underline-offset: .23em }
+    a[target="_blank"]::after {
+      content: ""; display: inline-block; width: .57em; height: .57em;
+      margin: .1em .1em .1em .35em; border-top: .1em solid; border-right: .1em solid;
+      background: linear-gradient(135deg, transparent 43%, currentColor 44% 56%, transparent 57%);
+    }
+    #source { gap: 0 }
+    button, input, select, .action {
+      font: inherit; font-size: .88rem; color: inherit; padding: .6rem .8rem;
+      border: 1px solid var(--outline); border-radius: .65rem; background: var(--panel);
+      min-height: 44px; max-width: 100%;
+    }
+    button, select, .action, summary { cursor: pointer }
+    button, .action, .nav-link, header a { font-weight: 570; text-decoration: none }
+    button:hover, select:hover, input:hover, .action:hover { border-color: var(--text) }
+    .action, .nav-link { display: inline-flex; align-items: center; justify-content: center; gap: .5rem }
+    .action:hover, button:hover { background: var(--tint) }
+    .primary, button[aria-pressed="true"] { background: var(--text); color: var(--paper); border-color: var(--text) }
+    .primary:hover { background: var(--primary); color: var(--on-primary); border-color: var(--accent) }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+    [tabindex="-1"]:focus { outline: none }
+    .skip { position: fixed; left: 1rem; top: -20rem; z-index: 2; background: var(--panel); padding: 1rem }
+    .skip:focus { top: 1rem }
+    .shell { max-width: 1460px; padding: 0 clamp(1rem, 4.6vw, 4.5rem); margin-inline: auto }
+    .row, header, nav, .toolbar, .hero, .bar, .detail-top, .brand-link, .meta-links, .group-title {
+      display: flex; flex-wrap: wrap; align-items: center; gap: .8rem;
+    }
+    header, .bar, .hero, .detail-top { justify-content: space-between }
+    header { padding-block: 1rem; border-bottom: 1px solid var(--rule) }
+    header a { color: inherit }
+    .brand-link { flex-wrap: nowrap; letter-spacing: -.035em; gap: .62rem; font-weight: 670 }
+    .brand-link img { width: 2.25rem; height: 2.25rem }
+    nav { gap: clamp(.7rem, 2.2vw, 2rem); font-size: .9rem }
+    nav a { padding-block: .6rem; position: relative }
+    nav a[aria-current]::after {
+      content: ""; height: 3px; background: var(--primary); position: absolute; inset: auto 0 0; border-radius: 4px;
+    }
+    nav a:hover,.nav-link:hover { text-decoration: underline }
+    #theme { background-color: var(--paper); border-color: var(--rule); font-weight: 540 }
+    #theme:hover { border-color: var(--outline) }
+    .hero { padding: clamp(1.8rem, 3.2vw, 3.3rem) 0; gap: 1.5rem 3rem }
+    .intro { flex: 1 1 21rem }
+    .intro p { font-size: 1rem; margin-top: .85rem; color: var(--muted); text-wrap: pretty }
+    .spotlight { flex: 0 1 26rem; display: grid; gap: .55rem; color: inherit; text-decoration: none }
+    .spotlight img {
+      width: 100%; height: auto; padding: 4% 8%; background: #fff; border-radius: .82rem;
+      border: 1px solid var(--rule);
+    }
+    .spotlight .bar { font-size: .8rem; font-weight: 550; padding-inline: .1rem; gap: .5rem }
+    .spotlight:hover img { border-color: var(--accent) }
+    .spotlight:hover .bar { color: var(--accent); text-decoration: underline }
+    #featured-art:not(:empty) { margin-top: 1.35rem }
+    .muted, .bar small, dt, .group-total { color: var(--muted) }
+    .muted { font-weight: 440 }
+    .eyebrow, .count, .id, .dimensions {
+      font: .74rem/1.45 var(--mono); letter-spacing: .01em; color: var(--muted);
+    }
+    .eyebrow { text-transform: uppercase; letter-spacing: .09em; font-weight: 600 }
+    .toolbar { padding-block: 1.1rem; align-items: end; border-block: 1px solid var(--rule) }
+    .field { display: grid; gap: .32rem; flex: 1 1 10rem }
+    .field label { font-weight: 570; font-size: .8rem }
+    .field input, .field select { width: 100% }
+    .search-field { flex: 2.7 1 19rem }
+    .field input::placeholder { color: var(--muted); opacity: 1 }
+    #result-count { display: inline-block; margin: .8rem 0 .6rem }
+    .group { margin-block: 1.25rem 2.7rem }
+    .group-title { margin-bottom: 1.05rem; gap: .65rem }
+    .group-total { font: .8rem var(--mono); padding-top: .25rem }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 1.5rem 1rem }
+    .entry { display: grid; align-content: start; text-decoration: none; color: inherit; border-radius: .9rem }
+    .tile {
+      display: grid; place-items: center; aspect-ratio: 1.3; background: #fff;
+      border-radius: .88rem; border: 1px solid var(--rule); overflow: hidden;
+    }
+    .entry:hover .tile, .entry:focus-visible .tile { border-color: var(--accent); box-shadow: inset 0 0 0 2px var(--primary) }
+    .tile img { width: 44%; height: auto; aspect-ratio: 1 }
+    .entry .label { margin: .65rem .15rem 0; font-weight: 610; font-size: .95rem; letter-spacing: -.02em }
+    .entry .byline { margin: .14rem .15rem 0; font-size: .79rem; color: var(--muted) }
+    .entry:hover .label { text-decoration: underline; text-underline-offset: .23em }
+    .art-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)) }
+    .art-grid .tile { aspect-ratio: auto; padding-block: clamp(1.1rem,4vw,4rem) }
+    .art-grid .tile img { width: 90%; aspect-ratio: auto }
+    .art-grid .label { font-size: 1.12rem }
+    .empty { padding-block: 3rem; text-align: center }
+    .empty button { margin-top: 1rem }
+    .detail-top { padding-block: 1.2rem; font-size: .88rem }
+    .nav-link { min-height: 44px }
+    .detail-grid { display: grid; grid-template-columns: minmax(0,1.55fr) minmax(20rem,1fr); gap: clamp(1.5rem,4vw,4rem) }
+    .canvas {
+      min-height: clamp(16rem, 33vw, 26rem); padding: 1.75rem; display: grid; place-items: center;
+      border: 1px solid var(--rule); border-radius: 1rem; overflow: hidden;
+    }
+    [data-backdrop="white"] { background: #fff; color: #30291f }
+    [data-backdrop="dark"] { background: #101623; color: #ebeff5 }
+    [data-backdrop="theme"] { background: var(--paper); color: var(--text) }
+    [data-backdrop="checker"] {
+      background: repeating-conic-gradient(#e8e8ed 0 25%, #fff 0 50%) 0 0/20px 20px; color: #30291f;
+    }
+    .frame { width: min(90%,14rem); aspect-ratio: 1 }
+    .frame img { width: 100%; height: 100% }
+    .frame.wide { width: 92%; aspect-ratio: auto }
+    .frame.wide img { height: auto }
+    .cropped .frame:not(.wide), .cropped .measure img {
+      border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 1px color-mix(in srgb, currentColor 30%, transparent);
+    }
+    .canvas-caption { margin-top: .65rem; gap: .5rem }
+    .controls { display: flex; gap: .8rem; flex-wrap: wrap; align-items: end; margin-top: 1rem }
+    .controls .field { flex-basis: 8rem }
+    .column h1 { font-size: clamp(2rem, 3.1vw, 3.2rem); margin: .57rem 0 .7rem; letter-spacing: -.042em }
+    .column .description { color: var(--muted); font-size: .97rem; max-width: 62ch }
+    .status { padding: .23rem .55rem; border-radius: .47rem; background: var(--wash); color: var(--wash-text); font-size: .78rem; font-weight: 580 }
+    .column dl { display: grid; grid-template-columns: max-content 1fr; gap: .64rem 1rem; margin-block: 1.4rem; font-size: .88rem }
+    .meta-links { gap: .45rem .8rem }
+    .column dd { font-weight: 530 }
+    .actions { margin-block: 1.3rem .9rem }
+    .rights, footer, .fineprint { font-size: .825rem; color: var(--muted) }
+    .source-block { font-size: .86rem; margin-top: 1.6rem; border-block: 1px solid var(--rule) }
+    summary { padding-block: .85rem; font-weight: 580 }
+    pre { background: var(--tint); padding: 1rem; max-height: 25rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere }
+    code { font: .8rem/1.6 var(--mono) }
+    .measure { margin-top: 2rem }
+    .measure h2 { margin-bottom: 1rem }
+    .measure-box { padding: 1rem; border: 1px solid var(--rule); border-radius: .9rem; overflow-x: auto }
+    #sizes { width: 100%; text-align: center; border-collapse: collapse; font-size: .8rem }
+    #sizes th { font-weight: 520; padding-block: .37rem }
+    #sizes th:first-child { width: 5rem; text-align: left }
+    #sizes td { padding-block: .45rem }
+    #sizes img { margin-inline: auto }
+    .artwork-detail .detail-grid, .without-assets .detail-grid { grid-template-columns: 1fr; gap: 1.8rem }
+    .without-assets :is(.preview-area, .actions, .source-block) { display: none }
+    .artwork-detail .canvas { display: block; padding: 0; min-height: 0; overflow-x: auto }
+    .artwork-detail .frame { margin-inline: auto; width: 100%; padding-block: 1rem }
+    .artwork-detail .column { display: grid; grid-template-columns: minmax(0, 1fr) minmax(18rem,.75fr); gap: 1.6rem }
+    .artwork-detail .column dl { margin-top: .3rem }
+    .artwork-detail .controls .field { flex-grow: 0; flex-basis: 11rem }
+    .artwork-detail .preview-area { display: flex; flex-direction: column }
+    .artwork-detail .controls { justify-content: end; order: -1; margin: 0 0 .8rem }
+    #connections:empty { display: none }
+    #connections .group { margin-top: 2.4rem }
+    footer { margin-top: 3.5rem; border-top: 1px solid var(--rule); padding-block: 1.3rem 2.5rem }
+    footer a { font-family: var(--mono) }
+    @media (max-width: 900px) {
+      header { gap: .5rem }
+      nav { order: 3; width: 100%; justify-content: flex-start; gap: 1.4rem }
+      .spotlight { flex-basis: 20rem }
+      .detail-grid { grid-template-columns: 1fr; gap: 1rem }
+      .column { display: contents }
+      .column > div:first-child { order: -1 }
+      .column dl { margin-block: .8rem }
+      .actions { margin-block: 1rem .6rem }
+    }
+    @media (max-width: 750px) {
+      .spotlight { flex: 1 1 100% }
+      .spotlight img { padding: 2% 10% }
+      .artwork-detail .detail-grid { gap: 1rem }
+      .artwork-detail .column { display: contents }
+      .artwork-detail .controls { justify-content: start }
+      .artwork-detail .controls .field { flex-grow: 1; flex-basis: 7rem }
+      .toolbar { gap: .7rem }
+      .toolbar .search-field { flex-basis: 100% }
+      .toolbar .field:not(.search-field) { flex-basis: 7rem }
+      .grid:not(.art-grid) { grid-template-columns: repeat(auto-fill, minmax(min(100%, 133px), 1fr)); gap: 1.2rem .75rem }
+    }
+    @media (max-width: 490px) {
+      .brand-link { font-size: .95rem; gap: .34rem }
+      .brand-link img { width: 1.75rem; height: 1.75rem }
+      nav { justify-content: space-between; gap: .4rem; font-size: .84rem }
+      #theme { padding-inline: .4rem; font-size: .8rem }
+      .field select { padding-inline: .38rem; font-size: .83rem }
+      .measure-box { padding: .65rem .45rem }
+      #sizes { font-size: .72rem }
+      #sizes th:first-child { width: 3rem }
+      .canvas { min-height: 13rem; padding: 1rem }
+      .frame { width: min(75%, 10rem) }
+      .controls .field { flex-basis: 42% }
+      .column dl { grid-template-columns: 1fr; gap: .15rem }
+      .column dd { margin-bottom: .4rem }
+    }
+  </style>
+</head>
+<body>
+<div class="shell">
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <a class="brand-link" href="../index.html" id="home"><img id="logo" alt="">Duskmoon</a>
+    <nav aria-label="Duskmoon Design">
+      <a id="tokens" href="../index.html">Tokens</a>
+      <a id="icons" href="../icons/index.html">Icons</a>
+      <a id="brands" href="../brands/index.html">Brands</a>
+      <a id="artwork" href="../artwork/index.html">Artwork</a>
+    </nav>
+    <select id="theme" aria-label="Page theme">
+      <option value="sunshine">Sunshine</option>
+      <option value="moonlight">Moonlight</option>
+      <option value="forest">Forest</option>
+      <option value="ocean">Ocean</option>
+    </select>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="library" aria-labelledby="title">
+      <div class="hero">
+        <div class="intro">
+          <h1 id="title" tabindex="-1"></h1>
+          <p id="intro"></p>
+        </div>
+        <div id="feature" hidden></div>
+      </div>
+      <div class="toolbar" role="search">
+        <div class="field search-field">
+          <label for="search">Search</label>
+          <input id="search" type="search" autocomplete="off" aria-keyshortcuts="/" placeholder="Name, ID or repository">
+        </div>
+        <div class="field">
+          <label for="kind" id="kind-label">Collection</label>
+          <select id="kind"></select>
+        </div>
+        <div class="field">
+          <label for="owner">Organization</label>
+          <select id="owner"></select>
+        </div>
+      </div>
+      <div class="bar">
+        <span role="status" class="count" id="result-count"></span>
+        <button id="clear" type="button" hidden>Clear filters</button>
+      </div>
+      <div id="results"></div>
+    </section>
+    <section id="detail" aria-labelledby="name" hidden>
+      <div class="detail-top">
+        <a id="back" class="nav-link" href="#">← All brands</a>
+        <span id="entry-id" class="id"></span>
+      </div>
+      <div class="detail-grid">
+        <div class="preview-area">
+          <div id="canvas" class="canvas" data-backdrop="white">
+            <div id="frame" class="frame"><img id="preview" alt=""></div>
+          </div>
+          <div class="bar canvas-caption">
+            <span class="dimensions" id="dimensions"></span>
+            <span class="fineprint" id="preview-note" role="status"></span>
+          </div>
+          <div class="controls">
+            <div class="field">
+              <label for="asset-type">Asset</label>
+              <select id="asset-type"></select>
+            </div>
+            <div class="field">
+              <label for="variant">Variant</label>
+              <select id="variant"></select>
+            </div>
+            <div class="field">
+              <label for="scale">Preview width</label>
+              <select id="scale"></select>
+            </div>
+            <div class="field">
+              <label for="background">Background</label>
+              <select id="background">
+                <option value="white">White</option>
+                <option value="dark">Dark</option>
+                <option value="checker">Checkerboard</option>
+                <option value="theme">Theme surface</option>
+              </select>
+            </div>
+            <button id="crop" type="button" aria-pressed="false">Circle crop</button>
+          </div>
+        </div>
+        <div class="column">
+          <div>
+            <div class="row"><span class="eyebrow" id="category"></span><span id="status" class="status"></span></div>
+            <h1 id="name" tabindex="-1"></h1>
+            <p id="brief" class="description"></p>
+          </div>
+          <div>
+            <dl id="metadata"></dl>
+            <div class="row actions">
+              <a class="action primary" id="download" download>Download SVG</a>
+              <a class="action" id="source" target="_blank" rel="noopener">Source</a>
+            </div>
+            <p class="rights" id="rights"></p>
+            <div id="featured-art"></div>
+          </div>
+        </div>
+      </div>
+      <section class="measure" id="comparison" aria-labelledby="measure-title">
+        <h2 id="measure-title">At actual size</h2>
+        <div class="measure-box" id="measure-box">
+          <table id="sizes" aria-label="Full and small marks at actual pixel sizes"></table>
+        </div>
+      </section>
+      <details class="source-block" id="code">
+        <summary>SVG source</summary>
+        <pre tabindex="0"><code id="svg-code"></code></pre>
+      </details>
+      <div id="connections"></div>
+    </section>
+    <noscript>Enable JavaScript to browse the catalog.</noscript>
+  </main>
+  <footer class="bar"><span>Original artwork · Duskmoon Design</span><a id="revision" target="_blank" rel="noopener"></a></footer>
+</div>
+<script type="application/json" id="studio-data">__STUDIO_DATA__</script>
+<script>
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const { page, brands, artwork, revision, themes } = JSON.parse($('studio-data').textContent);
+  const isArt = page === 'artwork';
+  const title = isArt ? 'Artwork' : 'Brand library';
+  const entries = isArt ? artwork : brands;
+  const byId = new Map([...brands, ...artwork].map(item => [item.id, item]));
+  const orgs = brands.filter(item => item.kind === 'organization');
+  const typeNames = { organization: 'Organizations', product: 'Products', project: 'Projects', component: 'Components',
+    banner: 'Banners', illustration: 'Illustrations', background: 'Backgrounds', splash: 'Splash screens' };
+  const assetNames = { mark: 'Mark', wordmark: 'Wordmark', lockup: 'Lockup', concept: 'Concept', banner: 'Banner' };
+  const variantNames = { mark: 'Color', mono: 'Monochrome', small: 'Small', reversed: 'Reversed',
+    alternative: 'Alternative', original: 'Original' };
+  const github = 'https://github.com/';
+  const design = github + 'duskmoon-dev/design/';
+  const ref = encodeURIComponent(revision || 'main');
+  const assetUrls = new WeakMap();
+  const getType = entry => entry.kind || entry.category;
+  const isArtwork = entry => entry.id.startsWith('artwork:');
+  const organization = entry => isArtwork(entry) ? byId.get(entry.owner)?.org : entry.org;
+  const ownerOf = entry => isArtwork(entry) ? byId.get(entry.owner) : orgs.find(b => b.org === entry.org);
+  const markOf = (entry, variant = 'mark') => entry.assets.find(a => a.type === 'mark' && a.variant === variant);
+  const unique = list => [...new Set(list)];
+  const titleCase = value => value[0].toUpperCase() + value.slice(1);
+  let selected = null;
+  let lastId;
+
+  function node(tag, className, text) {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    if (text !== undefined) element.textContent = text;
+    return element;
+  }
+  function link(label, href, external = false) {
+    const anchor = node('a', '', label);
+    anchor.href = href;
+    if (external) {
+      anchor.target = '_blank';
+      anchor.rel = 'noopener';
+    }
+    return anchor;
+  }
+  function hrefFor(item) {
+    const route = isArtwork(item) ? 'artwork' : 'brands';
+    return (route === page ? '' : '../' + route + '/index.html') + '#' + item.id;
+  }
+  function options(id, pairs) {
+    $(id).replaceChildren(...pairs.map(([value, label]) => new Option(label, value)));
+  }
+  function field(id, visible) {
+    $(id).closest('.field').hidden = !visible;
+  }
+
+  // Keep SVG out of the page DOM. The same unmodified bytes power previews and downloads.
+  function assetUrl(asset) {
+    if (!assetUrls.has(asset)) {
+      assetUrls.set(asset, URL.createObjectURL(new Blob([asset.svg], { type: 'image/svg+xml' })));
+    }
+    return assetUrls.get(asset);
+  }
+  function thumbnail(asset) {
+    const image = node('img');
+    image.alt = '';
+    image.src = assetUrl(asset);
+    image.width = asset.width;
+    image.height = asset.height;
+    return image;
+  }
+  function setTheme(theme) {
+    const name = Object.hasOwn(themes, theme) ? theme : 'sunshine';
+    const { colors, meta } = themes[name];
+    const dark = meta.mode === 'dark';
+    const root = document.documentElement;
+    const tokens = {
+      paper: 'surface', panel: 'surface-container-lowest', tint: 'surface-container',
+      rule: 'outline-variant', outline: dark ? 'on-surface-variant' : 'outline',
+      text: 'on-surface', muted: 'on-surface-variant', accent: 'on-primary-container',
+      primary: 'primary', 'on-primary': 'primary-content',
+      wash: 'tertiary-container', 'wash-text': 'on-tertiary-container'
+    };
+    for (const [key, token] of Object.entries(tokens)) root.style.setProperty('--' + key, colors[token].hex);
+    root.style.colorScheme = meta.mode;
+    root.dataset.theme = $('theme').value = name;
+    const identity = byId.get('org:duskmoon-dev');
+    if (identity?.assets.length) $('logo').src = assetUrl(markOf(identity, dark ? 'reversed' : 'mark') || identity.assets[0]);
+    else $('logo').hidden = true;
+    const suffix = '?theme=' + $('theme').value;
+    $('home').href = $('tokens').href = '../index.html' + suffix;
+    $('icons').href = '../icons/index.html' + suffix;
+    $('brands').href = '../brands/index.html' + suffix;
+    $('artwork').href = '../artwork/index.html' + suffix;
+    try { sessionStorage.setItem('duskmoon-studio-theme', $('theme').value); } catch {}
+  }
+  function configure() {
+    let theme = new URLSearchParams(location.search).get('theme');
+    try { theme ||= sessionStorage.getItem('duskmoon-studio-theme'); } catch {}
+    setTheme(theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'moonlight' : 'sunshine'));
+    $('theme').addEventListener('change', () => {
+      setTheme($('theme').value);
+      if (selected) paintAsset();
+    });
+    $(page).setAttribute('aria-current', 'page');
+    $('revision').href = design + 'tree/' + ref;
+    $('revision').textContent = (revision || 'main').slice(0, 8);
+    $('title').textContent = title;
+    $('intro').textContent = isArt ? 'Original graphics from the brand library.'
+      : 'Explore the marks and lettering behind our projects.';
+    $('kind-label').textContent = isArt ? 'Category' : 'Collection';
+    $('back').textContent = isArt ? '← All artwork' : '← All brands';
+    $('search').placeholder = isArt ? 'Name, category or brand' : 'Name, ID or repository';
+    const types = unique(entries.map(getType));
+    options('kind', [['all', isArt ? 'All categories' : 'All collections'],
+      ...types.map(type => [type, typeNames[type] || titleCase(type)])]);
+    options('owner', [['all', 'All organizations'],
+      ...unique(entries.map(organization).filter(Boolean)).sort().map(owner => [owner, owner])]);
+    const feature = byId.get('artwork:gsmlg-dev-banner');
+    if (!isArt && feature?.assets.length) $('feature').replaceWith(spotlight(feature));
+  }
+  function spotlight(feature) {
+    const anchor = link('', hrefFor(feature));
+    anchor.className = 'spotlight';
+    const caption = node('span', 'bar');
+    caption.append(node('span', '', feature.label + ' ' + feature.category), node('span', 'muted', 'View artwork →'));
+    anchor.append(thumbnail(feature.assets[0]), caption);
+    return anchor;
+  }
+
+  // A card always has a real URL, including when browsing the export from disk.
+  function card(item) {
+    const art = isArtwork(item);
+    const anchor = link('', hrefFor(item));
+    anchor.dataset.entry = item.id;
+    anchor.className = 'entry';
+    const tile = node('span', 'tile');
+    if (art) tile.dataset.backdrop = 'checker';
+    const main = markOf(item) || item.assets[0];
+    if (main) tile.append(thumbnail(main));
+    else tile.append(node('span', 'muted', 'View collection'));
+    let summary = item.org;
+    if (art && main) {
+      summary = titleCase(item.category) + ' · ' + main.width + ' × ' + main.height;
+    } else if (item.kind === 'organization') {
+      const count = brands.filter(b => b.org === item.org && b.kind !== 'organization').length;
+      summary = count ? count + (count === 1 ? ' identity' : ' identities') : 'Organization';
+    }
+    anchor.append(tile, node('span', 'label', item.label), node('span', 'byline', summary));
+    return anchor;
+  }
+  function group(parent, heading, items) {
+    if (!items.length) return;
+    const section = node('section', 'group');
+    const headingRow = node('div', 'group-title');
+    headingRow.append(node('h2', '', heading), node('span', 'group-total', items.length));
+    const grid = node('div', isArtwork(items[0]) ? 'grid art-grid' : 'grid');
+    grid.append(...items.map(card));
+    section.append(headingRow, grid);
+    parent.append(section);
+  }
+  function clearFilters() {
+    $('kind').value = $('owner').value = 'all';
+    $('search').value = '';
+    paintLibrary();
+    $('search').focus();
+  }
+  const normalize = text => text.toLowerCase().replace(/[-_.:]+/g, ' ');
+  function paintLibrary() {
+    const query = normalize($('search').value.trim()).split(/\s+/);
+    const kind = $('kind').value, owner = $('owner').value;
+    const results = entries.filter(item => {
+      if (kind !== 'all' && getType(item) !== kind) return false;
+      if (owner !== 'all' && organization(item) !== owner) return false;
+      const text = normalize([item.label, item.id, getType(item), organization(item), ownerOf(item)?.label,
+        item.selection, ...(item.repositories || []), ...item.assets.map(asset => asset.type)].join(' '));
+      return query.every(part => text.includes(part));
+    });
+    const unit = isArt ? (entries.length === 1 ? 'artwork' : 'artworks') : 'identities';
+    const count = results.length === entries.length ? entries.length : results.length + ' of ' + entries.length;
+    $('result-count').textContent = count + ' ' + unit;
+    $('clear').hidden = !($('search').value || kind !== 'all' || owner !== 'all');
+    $('results').replaceChildren();
+    if (!results.length) {
+      const empty = node('div', 'empty');
+      empty.append(node('h2', '', 'No matching entries'));
+      const clear = node('button', '', 'Show everything');
+      clear.addEventListener('click', clearFilters);
+      empty.append(clear);
+      $('results').append(empty);
+    }
+    const order = unique([...Object.keys(typeNames), ...results.map(getType)]);
+    for (const type of order) {
+      group($('results'), typeNames[type] || titleCase(type), results.filter(item => getType(item) === type));
+    }
+  }
+  function row(term, ...values) {
+    if (!values.length) return;
+    const dd = node('dd', 'meta-links');
+    dd.append(...values);
+    $('metadata').append(node('dt', '', term), dd);
+  }
+  function relations(item) {
+    const owner = ownerOf(item);
+    $('metadata').replaceChildren();
+    $('connections').replaceChildren();
+    $('featured-art').replaceChildren();
+    if (owner && owner !== item) {
+      const anchor = link(owner.label, hrefFor(owner));
+      anchor.id = 'owner-link';
+      row(isArtwork(item) ? 'Brand' : 'Organization', anchor);
+    } else if (item.kind === 'organization') {
+      row('GitHub', link(item.org, github + item.org, true));
+    }
+    const repos = item.repositories || [];
+    row(repos.length > 1 ? 'Repositories' : 'Repository',
+      ...repos.map(name => link(name, github + name, true)));
+    const parents = unique([...(item.parents || []), item.family]).map(id => byId.get(id)).filter(Boolean);
+    row('Family', ...parents.map(parent => link(parent.label, hrefFor(parent))));
+    if (isArtwork(item)) {
+      if (item.source) row('Origin', item.source);
+      row('Canvas', 'Transparent');
+      return;
+    }
+    const originals = artwork.filter(a => a.owner === item.id);
+    if (originals[0]?.assets.length) $('featured-art').append(spotlight(originals[0]));
+    group($('connections'), 'Artwork', originals);
+    const related = brands.filter(b => b.id !== item.id && (item.kind === 'organization'
+      ? b.org === item.org : b.family === item.id || b.parents?.includes(item.id)));
+    group($('connections'), item.kind === 'organization' ? 'In this organization' : 'Related identities', related);
+  }
+  function buildComparison(item) {
+    const variants = ['mark', 'small'].filter(v => markOf(item, v));
+    $('comparison').hidden = !variants.length;
+    $('sizes').replaceChildren();
+    if (!variants.length) return;
+    const sizes = item.kind === 'organization' ? [16, 20, 24, 32, 48]
+      : item.id === 'product:yellow-dogxy' ? [16, 20, 24, 32, 48, 64, 128] : [16, 20, 24, 32];
+    const head = $('sizes').createTHead().insertRow();
+    for (const title of ['Pixels', ...sizes]) {
+      const label = node('th', '', title);
+      label.scope = 'col';
+      head.append(label);
+    }
+    const table = $('sizes').createTBody();
+    for (const variant of variants) {
+      const line = table.insertRow();
+      const label = node('th', '', variant === 'mark' ? 'Mark' : 'Small');
+      label.scope = 'row';
+      line.append(label);
+      for (const size of sizes) {
+        const img = thumbnail(markOf(item, variant));
+        img.width = img.height = size;
+        img.dataset.size = size;
+        img.dataset.variant = variant;
+        img.alt = item.label + ' ' + variant + ', ' + size + ' px';
+        line.insertCell().append(img);
+      }
+    }
+  }
+  function paintAsset() {
+    const type = $('asset-type').value;
+    const variant = $('variant').value;
+    const art = isArtwork(selected);
+    const asset = selected.assets.find(a => a.type === type && a.variant === variant);
+    if (!asset) return;
+    const background = $('background').value;
+    const dark = background === 'dark' || (background === 'theme' && themes[$('theme').value].meta.mode === 'dark');
+    $('canvas').dataset.backdrop = $('measure-box').dataset.backdrop = background;
+    $('frame').classList.toggle('wide', art || type === 'wordmark' || type === 'lockup');
+    const width = art && Number($('scale').value);
+    $('frame').style.width = width ? width + 'px' : '';
+    $('canvas').scrollLeft = 0;
+    if (width) $('canvas').tabIndex = 0;
+    else $('canvas').removeAttribute('tabindex');
+    $('preview').src = assetUrl(asset);
+    $('preview').alt = art ? selected.label : selected.label + ' ' + type + ' · ' + variantNames[variant];
+    $('dimensions').textContent = asset.width + ' × ' + asset.height + ' · SVG';
+    const note = art && width > $('canvas').clientWidth ? 'Scroll to see the full width.'
+      : variant === 'reversed' && !dark ? 'Try a dark background.'
+      : variant === 'mono' && dark ? 'Try a light background.' : '';
+    $('preview-note').textContent = note;
+    $('crop').hidden = type !== 'mark';
+    $('detail').classList.toggle('cropped', type === 'mark' && $('crop').getAttribute('aria-pressed') === 'true');
+    $('svg-code').textContent = asset.svg;
+    $('source').href = design + 'blob/' + ref + '/' + asset.source.split('/').map(encodeURIComponent).join('/');
+    $('download').href = assetUrl(asset);
+    $('download').download = asset.source.split('/').pop();
+    $('download').hidden = selected.download === false || asset.download === false;
+  }
+  function chooseType() {
+    const assets = selected.assets.filter(a => a.type === $('asset-type').value);
+    options('variant', assets.map(a => [a.variant, variantNames[a.variant] || titleCase(a.variant)]));
+    if (assets.some(a => a.variant === 'mark')) $('variant').value = 'mark';
+    field('variant', assets.length > 1);
+    paintAsset();
+  }
+  function paintDetail(item) {
+    const art = isArtwork(item);
+    $('detail').dataset.id = item.id;
+    $('detail').classList.toggle('artwork-detail', art);
+    $('detail').classList.toggle('without-assets', !item.assets.length);
+    $('name').textContent = item.label;
+    $('entry-id').textContent = item.id;
+    $('category').textContent = getType(item);
+    $('brief').textContent = item.brief;
+    $('status').textContent = item.status === 'draft-not-adopted' ? 'Draft' : titleCase(item.status);
+    const use = item.download === false ? 'display' : 'display and download';
+    $('rights').textContent = art
+      ? 'Original supplied by ' + ownerOf(item).label + ' for ' + use + ' only. No reuse license is granted.'
+      : 'Draft for review. No reuse or trademark rights are granted.';
+    $('code').open = false;
+    $('background').value = art ? 'checker' : 'white';
+    $('crop').setAttribute('aria-pressed', 'false');
+    const types = unique(item.assets.map(a => a.type));
+    options('asset-type', types.map(type => [type, assetNames[type] || titleCase(type)]));
+    if (types.includes('mark')) $('asset-type').value = 'mark';
+    field('asset-type', types.length > 1);
+    field('scale', art);
+    if (art && item.assets.length) {
+      const original = item.assets[0].width;
+      options('scale', [['0', 'Fit to page'], ...unique([320, 640, 1200, original]).map(px =>
+        [px, px + ' px' + (px === original ? ' · Original' : '')])]);
+    }
+    relations(item);
+    buildComparison(item);
+    chooseType();
+  }
+  function route(initial = false) {
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { id = ''; }
+    const item = entries.find(entry => entry.id === id);
+    document.title = (item ? item.label + ' · ' : '') + title + ' · Duskmoon Design';
+    selected = item;
+    $('library').hidden = !!item;
+    $('detail').hidden = !item;
+    if (item) {
+      lastId = item.id;
+      $('results').replaceChildren();
+      paintDetail(item);
+      window.scrollTo(0, 0);
+      if (!initial) $('name').focus({ preventScroll: true });
+    } else {
+      $('connections').replaceChildren();
+      paintLibrary();
+      if (!initial) {
+        const previous = [...$('results').querySelectorAll('[data-entry]')].find(el => el.dataset.entry === lastId);
+        (previous || $('title')).focus();
+      }
+    }
+  }
+  $('search').addEventListener('input', paintLibrary);
+  $('kind').addEventListener('change', paintLibrary);
+  $('owner').addEventListener('change', paintLibrary);
+  $('clear').addEventListener('click', clearFilters);
+  $('asset-type').addEventListener('change', chooseType);
+  $('background').addEventListener('change', paintAsset);
+  $('scale').addEventListener('change', paintAsset);
+  $('variant').addEventListener('change', () => {
+    if ($('variant').value === 'reversed') $('background').value = 'dark';
+    else if ($('background').value === 'dark') $('background').value = 'white';
+    paintAsset();
+  });
+  $('crop').addEventListener('click', () => {
+    $('crop').setAttribute('aria-pressed', $('crop').getAttribute('aria-pressed') !== 'true' ? 'true' : 'false');
+    paintAsset();
+  });
+  document.querySelector('.skip').addEventListener('click', event => {
+    event.preventDefault();
+    $('main').focus();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.altKey || event.ctrlKey || event.metaKey || /INPUT|SELECT|TEXTAREA/.test(event.target.tagName)) return;
+    if (event.key === 'Escape' && selected) $('back').click();
+    if (event.key === '/' && !selected) {
+      event.preventDefault();
+      $('search').focus();
+    }
+  });
+  window.addEventListener('hashchange', () => route());
+  configure();
+  route(true);
+</script>
+</body>
+</html>
