@@ -1,0 +1,27 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: manifold
+label: Manifold
+status: draft-not-adopted
+palette:
+  - "#224568"
+  - "#248CCA"
+  - "#2079BC"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:manifold
+profiles:
+  web:
+    faviconSizes:
+      - 16
+      - 20
+      - 24
+      - 32
+      - 48
+    manifestSizes:
+      - 192
+      - 512
+    maskableSafeRadius: 0.4
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

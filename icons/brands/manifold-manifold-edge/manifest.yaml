@@ -1,0 +1,15 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: manifold-manifold-edge
+label: Manifold Edge
+status: draft-not-adopted
+palette:
+  - "#224568"
+  - "#248CCA"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:manifold-manifold-edge
+profiles: {}
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

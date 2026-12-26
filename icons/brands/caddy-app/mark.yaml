@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:caddy-app
+category: brand
+phase: brand
+labels:
+  en: Caddy App
+  zh-CN: Caddy App
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A continuous C-shaped route wraps a single control knob. Its open side faces the operator and
+    keeps the app distinct from the plugin mark.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

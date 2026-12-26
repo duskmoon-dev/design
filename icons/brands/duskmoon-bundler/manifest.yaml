@@ -1,0 +1,16 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: duskmoon-bundler
+label: Duskmoon Bundler
+status: draft-not-adopted
+palette:
+  - "#DC9427"
+  - "#25283D"
+  - "#7062CD"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:duskmoon-bundler
+profiles: {}
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

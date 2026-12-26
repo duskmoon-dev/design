@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gao-vm-gaovmd
+category: brand
+phase: brand
+labels:
+  en: gaovmd
+  zh-CN: gaovmd
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A fixed central node replaces the virtual machine core. Two upright bars guard it as a
+    resident process.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

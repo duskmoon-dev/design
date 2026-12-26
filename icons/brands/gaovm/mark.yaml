@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gaovm
+category: brand
+phase: brand
+labels:
+  en: GaoVM
+  zh-CN: GaoVM
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two opposing isolation shells surround a free virtual core. The corner radii suggest the edge
+    of an aperture.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

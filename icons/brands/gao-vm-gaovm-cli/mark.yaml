@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:gao-vm-gaovm-cli
+category: brand
+phase: brand
+labels:
+  en: gaovm_cli
+  zh-CN: gaovm_cli
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The virtual machine shell opens around a prompt and a single baseline, removing the solid core.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

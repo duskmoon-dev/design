@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:strata
+category: brand
+phase: brand
+labels:
+  en: Strata
+  zh-CN: Strata
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Staggered plateaus expose the depth of each stratum. The middle layer slides inward by one
+    full step.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

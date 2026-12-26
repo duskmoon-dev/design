@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:manifold-manifold-edge
+category: brand
+phase: brand
+labels:
+  en: Manifold Edge
+  zh-CN: Manifold Edge
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A half-open envelope presents the fold to a vertical receiving edge, retaining the paired
+    slopes of Manifold.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

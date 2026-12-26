@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:singularity
+category: brand
+phase: brand
+labels:
+  en: Singularity
+  zh-CN: Singularity
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An off-center orbit spirals into a single dot. A tapered intake at the top gives the
+    silhouette a direction of travel.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

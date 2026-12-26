@@ -63,6 +63,28 @@ brands:
     manifest: icons/brands/gsmlg-games/manifest.yaml
     decision: new
     publication: public
+  - id: product:air-bridge
+    kind: product
+    label: AirBridge
+    org: gsmlg-app
+    selection: A01
+    repositories:
+      - gsmlg-app/air-bridge
+    parents: []
+    manifest: icons/brands/air-bridge/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:caddy-app
+    kind: product
+    label: Caddy App
+    org: gsmlg-app
+    selection: A02
+    repositories:
+      - gsmlg-app/caddy-app
+    parents: []
+    manifest: icons/brands/caddy-app/manifest.yaml
+    decision: new
+    publication: public
   - id: product:gsmlg
     kind: product
     label: GSMLG
@@ -85,6 +107,30 @@ brands:
     manifest: icons/brands/web-terminal/manifest.yaml
     decision: refine
     publication: public
+  - id: project:secrethub-agent
+    kind: project
+    label: SecretHub Agent
+    org: gsmlg-app
+    selection: A15
+    repositories:
+      - gsmlg-app/secrethub_agent
+    parents: []
+    family: product:secrethub
+    manifest: icons/brands/secrethub-agent/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:gsmlg-monitor-agent
+    kind: component
+    label: Monitor Agent
+    org: gsmlg-app
+    selection: A16
+    repositories:
+      - gsmlg-app/gsmlg
+    parents:
+      - product:gsmlg
+    manifest: icons/brands/gsmlg-monitor-agent/manifest.yaml
+    decision: new
+    publication: public
   - id: product:agent-note
     kind: product
     label: Agent Note
@@ -105,6 +151,83 @@ brands:
       - gsmlg-opt/Fornacast
     parents: []
     manifest: icons/brands/fornacast/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:manifold
+    kind: product
+    label: Manifold
+    org: gsmlg-opt
+    selection: O03
+    repositories:
+      - gsmlg-opt/manifold
+    parents: []
+    manifest: icons/brands/manifold/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:domex
+    kind: product
+    label: Domex
+    org: gsmlg-opt
+    selection: O04
+    repositories:
+      - gsmlg-opt/domex
+    parents: []
+    manifest: icons/brands/domex/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:singularity
+    kind: product
+    label: Singularity
+    org: gsmlg-opt
+    selection: O05
+    repositories:
+      - gsmlg-opt/Singularity
+    parents: []
+    manifest: icons/brands/singularity/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:ex-storage-service
+    kind: product
+    label: ex_storage_service
+    org: gsmlg-opt
+    selection: O09
+    repositories:
+      - gsmlg-opt/ex_storage_service
+    parents: []
+    manifest: icons/brands/ex-storage-service/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:hex-hub
+    kind: product
+    label: HexHub
+    org: gsmlg-opt
+    selection: O10
+    repositories:
+      - gsmlg-opt/hex_hub
+    parents: []
+    manifest: icons/brands/hex-hub/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:npm-lite
+    kind: product
+    label: npm-lite
+    org: gsmlg-opt
+    selection: O11
+    repositories:
+      - gsmlg-opt/npm-lite
+    parents: []
+    manifest: icons/brands/npm-lite/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:repub
+    kind: product
+    label: repub
+    org: gsmlg-opt
+    selection: O12
+    repositories:
+      - gsmlg-opt/repub
+    parents: []
+    manifest: icons/brands/repub/manifest.yaml
     decision: new
     publication: public
   - id: product:backplane
@@ -140,6 +263,54 @@ brands:
     manifest: icons/brands/sigma/manifest.yaml
     decision: refine
     publication: public
+  - id: component:backplane-host-agent
+    kind: component
+    label: Host Agent
+    org: gsmlg-opt
+    selection: O17
+    repositories:
+      - gsmlg-opt/backplane
+    parents:
+      - product:backplane
+    manifest: icons/brands/backplane-host-agent/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:synapsis-synapsis-cli
+    kind: component
+    label: synapsis_cli
+    org: gsmlg-opt
+    selection: O18
+    repositories:
+      - gsmlg-opt/Synapsis
+    parents:
+      - product:synapsis
+    manifest: icons/brands/synapsis-synapsis-cli/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:manifold-manifold-edge
+    kind: component
+    label: Manifold Edge
+    org: gsmlg-opt
+    selection: O19
+    repositories:
+      - gsmlg-opt/manifold
+    parents:
+      - product:manifold
+    manifest: icons/brands/manifold-manifold-edge/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:ex-storage-service-ess
+    kind: component
+    label: ess
+    org: gsmlg-opt
+    selection: O21
+    repositories:
+      - gsmlg-opt/ex_storage_service
+    parents:
+      - product:ex-storage-service
+    manifest: icons/brands/ex-storage-service-ess/manifest.yaml
+    decision: new
+    publication: public
   - id: product:yellow-dog
     kind: product
     label: Yellow Dog
@@ -149,6 +320,18 @@ brands:
       - gsmlg-dev/yellow-dog
     parents: []
     manifest: icons/brands/yellow-dog/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:yellow-dogxy
+    kind: product
+    label: YellowDogxy
+    org: gsmlg-dev
+    selection: D02
+    repositories:
+      - gsmlg-dev/yellow-dogxy
+    parents: []
+    family: product:yellow-dog
+    manifest: icons/brands/yellow-dogxy/manifest.yaml
     decision: new
     publication: public
   - id: product:secrethub
@@ -162,6 +345,209 @@ brands:
     manifest: icons/brands/secrethub/manifest.yaml
     decision: refine
     publication: public
+  - id: project:gsmlg-umbrella
+    kind: project
+    label: GSMLG Umbrella
+    org: gsmlg-dev
+    selection: D10
+    repositories:
+      - gsmlg-dev/gsmlg_umbrella
+    parents: []
+    manifest: icons/brands/gsmlg-umbrella/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:gsmlg-cli
+    kind: project
+    label: GSMLG CLI
+    org: gsmlg-dev
+    selection: D11
+    repositories:
+      - gsmlg-dev/gsmlg-cli
+    parents: []
+    manifest: icons/brands/gsmlg-cli/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:gsmlg-app-backend
+    kind: project
+    label: GSMLG App Backend
+    org: gsmlg-dev
+    selection: D12
+    repositories:
+      - gsmlg-dev/gsmlg-app-backend
+    parents: []
+    manifest: icons/brands/gsmlg-app-backend/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:gsmlg-umbrella-gao-knowledge
+    kind: component
+    label: Gao Knowledge
+    org: gsmlg-dev
+    selection: D19
+    repositories:
+      - gsmlg-dev/gsmlg_umbrella
+    parents:
+      - project:gsmlg-umbrella
+    manifest: icons/brands/gsmlg-umbrella-gao-knowledge/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:gsmlg-umbrella-commander
+    kind: component
+    label: Commander
+    org: gsmlg-dev
+    selection: D20
+    repositories:
+      - gsmlg-dev/gsmlg_umbrella
+    parents:
+      - project:gsmlg-umbrella
+    manifest: icons/brands/gsmlg-umbrella-commander/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:gsmlg-umbrella-browser
+    kind: component
+    label: Browser
+    org: gsmlg-dev
+    selection: D21
+    repositories:
+      - gsmlg-dev/gsmlg_umbrella
+    parents:
+      - project:gsmlg-umbrella
+    manifest: icons/brands/gsmlg-umbrella-browser/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:gsmlg-umbrella-browser-agent
+    kind: component
+    label: Browser Agent
+    org: gsmlg-dev
+    selection: D22
+    repositories:
+      - gsmlg-dev/gsmlg_umbrella
+    parents:
+      - project:gsmlg-umbrella
+    manifest: icons/brands/gsmlg-umbrella-browser-agent/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:gsmlg-umbrella-scout-server
+    kind: component
+    label: Scout Server
+    org: gsmlg-dev
+    selection: D23
+    repositories:
+      - gsmlg-dev/gsmlg_umbrella
+    parents:
+      - project:gsmlg-umbrella
+    manifest: icons/brands/gsmlg-umbrella-scout-server/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:gsmlg-umbrella-admin-web
+    kind: component
+    label: Admin Web
+    org: gsmlg-dev
+    selection: D24
+    repositories:
+      - gsmlg-dev/gsmlg_umbrella
+    parents:
+      - project:gsmlg-umbrella
+    manifest: icons/brands/gsmlg-umbrella-admin-web/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:duskmoon-design
+    kind: project
+    label: Duskmoon Design
+    org: duskmoon-dev
+    selection: W01
+    repositories:
+      - duskmoon-dev/design
+    parents: []
+    manifest: icons/brands/duskmoon-design/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:duskmoon-web
+    kind: project
+    label: Duskmoon Web
+    org: duskmoon-dev
+    selection: W02
+    repositories:
+      - duskmoon-dev/duskmoon-web
+    parents: []
+    manifest: icons/brands/duskmoon-web/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:duskmoon-flutter
+    kind: project
+    label: Duskmoon Flutter
+    org: duskmoon-dev
+    selection: W03
+    repositories:
+      - duskmoon-dev/duskmoon-flutter
+    parents: []
+    manifest: icons/brands/duskmoon-flutter/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:duskmoon-bundler
+    kind: project
+    label: Duskmoon Bundler
+    org: duskmoon-dev
+    selection: W04
+    repositories:
+      - duskmoon-dev/duskmoon-bundler
+    parents: []
+    manifest: icons/brands/duskmoon-bundler/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-icons
+    kind: component
+    label: Icons
+    org: duskmoon-dev
+    selection: W08
+    repositories:
+      - duskmoon-dev/duskmoon-web
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-web
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-icons/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-code-engine
+    kind: component
+    label: Code Engine
+    org: duskmoon-dev
+    selection: W09
+    repositories:
+      - duskmoon-dev/duskmoon-web
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-web
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-code-engine/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-visualization
+    kind: component
+    label: Visualization
+    org: duskmoon-dev
+    selection: W10
+    repositories:
+      - duskmoon-dev/duskmoon-web
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-web
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-visualization/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-data-grid
+    kind: component
+    label: Data Grid
+    org: duskmoon-dev
+    selection: W11
+    repositories:
+      - duskmoon-dev/duskmoon-web
+    parents:
+      - project:duskmoon-web
+    manifest: icons/brands/duskmoon-data-grid/manifest.yaml
+    decision: new
+    publication: public
   - id: product:gaosense
     kind: product
     label: GaoSense
@@ -171,5 +557,109 @@ brands:
       - Gao-OS/GaoSense
     parents: []
     manifest: icons/brands/gaosense/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:gaovm
+    kind: product
+    label: GaoVM
+    org: Gao-OS
+    selection: G02
+    repositories:
+      - Gao-OS/Gao-VM
+    parents: []
+    manifest: icons/brands/gaovm/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:gaoos
+    kind: product
+    label: GaoOS
+    org: Gao-OS
+    selection: G03
+    repositories:
+      - Gao-OS/GaoOS
+    parents: []
+    manifest: icons/brands/gaoos/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:mobile-gaoos
+    kind: product
+    label: mobile-GaoOS
+    org: Gao-OS
+    selection: G04
+    repositories:
+      - Gao-OS/mobile-GaoOS
+    parents: []
+    family: product:gaoos
+    manifest: icons/brands/mobile-gaoos/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:bosonos
+    kind: product
+    label: BosonOS
+    org: Gao-OS
+    selection: G05
+    repositories:
+      - Gao-OS/BosonOS
+    parents: []
+    manifest: icons/brands/bosonos/manifest.yaml
+    decision: new
+    publication: public
+  - id: product:strata
+    kind: product
+    label: Strata
+    org: Gao-OS
+    selection: G06
+    repositories:
+      - Gao-OS/StrataOS
+    parents: []
+    manifest: icons/brands/strata/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:gaoos-installer
+    kind: project
+    label: GaoOS Installer
+    org: Gao-OS
+    selection: G09
+    repositories:
+      - Gao-OS/installer
+    parents: []
+    family: product:gaoos
+    manifest: icons/brands/gaoos-installer/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:gao-vm-gaovm-cli
+    kind: component
+    label: gaovm_cli
+    org: Gao-OS
+    selection: G17
+    repositories:
+      - Gao-OS/Gao-VM
+    parents:
+      - product:gaovm
+    manifest: icons/brands/gao-vm-gaovm-cli/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:gao-vm-gaovmd
+    kind: component
+    label: gaovmd
+    org: Gao-OS
+    selection: G18
+    repositories:
+      - Gao-OS/Gao-VM
+    parents:
+      - product:gaovm
+    manifest: icons/brands/gao-vm-gaovmd/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:bosonos-gluon
+    kind: component
+    label: Gluon
+    org: Gao-OS
+    selection: G19
+    repositories:
+      - Gao-OS/BosonOS
+    parents:
+      - product:bosonos
+    manifest: icons/brands/bosonos-gluon/manifest.yaml
     decision: new
     publication: public

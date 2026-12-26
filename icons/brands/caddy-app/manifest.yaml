@@ -1,0 +1,27 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: caddy-app
+label: Caddy App
+status: draft-not-adopted
+palette:
+  - "#00858C"
+  - "#252B47"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:caddy-app
+profiles:
+  desktop:
+    sizes:
+      - 16
+      - 20
+      - 24
+      - 32
+      - 48
+      - 64
+      - 128
+      - 256
+      - 512
+    trayVariant: mono
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

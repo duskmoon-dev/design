@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gsmlg-umbrella-admin-web
+category: brand
+phase: brand
+labels:
+  en: Admin Web
+  zh-CN: Admin Web
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A broad canopy runs across the console. The narrow navigation rail stands apart from the
+    larger working pane.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

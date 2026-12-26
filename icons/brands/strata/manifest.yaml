@@ -1,0 +1,16 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: strata
+label: Strata
+status: draft-not-adopted
+palette:
+  - "#3074CA"
+  - "#04847F"
+  - "#163962"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:strata
+profiles: {}
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

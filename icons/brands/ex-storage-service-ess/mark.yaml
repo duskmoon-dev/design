@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:ex-storage-service-ess
+category: brand
+phase: brand
+labels:
+  en: ess
+  zh-CN: ess
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The storage cube opens its right face into a prompt. A detached baseline marks the
+    command-line tool.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

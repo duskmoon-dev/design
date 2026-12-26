@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:backplane-host-agent
+category: brand
+phase: brand
+labels:
+  en: Host Agent
+  zh-CN: Host Agent
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: One expanded host on a three-way bus forms the focal point. The other two bus ends are
+    intentionally short.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

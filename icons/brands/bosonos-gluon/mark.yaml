@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:bosonos-gluon
+category: brand
+phase: brand
+labels:
+  en: Gluon
+  zh-CN: Gluon
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A single startup seed rises between the two diverging tails of a Boson particle.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

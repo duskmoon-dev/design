@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:synapsis-synapsis-cli
+category: brand
+phase: brand
+labels:
+  en: synapsis_cli
+  zh-CN: synapsis_cli
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two opposing Synapsis arcs shelter an angular prompt. The chevron is isolated so it reads
+    without a window border.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

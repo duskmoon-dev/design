@@ -1,0 +1,16 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: bosonos
+label: BosonOS
+status: draft-not-adopted
+palette:
+  - "#163962"
+  - "#04847F"
+  - "#3074CA"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:bosonos
+profiles: {}
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

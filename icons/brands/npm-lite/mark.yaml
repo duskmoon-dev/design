@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:npm-lite
+category: brand
+phase: brand
+labels:
+  en: npm-lite
+  zh-CN: npm-lite
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A parcel lifts on a folded wing. The two detached facets taper like speed lines and leave the
+    center open.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

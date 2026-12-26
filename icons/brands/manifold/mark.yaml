@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:manifold
+category: brand
+phase: brand
+labels:
+  en: Manifold
+  zh-CN: Manifold
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The two halves of an envelope form a wide M. A separate folded flap points to the shared
+    inbox from above.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:duskmoon-bundler
+category: brand
+phase: brand
+labels:
+  en: Duskmoon Bundler
+  zh-CN: Duskmoon Bundler
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three folded planes meet at a deliberate gap. A vertical seam ties individual inputs into a
+    bundle.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

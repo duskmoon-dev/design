@@ -111,7 +111,7 @@ async function main() {
     await checkDetail(devId);
     assert.equal(await element('#name').textContent(), 'GSMLG.DEV');
     assert.equal(await element('#featured-art a').getAttribute('href'), await card(bannerId).getAttribute('href'));
-    assert.ok(await card('product:secrethub').isVisible());
+    assert.ok(await card('product:yellow-dogxy').isVisible());
     assert.equal(await element('#metadata a').first().getAttribute('href'), 'https://github.com/gsmlg-dev');
     assert.ok(await element('#sizes').evaluate(table => {
       const marks = [...table.querySelectorAll('img')];

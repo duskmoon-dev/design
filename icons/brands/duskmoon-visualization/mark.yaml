@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:duskmoon-visualization
+category: brand
+phase: brand
+labels:
+  en: Visualization
+  zh-CN: Visualization
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A rounded axis frames a climbing ridge, with a single sun marking the last reading.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

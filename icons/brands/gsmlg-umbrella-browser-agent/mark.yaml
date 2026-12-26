@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gsmlg-umbrella-browser-agent
+category: brand
+phase: brand
+labels:
+  en: Browser Agent
+  zh-CN: Browser Agent
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The active browser tab opens at the lower corner around a detached host. A single port
+    replaces the page stack.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

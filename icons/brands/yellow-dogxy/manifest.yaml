@@ -1,0 +1,23 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: yellow-dogxy
+label: YellowDogxy
+status: draft-not-adopted
+palette:
+  - "#EFA71A"
+  - "#252B47"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:yellow-dogxy
+profiles:
+  extension:
+    sizes:
+      - 16
+      - 24
+      - 32
+      - 48
+      - 64
+      - 128
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

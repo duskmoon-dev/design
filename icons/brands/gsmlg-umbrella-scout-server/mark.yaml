@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gsmlg-umbrella-scout-server
+category: brand
+phase: brand
+labels:
+  en: Scout Server
+  zh-CN: Scout Server
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three aerials funnel into the flat top of a collector. The small intake slot remains visible
+    on the server in silhouette.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

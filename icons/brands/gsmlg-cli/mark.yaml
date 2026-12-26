@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gsmlg-cli
+category: brand
+phase: brand
+labels:
+  en: GSMLG CLI
+  zh-CN: GSMLG CLI
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A single G-shaped return encloses a right-pointing prompt. The horizontal stroke serves as
+    both cursor and crossbar.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg
