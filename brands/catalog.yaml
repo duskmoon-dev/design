@@ -131,6 +131,61 @@ brands:
     manifest: icons/brands/gsmlg-monitor-agent/manifest.yaml
     decision: new
     publication: public
+  - id: project:beam-vm
+    kind: project
+    label: beam_vm
+    org: gsmlg-app
+    selection: A17
+    repositories:
+      - gsmlg-app/beam_vm
+    parents: []
+    manifest: icons/brands/beam-vm/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:lib-litert-lm
+    kind: project
+    label: lib_litert_lm
+    org: gsmlg-app
+    selection: A18
+    repositories:
+      - gsmlg-app/lib_litert_lm
+    parents: []
+    manifest: icons/brands/lib-litert-lm/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:lib-llama-cpp
+    kind: project
+    label: lib_llama_cpp
+    org: gsmlg-app
+    selection: A19
+    repositories:
+      - gsmlg-app/lib_llama_cpp
+    parents: []
+    manifest: icons/brands/lib-llama-cpp/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:lib-mlx
+    kind: project
+    label: lib_mlx
+    org: gsmlg-app
+    selection: A20
+    repositories:
+      - gsmlg-app/lib_mlx
+    parents: []
+    manifest: icons/brands/lib-mlx/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:lib-onnx
+    kind: project
+    label: lib_onnx
+    org: gsmlg-app
+    selection: A21
+    repositories:
+      - gsmlg-app/lib_onnx
+    parents: []
+    manifest: icons/brands/lib-onnx/manifest.yaml
+    decision: new
+    publication: public
   - id: product:agent-note
     kind: product
     label: Agent Note
@@ -345,6 +400,72 @@ brands:
     manifest: icons/brands/secrethub/manifest.yaml
     decision: refine
     publication: public
+  - id: project:gaoxy
+    kind: project
+    label: Gaoxy
+    org: gsmlg-dev
+    selection: D04
+    repositories:
+      - gsmlg-dev/gaoxy
+    parents: []
+    manifest: icons/brands/gaoxy/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:graviton-mq
+    kind: project
+    label: GravitonMQ
+    org: gsmlg-dev
+    selection: D05
+    repositories:
+      - gsmlg-dev/graviton_mq
+    parents: []
+    manifest: icons/brands/graviton-mq/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:concord
+    kind: project
+    label: Concord
+    org: gsmlg-dev
+    selection: D06
+    repositories:
+      - gsmlg-dev/concord
+    parents: []
+    manifest: icons/brands/concord/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:formata
+    kind: project
+    label: Formata
+    org: gsmlg-dev
+    selection: D07
+    repositories:
+      - gsmlg-dev/formata
+    parents: []
+    manifest: icons/brands/formata/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:http-fetch
+    kind: project
+    label: http_fetch
+    org: gsmlg-dev
+    selection: D08
+    repositories:
+      - gsmlg-dev/http_fetch
+    parents: []
+    manifest: icons/brands/http-fetch/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:caddy-plugins
+    kind: project
+    label: Caddy Plugins
+    org: gsmlg-dev
+    selection: D09
+    repositories:
+      - gsmlg-dev/caddy-plugins
+    parents: []
+    manifest: icons/brands/caddy-plugins/manifest.yaml
+    decision: new
+    publication: public
   - id: project:gsmlg-umbrella
     kind: project
     label: GSMLG Umbrella
@@ -376,6 +497,17 @@ brands:
       - gsmlg-dev/gsmlg-app-backend
     parents: []
     manifest: icons/brands/gsmlg-app-backend/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:styx
+    kind: project
+    label: Styx
+    org: gsmlg-dev
+    selection: D16
+    repositories:
+      - gsmlg-dev/styx
+    parents: []
+    manifest: icons/brands/styx/manifest.yaml
     decision: new
     publication: public
   - id: component:gsmlg-umbrella-gao-knowledge
@@ -450,6 +582,52 @@ brands:
     manifest: icons/brands/gsmlg-umbrella-admin-web/manifest.yaml
     decision: new
     publication: public
+  - id: project:phoenix-session-process
+    kind: project
+    label: phoenix_session_process
+    org: gsmlg-dev
+    selection: D39
+    repositories:
+      - gsmlg-dev/phoenix_session_process
+    parents: []
+    manifest: icons/brands/phoenix-session-process/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:phoenix-socket-client
+    kind: project
+    label: phoenix_socket_client
+    org: gsmlg-dev
+    selection: D40
+    repositories:
+      - gsmlg-dev/phoenix_socket_client
+    parents: []
+    manifest: icons/brands/phoenix-socket-client/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:concord-ex-turso
+    kind: component
+    label: ex_turso
+    org: gsmlg-dev
+    selection: D43
+    repositories:
+      - gsmlg-dev/concord
+    parents:
+      - project:concord
+    manifest: icons/brands/concord-ex-turso/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:concord-viewstamped-replication
+    kind: component
+    label: viewstamped_replication
+    org: gsmlg-dev
+    selection: D44
+    repositories:
+      - gsmlg-dev/concord
+    parents:
+      - project:concord
+    manifest: icons/brands/concord-viewstamped-replication/manifest.yaml
+    decision: new
+    publication: public
   - id: project:duskmoon-design
     kind: project
     label: Duskmoon Design
@@ -492,6 +670,17 @@ brands:
       - duskmoon-dev/duskmoon-bundler
     parents: []
     manifest: icons/brands/duskmoon-bundler/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:emacs-duskmoon-theme
+    kind: project
+    label: emacs-duskmoon-theme
+    org: duskmoon-dev
+    selection: W05
+    repositories:
+      - duskmoon-dev/emacs-duskmoon-theme
+    parents: []
+    manifest: icons/brands/emacs-duskmoon-theme/manifest.yaml
     decision: new
     publication: public
   - id: component:duskmoon-icons
@@ -546,6 +735,282 @@ brands:
     parents:
       - project:duskmoon-web
     manifest: icons/brands/duskmoon-data-grid/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-core
+    kind: component
+    label: Core
+    org: duskmoon-dev
+    selection: W12
+    repositories:
+      - duskmoon-dev/duskmoon-web
+    parents:
+      - project:duskmoon-web
+    manifest: icons/brands/duskmoon-core/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-css-art
+    kind: component
+    label: CSS Art
+    org: duskmoon-dev
+    selection: W13
+    repositories:
+      - duskmoon-dev/duskmoon-web
+    parents:
+      - project:duskmoon-web
+    manifest: icons/brands/duskmoon-css-art/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-elements
+    kind: component
+    label: Elements
+    org: duskmoon-dev
+    selection: W14
+    repositories:
+      - duskmoon-dev/duskmoon-web
+    parents:
+      - project:duskmoon-web
+    manifest: icons/brands/duskmoon-elements/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-art-elements
+    kind: component
+    label: Art Elements
+    org: duskmoon-dev
+    selection: W15
+    repositories:
+      - duskmoon-dev/duskmoon-web
+    parents:
+      - project:duskmoon-web
+    manifest: icons/brands/duskmoon-art-elements/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-react
+    kind: component
+    label: React
+    org: duskmoon-dev
+    selection: W16
+    repositories:
+      - duskmoon-dev/duskmoon-web
+    parents:
+      - project:duskmoon-web
+    manifest: icons/brands/duskmoon-react/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-phoenix
+    kind: component
+    label: Phoenix
+    org: duskmoon-dev
+    selection: W17
+    repositories:
+      - duskmoon-dev/duskmoon-web
+    parents:
+      - project:duskmoon-web
+    manifest: icons/brands/duskmoon-phoenix/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-yew
+    kind: component
+    label: Yew
+    org: duskmoon-dev
+    selection: W18
+    repositories:
+      - duskmoon-dev/duskmoon-web
+    parents:
+      - project:duskmoon-web
+    manifest: icons/brands/duskmoon-yew/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-theme
+    kind: component
+    label: Theme
+    org: duskmoon-dev
+    selection: W19
+    repositories:
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-theme/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-widgets
+    kind: component
+    label: Widgets
+    org: duskmoon-dev
+    selection: W20
+    repositories:
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-widgets/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-settings
+    kind: component
+    label: Settings
+    org: duskmoon-dev
+    selection: W21
+    repositories:
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-settings/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-feedback
+    kind: component
+    label: Feedback
+    org: duskmoon-dev
+    selection: W22
+    repositories:
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-feedback/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-form
+    kind: component
+    label: Form
+    org: duskmoon-dev
+    selection: W23
+    repositories:
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-form/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-adaptive-scaffold
+    kind: component
+    label: Adaptive Scaffold
+    org: duskmoon-dev
+    selection: W24
+    repositories:
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-adaptive-scaffold/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-mermaid-renderer
+    kind: component
+    label: Mermaid Renderer
+    org: duskmoon-dev
+    selection: W25
+    repositories:
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-mermaid-renderer/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-highlight
+    kind: component
+    label: Highlight
+    org: duskmoon-dev
+    selection: W26
+    repositories:
+      - duskmoon-dev/duskmoon-flutter
+    parents:
+      - project:duskmoon-flutter
+    manifest: icons/brands/duskmoon-highlight/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-quickbeam
+    kind: component
+    label: QuickBEAM
+    org: duskmoon-dev
+    selection: W27
+    repositories:
+      - duskmoon-dev/duskmoon-bundler
+    parents:
+      - project:duskmoon-bundler
+    manifest: icons/brands/duskmoon-quickbeam/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-hologram
+    kind: component
+    label: Hologram
+    org: duskmoon-dev
+    selection: W28
+    repositories:
+      - duskmoon-dev/duskmoon-bundler
+    parents:
+      - project:duskmoon-bundler
+    manifest: icons/brands/duskmoon-hologram/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-bundler-runtime
+    kind: component
+    label: Bundler Runtime
+    org: duskmoon-dev
+    selection: W29
+    repositories:
+      - duskmoon-dev/duskmoon-bundler
+    parents:
+      - project:duskmoon-bundler
+    manifest: icons/brands/duskmoon-bundler-runtime/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-hex-solver
+    kind: component
+    label: Hex Solver
+    org: duskmoon-dev
+    selection: W30
+    repositories:
+      - duskmoon-dev/duskmoon-bundler
+    parents:
+      - project:duskmoon-bundler
+    manifest: icons/brands/duskmoon-hex-solver/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-oxc
+    kind: component
+    label: OXC
+    org: duskmoon-dev
+    selection: W31
+    repositories:
+      - duskmoon-dev/duskmoon-bundler
+    parents:
+      - project:duskmoon-bundler
+    manifest: icons/brands/duskmoon-oxc/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-oxide
+    kind: component
+    label: Oxide
+    org: duskmoon-dev
+    selection: W32
+    repositories:
+      - duskmoon-dev/duskmoon-bundler
+    parents:
+      - project:duskmoon-bundler
+    manifest: icons/brands/duskmoon-oxide/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-vize
+    kind: component
+    label: Vize
+    org: duskmoon-dev
+    selection: W33
+    repositories:
+      - duskmoon-dev/duskmoon-bundler
+    parents:
+      - project:duskmoon-bundler
+    manifest: icons/brands/duskmoon-vize/manifest.yaml
+    decision: new
+    publication: public
+  - id: component:duskmoon-npm
+    kind: component
+    label: NPM
+    org: duskmoon-dev
+    selection: W34
+    repositories:
+      - duskmoon-dev/duskmoon-bundler
+    parents:
+      - project:duskmoon-bundler
+    manifest: icons/brands/duskmoon-npm/manifest.yaml
     decision: new
     publication: public
   - id: product:gaosense
@@ -615,6 +1080,28 @@ brands:
     manifest: icons/brands/strata/manifest.yaml
     decision: new
     publication: public
+  - id: project:gaofs
+    kind: project
+    label: GaoFS
+    org: Gao-OS
+    selection: G07
+    repositories:
+      - Gao-OS/GaoFS
+    parents: []
+    manifest: icons/brands/gaofs/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:os-bus
+    kind: project
+    label: OS-Bus
+    org: Gao-OS
+    selection: G08
+    repositories:
+      - Gao-OS/OS-Bus
+    parents: []
+    manifest: icons/brands/os-bus/manifest.yaml
+    decision: new
+    publication: public
   - id: project:gaoos-installer
     kind: project
     label: GaoOS Installer
@@ -625,6 +1112,28 @@ brands:
     parents: []
     family: product:gaoos
     manifest: icons/brands/gaoos-installer/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:mobile-beam-otp
+    kind: project
+    label: mobile-BEAM-OTP
+    org: Gao-OS
+    selection: G11
+    repositories:
+      - Gao-OS/mobile-BEAM-OTP
+    parents: []
+    manifest: icons/brands/mobile-beam-otp/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:static-beam-otp
+    kind: project
+    label: static-BEAM-OTP
+    org: Gao-OS
+    selection: G12
+    repositories:
+      - Gao-OS/static-BEAM-OTP
+    parents: []
+    manifest: icons/brands/static-beam-otp/manifest.yaml
     decision: new
     publication: public
   - id: component:gao-vm-gaovm-cli
@@ -661,5 +1170,60 @@ brands:
     parents:
       - product:bosonos
     manifest: icons/brands/bosonos-gluon/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:rocknix
+    kind: project
+    label: rocknix
+    org: Gao-OS
+    selection: G20
+    repositories:
+      - Gao-OS/rocknix
+    parents: []
+    manifest: icons/brands/rocknix/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:rocknix-os
+    kind: project
+    label: rocknix-os
+    org: Gao-OS
+    selection: G21
+    repositories:
+      - Gao-OS/rocknix-os
+    parents: []
+    manifest: icons/brands/rocknix-os/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:lineageos-ayaneo-pocket-ds
+    kind: project
+    label: lineageos-ayaneo-pocket-ds
+    org: Gao-OS
+    selection: G22
+    repositories:
+      - Gao-OS/lineageos-ayaneo-pocket-ds
+    parents: []
+    manifest: icons/brands/lineageos-ayaneo-pocket-ds/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:postmarket-os
+    kind: project
+    label: postmarket-os
+    org: Gao-OS
+    selection: G23
+    repositories:
+      - Gao-OS/postmarket-os
+    parents: []
+    manifest: icons/brands/postmarket-os/manifest.yaml
+    decision: new
+    publication: public
+  - id: project:nixpkgs
+    kind: project
+    label: nixpkgs
+    org: Gao-OS
+    selection: G24
+    repositories:
+      - Gao-OS/nixpkgs
+    parents: []
+    manifest: icons/brands/nixpkgs/manifest.yaml
     decision: new
     publication: public

@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:lib-litert-lm
+category: brand
+phase: brand
+labels:
+  en: lib_litert_lm
+  zh-CN: lib_litert_lm
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two slanting input layers taper to a compact inference core. The small variant removes a
+    layer and enlarges the output.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

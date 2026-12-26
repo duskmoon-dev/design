@@ -6,7 +6,7 @@
 Duskmoon design tokens and editable SVG originals. The design galleries show
 the same sources used by the Web and Flutter workspaces.
 
-[Token gallery](https://duskmoon-dev.github.io/design/) · [Icon gallery](https://duskmoon-dev.github.io/design/icons/)
+[Tokens](https://duskmoon-dev.github.io/design/) · [Icons](https://duskmoon-dev.github.io/design/icons/) · [Brands](https://duskmoon-dev.github.io/design/brands/) · [Artwork](https://duskmoon-dev.github.io/design/artwork/)
 
 ## Quick Start
 
@@ -22,6 +22,9 @@ bun run check
 |------|---------|
 | `tokens/` | Source YAML for themes, typography, spacing, radius, elevation, and schema |
 | `icons/` | Original UI geometry, product brand drafts, roles and bounded migration names |
+| `brands/catalog.yaml` | Public organizations, products, projects and their relationships |
+| `artwork/` | Original banners with attribution and publication permissions |
+| `scripts/artwork/` | Directory, link and grouped SVG validation for the two galleries |
 | `scripts/codegen.ts` | Generator and validator for all output targets |
 | `scripts/icons/` | Platform-independent SVG and metadata reader |
 | `generated/` | Committed design token outputs |
@@ -42,11 +45,10 @@ These DuskMoon projects use this design token package:
 
 ## Original icons
 
-The catalog contains **320 UI identities / 357 variants**, plus **eight
-product brand profiles** with separate mark, wordmark and lockup definitions.
-All geometry is independently constructed; vendor icon names are retained only
-as explicit, bounded migration keys. Draft status does not represent publication
-or approval of a product's new identity.
+The catalog contains **320 UI identities / 357 variants**. The brand directory
+links seven organizations and 101 software identities to their SVG originals.
+The icon atlas also retains earlier concepts without public project links.
+Brand marks are design proposals. Adoption by each product is a separate decision.
 
 Edit the SVG files in [icons/ui](icons/ui) and [icons/brands](icons/brands).
 Each YAML sidecar maps variants to original artwork and records design intent.
@@ -55,6 +57,18 @@ Run `bun run build:pages` to inspect and download the originals from
 `@duskmoon-dev/icons` and `duskmoon_icons` directly from a pinned design checkout.
 See the [authoring and generation guide](docs/icons/README.md) and
 [icon and brand policy](icons/POLICY-DRAFT.md).
+
+## Brands and Artwork
+
+Browse [GSMLG.DEV](https://duskmoon-dev.github.io/design/brands/#org:gsmlg-dev)
+or open its [wide banner](https://duskmoon-dev.github.io/design/artwork/#artwork:gsmlg-dev-banner)
+directly. Both pages use the same transparent, 2000 × 400 SVG. Search by
+project name, selection number or repository. Compare mark sizes, change the
+background independently of the theme and check circular avatar crops.
+
+See [how to register and review a brand](docs/brands/README.md). Run
+`bun run artwork:validate`, then `bun run build:pages` and
+`bun run test:artwork:browser` to check the two offline galleries.
 
 ## Using Tokens
 

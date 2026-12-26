@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:duskmoon-settings
+category: brand
+phase: brand
+labels:
+  en: Settings
+  zh-CN: Settings
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two independent slider tracks end in opposing controls. The longer track leads into a second
+    group.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

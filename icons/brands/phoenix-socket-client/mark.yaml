@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:phoenix-socket-client
+category: brand
+phase: brand
+labels:
+  en: phoenix_socket_client
+  zh-CN: phoenix_socket_client
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A single winding connection runs between two hollow sockets. The uninterrupted line
+    distinguishes a persistent link from a session.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

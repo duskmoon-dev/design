@@ -1,0 +1,15 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: lineageos-ayaneo-pocket-ds
+label: lineageos-ayaneo-pocket-ds
+status: draft-not-adopted
+palette:
+  - "#163962"
+  - "#04847F"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:lineageos-ayaneo-pocket-ds
+profiles: {}
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

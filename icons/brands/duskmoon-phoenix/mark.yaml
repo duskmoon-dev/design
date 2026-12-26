@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:duskmoon-phoenix
+category: brand
+phase: brand
+labels:
+  en: Phoenix
+  zh-CN: Phoenix
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two opposing wings carry a live update out and back. The return wing runs below a central event.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

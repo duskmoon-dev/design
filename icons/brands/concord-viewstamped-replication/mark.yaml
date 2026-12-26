@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:concord-viewstamped-replication
+category: brand
+phase: brand
+labels:
+  en: viewstamped_replication
+  zh-CN: viewstamped_replication
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three ordered replicas follow the slope of Concord. A larger open node identifies the current
+    view.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

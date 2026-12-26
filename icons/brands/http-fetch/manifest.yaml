@@ -1,0 +1,15 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: http-fetch
+label: http_fetch
+status: draft-not-adopted
+palette:
+  - "#224568"
+  - "#248CCA"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:http-fetch
+profiles: {}
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

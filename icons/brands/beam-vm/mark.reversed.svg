@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="none">
+  <path fill="#ffffff" stroke="none" fill-rule="evenodd" d="M6 14Q6 8 12 8H25V15H13V49H25V56H12Q6 56 6 50ZM58 50Q58 56 52 56H39V49H51V15H39V8H52Q58 8 58 14Z"/>
+  <rect x="19" y="23" width="6" height="16" rx="3" fill="#ffffff" stroke="none"/>
+  <rect x="29" y="13" width="6" height="38" rx="3" fill="#ffffff" stroke="none"/>
+  <rect x="39" y="23" width="6" height="16" rx="3" fill="#ffffff" stroke="none"/>
+</svg>

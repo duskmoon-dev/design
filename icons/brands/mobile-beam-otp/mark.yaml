@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:mobile-beam-otp
+category: brand
+phase: brand
+labels:
+  en: mobile-BEAM-OTP
+  zh-CN: mobile-BEAM-OTP
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two execution units are stacked in the middle of a vertical device. A deep notch
+    distinguishes the mobile runtime.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

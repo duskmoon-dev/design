@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:duskmoon-react
+category: brand
+phase: brand
+labels:
+  en: React
+  zh-CN: React
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Offset return hooks cycle around one mounted component. The two clear openings indicate an
+    update loop.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

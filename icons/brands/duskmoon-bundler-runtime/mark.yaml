@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:duskmoon-bundler-runtime
+category: brand
+phase: brand
+labels:
+  en: Bundler Runtime
+  zh-CN: Bundler Runtime
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The Bundler lid stays in place while its sides open around a right-facing execution cue.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:duskmoon-vize
+category: brand
+phase: brand
+labels:
+  en: Vize
+  zh-CN: Vize
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two nested angular cuts turn a template into a solid output shape between registration marks.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

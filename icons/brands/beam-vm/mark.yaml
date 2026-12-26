@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:beam-vm
+category: brand
+phase: brand
+labels:
+  en: beam_vm
+  zh-CN: beam_vm
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three offset execution lanes run in parallel between two cut runtime brackets. The middle
+    lane reaches beyond its neighbors.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

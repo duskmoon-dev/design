@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:duskmoon-form
+category: brand
+phase: brand
+labels:
+  en: Form
+  zh-CN: Form
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An open input slot pairs with a crisp approval tick. The second line shortens to admit the tick.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

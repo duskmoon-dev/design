@@ -1,0 +1,15 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: lib-llama-cpp
+label: lib_llama_cpp
+status: draft-not-adopted
+palette:
+  - "#252B47"
+  - "#DF5346"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:lib-llama-cpp
+profiles: {}
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

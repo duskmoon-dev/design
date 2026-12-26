@@ -1,0 +1,15 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: beam-vm
+label: beam_vm
+status: draft-not-adopted
+palette:
+  - "#252B47"
+  - "#7051C8"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:beam-vm
+profiles: {}
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

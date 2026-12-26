@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:duskmoon-oxide
+category: brand
+phase: brand
+labels:
+  en: Oxide
+  zh-CN: Oxide
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Registration corners bracket a broad scan line that cuts across a stepped layer stack.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

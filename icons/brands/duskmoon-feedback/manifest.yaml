@@ -1,0 +1,15 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: duskmoon-feedback
+label: Feedback
+status: draft-not-adopted
+palette:
+  - "#25283D"
+  - "#DC9427"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:duskmoon-feedback
+profiles: {}
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

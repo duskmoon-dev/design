@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:duskmoon-core
+category: brand
+phase: brand
+labels:
+  en: Core
+  zh-CN: Core
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A diamond-shaped nucleus anchors two paired style layers, with the outer facets left open.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

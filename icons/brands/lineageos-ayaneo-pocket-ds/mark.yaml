@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:lineageos-ayaneo-pocket-ds
+category: brand
+phase: brand
+labels:
+  en: lineageos-ayaneo-pocket-ds
+  zh-CN: lineageos-ayaneo-pocket-ds
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A narrow upper screen floats above a wider control deck with an open, screen-shaped counter.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

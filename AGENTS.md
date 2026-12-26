@@ -72,6 +72,12 @@ static names do not automatically provide accessible labels. Physical arrow IDs
 and logical navigation roles have different RTL behavior. A source content hash
 is a reproducibility check, not proof of originality or a license grant.
 
+Register public identities in `brands/catalog.yaml`. Keep grouped originals
+in `artwork/`, separate from the flat icon grammar. See `docs/brands/README.md`
+for review, attribution, publication and native-size checks. Never add private
+project metadata or source artwork to this public checkout. Run
+`bun run artwork:validate` and `bun run test:artwork:browser` after building Pages.
+
 ## Themes
 
 4 themes in 2 paired families, each with a light + dark variant:

@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:concord
+category: brand
+phase: brand
+labels:
+  en: Concord
+  zh-CN: Concord
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Three staggered layers form a shared check. Transparent seams distinguish the aligned
+    replicas even in a single ink.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

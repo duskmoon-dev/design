@@ -1,0 +1,15 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: duskmoon-elements
+label: Elements
+status: draft-not-adopted
+palette:
+  - "#25283D"
+  - "#7062CD"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:duskmoon-elements
+profiles: {}
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.

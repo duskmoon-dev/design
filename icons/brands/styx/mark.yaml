@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:styx
+category: brand
+phase: brand
+labels:
+  en: Styx
+  zh-CN: Styx
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: Two river bends move a queue of jobs through a shared passage. The bright terminal tasks sit
+    on opposite banks.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

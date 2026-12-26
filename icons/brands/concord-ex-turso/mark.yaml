@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: brand:concord-ex-turso
+category: brand
+phase: brand
+labels:
+  en: ex_turso
+  zh-CN: ex_turso
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A compact data page carries an open address slot over the same angled seam as the Concord stack.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

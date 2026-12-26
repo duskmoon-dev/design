@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:gaoxy
+category: brand
+phase: brand
+labels:
+  en: Gaoxy
+  zh-CN: Gaoxy
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An open gateway bends into a G. A stepped arrow crossing the threshold represents a route
+    shared by several protocols.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

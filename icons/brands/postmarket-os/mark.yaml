@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:postmarket-os
+category: brand
+phase: brand
+labels:
+  en: postmarket-os
+  zh-CN: postmarket-os
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A folded leaf takes root in a handset cradle. The two-piece construction represents a new
+    device port.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg

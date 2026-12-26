@@ -1,0 +1,20 @@
+schemaVersion: 1
+id: brand:http-fetch
+category: brand
+phase: brand
+labels:
+  en: http_fetch
+  zh-CN: http_fetch
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A forward slash and an angled f share the same lean. The descending arrow at the foot of the
+    f brings a response back.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg
