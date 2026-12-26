@@ -173,7 +173,7 @@ async function main(){
     const markIds = brands.map(brand => brand.assets.mark);
     const assetIds = brands.flatMap(brand => Object.values(brand.assets));
     for (const id of ['backplane','duskmoon','gsmlg','sanctum','secrethub','sigma','synapsis','web-terminal',
-                      'gsmlg-dev','gao-os']) {
+                      'gsmlg-dev','gao-os','yellow-dog','agent-note','gaosense','fornacast']) {
       assert.ok(markIds.includes('brand:' + id), 'Missing brand mark: ' + id);
     }
     assert.equal(await page.locator('#brand-count').textContent(), String(markIds.length));

@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: brand:fornacast
+category: brand
+phase: brand
+labels:
+  en: Fornacast
+  zh-CN: Fornacast
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A split branch lands on a forging anvil. A cut below the horn and separated terminals keep
+    source control legible in silhouette.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg
+  alternative: mark.alternative.svg

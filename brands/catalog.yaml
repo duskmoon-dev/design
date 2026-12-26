@@ -96,6 +96,17 @@ brands:
     manifest: icons/brands/agent-note/manifest.yaml
     decision: new
     publication: public
+  - id: product:fornacast
+    kind: product
+    label: Fornacast
+    org: gsmlg-opt
+    selection: O02
+    repositories:
+      - gsmlg-opt/Fornacast
+    parents: []
+    manifest: icons/brands/fornacast/manifest.yaml
+    decision: new
+    publication: public
   - id: product:backplane
     kind: product
     label: Backplane

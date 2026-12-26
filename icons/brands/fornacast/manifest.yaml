@@ -1,0 +1,28 @@
+documentType: brand-profile
+schemaVersion: 1
+profileVersion: 0.1.0-draft
+product: fornacast
+label: Fornacast
+status: draft-not-adopted
+palette:
+  - "#252B47"
+  - "#EA741F"
+background: "#25283D"
+safeForeground: "#FFFFFF"
+assets:
+  mark: brand:fornacast
+  wordmark: brand:fornacast-wordmark
+  lockup: brand:fornacast-lockup
+profiles:
+  web:
+    faviconSizes:
+      - 16
+      - 20
+      - 24
+      - 32
+      - 48
+    manifestSizes:
+      - 192
+      - 512
+    maskableSafeRadius: 0.4
+policy: Original identity proposal for design review. No adoption, endorsement or trademark rights implied.
