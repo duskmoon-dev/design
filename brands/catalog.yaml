@@ -151,3 +151,14 @@ brands:
     manifest: icons/brands/secrethub/manifest.yaml
     decision: refine
     publication: public
+  - id: product:gaosense
+    kind: product
+    label: GaoSense
+    org: Gao-OS
+    selection: G01
+    repositories:
+      - Gao-OS/GaoSense
+    parents: []
+    manifest: icons/brands/gaosense/manifest.yaml
+    decision: new
+    publication: public

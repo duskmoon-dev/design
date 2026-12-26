@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: brand:gaosense
+category: brand
+phase: brand
+labels:
+  en: GaoSense
+  zh-CN: GaoSense
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: An arched gateway straddles a route that bends outward into a bright terminal. The gap below
+    the terminal leaves the gate open.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg
+  alternative: mark.alternative.svg
