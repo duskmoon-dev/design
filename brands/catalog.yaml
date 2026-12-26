@@ -85,6 +85,17 @@ brands:
     manifest: icons/brands/web-terminal/manifest.yaml
     decision: refine
     publication: public
+  - id: product:agent-note
+    kind: product
+    label: Agent Note
+    org: gsmlg-opt
+    selection: O01
+    repositories:
+      - gsmlg-opt/agent-note
+    parents: []
+    manifest: icons/brands/agent-note/manifest.yaml
+    decision: new
+    publication: public
   - id: product:backplane
     kind: product
     label: Backplane

@@ -1,0 +1,18 @@
+schemaVersion: 1
+id: brand:agent-note-lockup
+category: brand
+phase: brand
+labels:
+  en: Agent Note
+  zh-CN: Agent Note
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The Agent Note mark sits beside custom capitals on a common centre line.
+variants:
+  mark: lockup.mark.svg
+  mono: lockup.mono.svg
+  reversed: lockup.reversed.svg

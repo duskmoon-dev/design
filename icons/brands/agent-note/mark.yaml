@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: brand:agent-note
+category: brand
+phase: brand
+labels:
+  en: Agent Note
+  zh-CN: Agent Note
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A folded notebook becomes a search tool. Its lower-right corner opens around a detached lens
+    and its upper margin keeps a bookmark.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg
+  alternative: mark.alternative.svg
