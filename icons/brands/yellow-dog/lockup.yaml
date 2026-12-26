@@ -1,0 +1,18 @@
+schemaVersion: 1
+id: brand:yellow-dog-lockup
+category: brand
+phase: brand
+labels:
+  en: Yellow Dog
+  zh-CN: Yellow Dog
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: The Yellow Dog mark sits beside custom capitals on a common centre line.
+variants:
+  mark: lockup.mark.svg
+  mono: lockup.mono.svg
+  reversed: lockup.reversed.svg

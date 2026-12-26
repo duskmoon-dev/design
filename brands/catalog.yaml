@@ -118,6 +118,17 @@ brands:
     manifest: icons/brands/sigma/manifest.yaml
     decision: refine
     publication: public
+  - id: product:yellow-dog
+    kind: product
+    label: Yellow Dog
+    org: gsmlg-dev
+    selection: D01
+    repositories:
+      - gsmlg-dev/yellow-dog
+    parents: []
+    manifest: icons/brands/yellow-dog/manifest.yaml
+    decision: new
+    publication: public
   - id: product:secrethub
     kind: product
     label: SecretHub

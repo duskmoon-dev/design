@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: brand:yellow-dog
+category: brand
+phase: brand
+labels:
+  en: Yellow Dog
+  zh-CN: Yellow Dog
+rtl: none
+status: draft
+defaultVariant: mark
+provenance:
+  author: Duskmoon design / OpenAI
+  method: independent-geometric-construction
+  brief: A long golden muzzle and a hanging ear recall the original hound. An open eye in the small
+    drawing keeps the face legible in one ink.
+variants:
+  mark: mark.svg
+  mono: mark.mono.svg
+  reversed: mark.reversed.svg
+  small: mark.small.svg
+  alternative: mark.alternative.svg
